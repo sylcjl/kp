@@ -6,7 +6,7 @@
 
 ## 版本目標｜方向已確認，功能範圍與正式驗收待定
 
-v2 以 Knowledge Feedback 實現任務內的 WKID 小循環。Agent 從目標與情境出發，運用 Wisdom（Skill／Workflow）選擇解法，按需取用 Knowledge（規則／SOP／Playbook）、Information（Canonical／Wiki／RAG 表示）和 Data（來源版本）。任務從實際使用結果取得回饋，調整本次採用的 Knowledge 或 Wisdom，在同一任務的下一次嘗試驗證結果。v1 的授權 Wiki 編寫與多種內容 Schema 作為既有基線。[01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5) · [03.1 — 知識領域模型與 DIKW](https://app.notion.com/p/4252cf37e09d81b9a169ca01c636d46c) · [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)
+v2 以 Knowledge Feedback 實現任務內的 WKID 小循環。Agent 從目標與情境出發，運用 Wisdom（Skill／Workflow）選擇解法，按需取用 Knowledge（規則／SOP／Playbook）、Information（Canonical／Wiki／RAG 表示）和 Data（來源版本）。任務從實際使用結果取得回饋，調整本次採用的 Knowledge 或 Wisdom，在同一任務的下一次嘗試驗證結果。v1 的授權 Wiki 編寫與多種內容 Schema 作為既有基線。[01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md) · [03.1 — 知識領域模型與 DIKW](../../03-knowledge-architecture/pages/03.1-知識領域模型與-dikw.md) · [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)
 
 ## 2-B｜Knowledge Feedback 的任務小循環
 
@@ -20,38 +20,38 @@ v2 以 Knowledge Feedback 實現任務內的 WKID 小循環。Agent 從目標與
 
 例如，設備點檢助理第一次提供了 A 型設備的步驟，操作員回饋現場使用 B 型。若兩份已核准 SOP 均正確，Agent 可將本次執行策略調整為「先確認機型，再套用對應 SOP」，在同一筆點檢任務重試並用 B 型 SOP 的當前版本核對步驟。該次重試及結果即構成任務驗證。
 
-**任務與正式資產的界線。** 任務內 Data／Information 保持唯讀，包括原始文件、Canonical、Wiki 與 RAG 表示。任務若要求重新匯入 Data，須先有人核准。若需修復正式 Wiki，另走受委派的資產維護流程。若要把有效做法升級成團隊或企業跨任務可重用的 SOP、Skill 或 Workflow，另行建立候選，保留適用範圍與證據，經品質評估、適用人審及版本化發布。企業 DIKW 大循環是獨立工作線。[07.1 — 評估證據與改善候選](https://app.notion.com/p/4252cf37e09d81ea92bff31211c26a17)
+**任務與正式資產的界線。** 任務內 Data／Information 保持唯讀，包括原始文件、Canonical、Wiki 與 RAG 表示。任務若要求重新匯入 Data，須先有人核准。若需修復正式 Wiki，另走受委派的資產維護流程。若要把有效做法升級成團隊或企業跨任務可重用的 SOP、Skill 或 Workflow，另行建立候選，保留適用範圍與證據，經品質評估、適用人審及版本化發布。企業 DIKW 大循環是獨立工作線。[07.1 — 評估證據與改善候選](../../07-knowledge-evolution/pages/07.1-評估證據與改善候選.md)
 
 ## 支援項目與待決設計
 
-- **2-A 進階 Wiki 維護與發布（支援候選）。** 若試點另需處理正式 Wiki 修訂，可評估差異預覽、衝突合併、品質分流、核准紀錄與回復（ASSET-02／QLT-02／GOV-02）。任務內調整 K／W 可直接再試，正式 Wiki 切版另依既有治理。見 [06.3 — Wiki 編修與人員／Agent 協作](https://app.notion.com/p/4252cf37e09d8138b2ecd3853b461a32)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](https://app.notion.com/p/4252cf37e09d81a9ab22e3589a6312ae)。
-- **回饋入口與協作方式（FB-01）。** 2-B 以可追溯的一次任務回饋及重試為規劃基準。統一或跨入口收集、Agent 自動觸發、自動修訂與正式資產升級均待評審。見 [08.3 — Serving Binding、回饋與版本端點](https://app.notion.com/p/4252cf37e09d81deb2eacdc1313d0157)、[ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋](https://app.notion.com/p/4252cf37e09d817ab743c84fb7c65522)。
+- **2-A 進階 Wiki 維護與發布（支援候選）。** 若試點另需處理正式 Wiki 修訂，可評估差異預覽、衝突合併、品質分流、核准紀錄與回復（ASSET-02／QLT-02／GOV-02）。任務內調整 K／W 可直接再試，正式 Wiki 切版另依既有治理。見 [06.3 — Wiki 編修與人員／Agent 協作](../../06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](../../91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md)。
+- **回饋入口與協作方式（FB-01）。** 2-B 以可追溯的一次任務回饋及重試為規劃基準。統一或跨入口收集、Agent 自動觸發、自動修訂與正式資產升級均待評審。見 [08.3 — Serving Binding、回饋與版本端點](../../08-agent-knowledge-services/pages/08.3-serving-binding-回饋與版本端點.md)、[ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋](../../91-architecture-decisions/pages/adr-workspace-application-wiki-的服務綁定與統一回饋.md)。
 
 **獨立或未排：** 多種 Wiki 內容 schema 的選擇、自訂及生效版本追溯已排入 v1。完整 Generate Profile 的比較、推出與回退可獨立釋出；KM 回寫、Serving 多版本端點、獨立 KG 未排入。選定代表任務、參與者與可判定的成功條件後，再確認本版的正式驗收。
 
-能力定義見 [02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597)；跨版對照見 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)。
+能力定義見 [02.1 — Overall Feature Map｜產品能力地圖](02.1-overall-feature-map-產品能力地圖.md)；跨版對照見 [02.2 — Release Roadmap｜版本與交付範圍](02.2-release-roadmap-版本與交付範圍.md)。
 
 ## 工作包一覽
 
 以下保留既有工作包與 Story 編號。WP0／WP6 擬承接 2-B；WP2、WP3、WP4 的進階 Wiki 工作依 2-A 個案決定。WP1、WP5 提供既有來源與授權能力。
 
-- [WP0｜增量定義](https://app.notion.com/p/4252cf37e09d811d97c4fe9b19941f10)
+- [WP0｜增量定義](v2-wp0-增量定義.md)
 
 選定代表性任務，界定回饋、同任務重試與結果如何驗證。
 
-- [WP2｜進階品質證據](https://app.notion.com/p/4252cf37e09d81a287e2fbee335afd4d)
+- [WP2｜進階品質證據](v2-wp2-進階品質證據.md)
 
 評估進階品質證據。
 
-- [WP3｜進階 Wiki 維護](https://app.notion.com/p/4252cf37e09d8183b22afba26b64dc59)
+- [WP3｜進階 Wiki 維護](v2-wp3-進階-wiki-維護.md)
 
 評估進階 Wiki 維護與版本回復。
 
-- [WP4｜人審分流與回復治理](https://app.notion.com/p/4252cf37e09d815fb826c10d0ddfe134)
+- [WP4｜人審分流與回復治理](v2-wp4-人審分流與回復治理.md)
 
 評估人審分流與回復治理。
 
-- [WP6｜進階 Agent 協作與回饋](https://app.notion.com/p/4252cf37e09d8195a572f9f4fc98bb24)
+- [WP6｜進階 Agent 協作與回饋](v2-wp6-進階-agent-協作與回饋.md)
 
 從使用者回饋定位任務、回答或操作與來源證據，追蹤同任務再試結果。
 

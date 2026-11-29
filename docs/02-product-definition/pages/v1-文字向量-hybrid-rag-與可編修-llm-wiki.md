@@ -19,44 +19,44 @@ v0.5 以 API 上傳的共同可讀資料驗證唯讀 Wiki。v1 承接 Wiki 基�
 
 ## 範圍與排除
 
-文件 RAG 維持讀取，編修只作用於 KP Wiki，不回寫原 KM；完整審核後台與 Agent 獨立發布不列為本版承諾。文件 RAG＋Wiki 的跨表示聯合檢索不列為本版交付或驗收條件。獨立實體／關係 KG 與 GraphRAG 不納入。背景生成、品質檢查及必要的人工發布審核仍存在。產品 Backlog 附於跨版 Roadmap 的「產品 Backlog｜未排功能與候選工作」，列出 v1 候選、v2／後續方向及尚未定版的需求。工程預驗、跨版順序與 Backlog 見 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)。
+文件 RAG 維持讀取，編修只作用於 KP Wiki，不回寫原 KM；完整審核後台與 Agent 獨立發布不列為本版承諾。文件 RAG＋Wiki 的跨表示聯合檢索不列為本版交付或驗收條件。獨立實體／關係 KG 與 GraphRAG 不納入。背景生成、品質檢查及必要的人工發布審核仍存在。產品 Backlog 附於跨版 Roadmap 的「產品 Backlog｜未排功能與候選工作」，列出 v1 候選、v2／後續方向及尚未定版的需求。工程預驗、跨版順序與 Backlog 見 [02.2 — Release Roadmap｜版本與交付範圍](02.2-release-roadmap-版本與交付範圍.md)。
 
 ## 本版設計切片
 
 - **RAG-01｜文件可讀：** 增加文件檢索表示，與 Wiki 共用來源識別、Reference 及授權。
-- **HYB-01｜文字＋向量混合檢索：** 同一文件查詢應能結合兩種檢索訊號，不以僅各自提供兩個獨立搜尋入口代替。混合檢索與 Wiki 讀取的技術邊界見 [08.1 — Knowledge Serving、Retrieval 與 Reference](https://app.notion.com/p/4252cf37e09d8103829df65250fddf18)。
-- **ASSET-02｜人員及 Agent 編寫：** 有權人員編修 Wiki；Agent 在明確授權的 Wiki 範圍內寫入內容變更，保留發起人、執行身分、Reference、來源 ACL 與發布邊界。建議先寫入受治理的候選；觸發方式、可新增或僅修改頁面、候選／提交形式及發布角色仍待確認。候選、差異、再生成衝突及回復是設計選項，詳 [06.3 — Wiki 編修與人員／Agent 協作](https://app.notion.com/p/4252cf37e09d8138b2ecd3853b461a32)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](https://app.notion.com/p/4252cf37e09d81a9ab22e3589a6312ae)；本版未定案具體草稿或合併方式。
+- **HYB-01｜文字＋向量混合檢索：** 同一文件查詢應能結合兩種檢索訊號，不以僅各自提供兩個獨立搜尋入口代替。混合檢索與 Wiki 讀取的技術邊界見 [08.1 — Knowledge Serving、Retrieval 與 Reference](../../08-agent-knowledge-services/pages/08.1-knowledge-serving-retrieval-與-reference.md)。
+- **ASSET-02｜人員及 Agent 編寫：** 有權人員編修 Wiki；Agent 在明確授權的 Wiki 範圍內寫入內容變更，保留發起人、執行身分、Reference、來源 ACL 與發布邊界。建議先寫入受治理的候選；觸發方式、可新增或僅修改頁面、候選／提交形式及發布角色仍待確認。候選、差異、再生成衝突及回復是設計選項，詳 [06.3 — Wiki 編修與人員／Agent 協作](../../06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](../../91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md)；本版未定案具體草稿或合併方式。
 - **SRV-02／OPS-01／OPS-02｜Confirmed。** 最小 Chat 與 Knowledge API 共用受授權的查詢、來源核對與撤權行為。OPS-01 作業監控與復原、OPS-02 營運指標與告警皆為 v1 上線必要能力，須取得 1-K、1-M 的通過紀錄。
 
 ## 工作包一覽
 
 WP0–WP6 為建議分工；逐包的 Stories、取證和交接在各子頁，並非正式人員指派。檢索與編寫兩條線分開取證。
 
-- [WP0｜整合驗收](https://app.notion.com/p/4252cf37e09d818a99c0da7379f045fd)
+- [WP0｜整合驗收](v1-wp0-整合驗收.md)
 
 彙整文件檢索、Wiki 讀寫、Chat／Knowledge API、作業復原及告警處置的驗收證據。
 
-- [WP1｜文件索引與來源處理](https://app.notion.com/p/4252cf37e09d818096abe9c25f2d2f73)
+- [WP1｜文件索引與來源處理](v1-wp1-文件索引與來源處理.md)
 
 產出文字與向量索引，交付匯入／生成進度畫面、作業復原及管線營運指標。
 
-- [WP2｜Wiki 編寫品質與檢索取證](https://app.notion.com/p/4252cf37e09d81b7be7ffb578b945671)
+- [WP2｜Wiki 編寫品質與檢索取證](v1-wp2-wiki-編寫品質與檢索取證.md)
 
 驗 Wiki 編寫品質並保留 Hybrid 取證。
 
-- [WP3｜Wiki 編寫與資產版本](https://app.notion.com/p/4252cf37e09d81478476c76d6cd78a0a)
+- [WP3｜Wiki 編寫與資產版本](v1-wp3-wiki-編寫與資產版本.md)
 
 負責人員／Agent 寫入、Wiki 資產版本及各 Wiki 的內容 Schema 配置與套用。
 
-- [WP4｜編寫後的審核與發布](https://app.notion.com/p/4252cf37e09d81a6bf48e17a2421ea43)
+- [WP4｜編寫後的審核與發布](v1-wp4-編寫後的審核與發布.md)
 
 定義編寫後的審核決策與發布交接。
 
-- [WP5｜RAG ACL 與人員／Agent 編寫授權](https://app.notion.com/p/4252cf37e09d8108baaed014b6d1700b)
+- [WP5｜RAG ACL 與人員／Agent 編寫授權](v1-wp5-rag-acl-與人員-agent-編寫授權.md)
 
 處理 RAG 讀取與人員／Agent 編寫授權。
 
-- [WP6｜檢索、Wiki 取用與 Agent 編寫入口](https://app.notion.com/p/4252cf37e09d818eac0ef28ecdafc9ee)
+- [WP6｜檢索、Wiki 取用與 Agent 編寫入口](v1-wp6-檢索-wiki-取用與-agent-編寫入口.md)
 
 提供文件 Hybrid、Wiki 讀取、受控 Agent 編寫，以及共用查詢服務的最小 Chat 與 Knowledge API。
 
@@ -85,7 +85,7 @@ WP0–WP6 為建議分工；逐包的 Stories、取證和交接在各子頁，�
 
 ## 驗收與待確認
 
-**Confirmed｜既有 KM 的來源配置、讀權與撤權驗收。** 1-G、1-H、1-I 分別承接原 v0.5-B、C、D。以同一個既有 KM 內的 Space A、B 及其文件驗證配置、背景委派、差異讀權與個別撤權。共同可讀試點與全組阻擋結果可作基線；以下以真實 KM 的差異權限帳號、文件及實際開放入口另行取證。[v0.5｜Wiki 可讀與 Agent 取用](https://app.notion.com/p/4252cf37e09d819397a2d5279a56302f) · [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](https://app.notion.com/p/4252cf37e09d81c3b173ca1d4d02ed41)
+**Confirmed｜既有 KM 的來源配置、讀權與撤權驗收。** 1-G、1-H、1-I 分別承接原 v0.5-B、C、D。以同一個既有 KM 內的 Space A、B 及其文件驗證配置、背景委派、差異讀權與個別撤權。共同可讀試點與全組阻擋結果可作基線；以下以真實 KM 的差異權限帳號、文件及實際開放入口另行取證。[v0.5｜Wiki 可讀與 Agent 取用](v0.5-wiki-可讀與-agent-取用.md) · [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](../../91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md)
 
 | 正式驗收 | 試點操作與通過條件 |
 | --- | --- |
@@ -102,13 +102,13 @@ WP0–WP6 為建議分工；逐包的 Stories、取證和交接在各子頁，�
 
 ## 開工與整合準備度｜文件評估
 
-**可以分線開工；整合規格仍有待決，正式驗收待取證。** Wiki 參考系統提供讀寫、增量更新與證據追蹤的實例。KP 仍須自行驗出受限來源在修訂後的可見性，以及同一修訂從治理決策到正式供應的結果。人員與 Agent 的編寫可沿用同一修訂樣本；文件 Hybrid 使用另一組代表性查詢。設計見 [06.3 — Wiki 編修與人員／Agent 協作](https://app.notion.com/p/4252cf37e09d8138b2ecd3853b461a32)、[11.3 — Wiki 設定、編修與審核介面](https://app.notion.com/p/4252cf37e09d81e5ac10cdf07a6369c6)、[WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](https://app.notion.com/p/4252cf37e09d8140bccdf24a5fd623c6)。
+**可以分線開工；整合規格仍有待決，正式驗收待取證。** Wiki 參考系統提供讀寫、增量更新與證據追蹤的實例。KP 仍須自行驗出受限來源在修訂後的可見性，以及同一修訂從治理決策到正式供應的結果。人員與 Agent 的編寫可沿用同一修訂樣本；文件 Hybrid 使用另一組代表性查詢。設計見 [06.3 — Wiki 編修與人員／Agent 協作](../../06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md)、[11.3 — Wiki 設定、編修與審核介面](../../11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md)、[WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](../../90-research/pages/weknora-nashsu-openwiki-與-gitbook-對照.md)。
 
 - **可啟動的工作。** WP1／WP6 可先從同一份合格 Canonical 串接雙索引與來源核對；WP3／WP6 可先以受控工具示範人員或 Agent 寫入後重新讀取修訂；WP2 可沿用 v0.5 的版本對照；WP1／WP5／WP6 可從唯讀基線擴建同一 KM 內不同 Space 的配置、差異讀權與個別撤權樣本，試跑 1-G 至 1-I。此評估描述可開始的工作，實作與試跑結果待提供。
 - **整合前待拍板。** Agent 最小流程可先評估「有寫權的人明確觸發 → 只修改指定既有頁 → 留可檢視修訂 → 遇重新生成衝突保留原版並提示 → 依適用治理決策切版」。是否允許背景觸發、新增頁面、採候選或其他寫入狀態，以及誰可審核／發布均為 Open。v1 交付最小 Chat 與可直接呼叫的 Knowledge API。文件 Hybrid 的代表性任務、融合與 fallback 行為、品質及效能門檻仍待評審。
 - **正式驗收待取證。** WP0 彙整同一真實 KM 的索引與 Reference、單路及混合查詢紀錄、人員與 Agent 的修訂識別、同版品質與發布決策、正式版讀回，以及不同權限帳號與撤權結果。沿用 v0.5 可取得的單一來源基線，另收 v1 的寫入、文件檢索、1-G 的 KM 設定畫面與實際作業對照、1-H 至 1-I 跨入口授權、1-J 三級排程、1-K 進度與復原、1-L Chat／API、1-M 營運指標與告警、1-N Schema 配置及候選結果的證據。本頁目前所列為驗收方向，尚無足以判定通過的實測結果。
 
-能力定義見 [02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597)；架構與版本決策見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](https://app.notion.com/p/4252cf37e09d812abe7be59ba4f62879)。
+能力定義見 [02.1 — Overall Feature Map｜產品能力地圖](02.1-overall-feature-map-產品能力地圖.md)；架構與版本決策見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](../../91-architecture-decisions/pages/adr-km-至知識服務的七步邏輯流程與介面邊界.md)。
 
 ## Essential Resource Scope（Confirmed｜P0 交付；P1 候選）
 
@@ -132,7 +132,7 @@ WP1（1-1-01）在有等待工作的情境下，以一般（NORMAL）、優先�
 
 維運人員能查詢服務與管線的健康與流量、成功／錯誤量或比率、排隊及處理延遲、積壓及容量、請求／作業量與資源耗用，以及品質檢查通過、未過或不可用的訊號。每項上線採用的服務水準目標（SLO）須可對回實際觀測值與時間窗口；從異常可用 Trace、請求或作業識別追查受影響的操作或階段。
 
-以一次可重現的異常驗收，例如處理失敗率升高。確認告警依設定觸發，能送達負責處置的窗口；從告警與關聯紀錄定位影響、按處置方式恢復，再以相同觀測點驗明恢復。保留告警、接收、診斷、處置與恢復紀錄。WP1 以 Story 1-1-02 交管線觀測值，WP2 交品質訊號，WP6 交查詢服務觀測值及關聯識別，WP0 以 Story 1-0-01 彙整上線證據。各環境的門檻、呈現方式與監控工具由團隊評審，可沿用既有設施。已存在的支出讀值可作補充觀測。金額估算、預算、費用分攤與管控等成本管理列入未指定版本的產品 Backlog。詳見 [10.2 — 觀測、告警與事件處理](https://app.notion.com/p/4252cf37e09d81ed84c8f893241996ce)。
+以一次可重現的異常驗收，例如處理失敗率升高。確認告警依設定觸發，能送達負責處置的窗口；從告警與關聯紀錄定位影響、按處置方式恢復，再以相同觀測點驗明恢復。保留告警、接收、診斷、處置與恢復紀錄。WP1 以 Story 1-1-02 交管線觀測值，WP2 交品質訊號，WP6 交查詢服務觀測值及關聯識別，WP0 以 Story 1-0-01 彙整上線證據。各環境的門檻、呈現方式與監控工具由團隊評審，可沿用既有設施。已存在的支出讀值可作補充觀測。金額估算、預算、費用分攤與管控等成本管理列入未指定版本的產品 Backlog。詳見 [10.2 — 觀測、告警與事件處理](../../10-operations/pages/10.2-觀測告警與事件處理.md)。
 
 ## 1-N｜多種 Wiki 內容 Schema 與客製化（Confirmed · WIKI-01／WIKI-02）
 
@@ -144,7 +144,7 @@ WP1（1-1-01）在有等待工作的情境下，以一般（NORMAL）、優先�
 
 **Proposed｜待確認是否納入正式驗收。** 同一 Workspace 的共用文件版本由有權者上傳一次。維修 App 選取既有 KM 的共用 Space 與受限維修 Space，生成 SOP Wiki；客服 App 只選共用 Space，生成 FAQ Wiki。兩個 App 各自依該 App 的選用範圍與來源授權生成候選，通過品質檢查、適用人審及發布後供讀者取用。讀者從兩端檢索時，可沿 Reference 核對同一次上傳的共用來源版本。客服端不得顯露維修專屬內容。調整維修 App 的選用範圍或重發 SOP 後，驗證客服 App 仍指向原先儲存的共用 Space 與 FAQ 發布版。
 
-既有 1-G／1-H／1-I 與 1-N 提供範圍、授權及 Schema 的驗收基線。上述跨 App 組合待版本評審。能力對照與分期見 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)。
+既有 1-G／1-H／1-I 與 1-N 提供範圍、授權及 Schema 的驗收基線。上述跨 App 組合待版本評審。能力對照與分期見 [02.2 — Release Roadmap｜版本與交付範圍](02.2-release-roadmap-版本與交付範圍.md)。
 
 ## v1 儲存前置依賴
 
