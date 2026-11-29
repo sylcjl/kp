@@ -4,11 +4,11 @@
 > Notion ID: `4252cf37e09d81478476c76d6cd78a0a` — Notion is authoritative.
 
 
-**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。對照編號：1-C、1-D、1-E、1-F、1-H、1-I、1-N。
+**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。對照編號：1-C、1-D、1-E、1-F、1-H、1-I、1-N。
 
 ## User Stories 與工作交付
 
-設計與驗收來源：[06.3 — Wiki 編修與人員／Agent 協作](https://app.notion.com/p/4252cf37e09d8138b2ecd3853b461a32)、[06.2 — Wiki 候選、發布與回復](https://app.notion.com/p/4252cf37e09d819d874feb2f3035793c)、[11.3 — Wiki 設定、編修與審核介面](https://app.notion.com/p/4252cf37e09d81e5ac10cdf07a6369c6)。
+設計與驗收來源：[06.3 — Wiki 編修與人員／Agent 協作](../../06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md)、[06.2 — Wiki 候選、發布與回復](../../06-knowledge-management/pages/06.2-wiki-候選發布與回復.md)、[11.3 — Wiki 設定、編修與審核介面](../../11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md)。
 
 **Story 1-3-01** · ASSET-02／REF-01
 

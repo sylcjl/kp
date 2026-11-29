@@ -4,11 +4,11 @@
 > Notion ID: `4252cf37e09d818eac0ef28ecdafc9ee` — Notion is authoritative.
 
 
-**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。對照編號：1-A、1-B、1-D、1-F、1-H、1-I、1-L、1-M。
+**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。對照編號：1-A、1-B、1-D、1-F、1-H、1-I、1-L、1-M。
 
 ## User Stories 與工作交付
 
-設計與驗收來源：[08.1 — Knowledge Serving、Retrieval 與 Reference](https://app.notion.com/p/4252cf37e09d8103829df65250fddf18)、[08.2 — 服務介面與呼叫者契約](https://app.notion.com/p/4252cf37e09d81729aaad895eef4d147)、[11.2 — Wiki Reader、搜尋、Reference 與 Chat](https://app.notion.com/p/4252cf37e09d81e8a7c8f8db95568b12)、[11.3 — Wiki 設定、編修與審核介面](https://app.notion.com/p/4252cf37e09d81e5ac10cdf07a6369c6)。
+設計與驗收來源：[08.1 — Knowledge Serving、Retrieval 與 Reference](../../08-agent-knowledge-services/pages/08.1-knowledge-serving-retrieval-與-reference.md)、[08.2 — 服務介面與呼叫者契約](../../08-agent-knowledge-services/pages/08.2-服務介面與呼叫者契約.md)、[11.2 — Wiki Reader、搜尋、Reference 與 Chat](../../11-ui-ux-applications/pages/11.2-wiki-reader-搜尋-reference-與-chat.md)、[11.3 — Wiki 設定、編修與審核介面](../../11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md)。
 
 **Story 1-6-01** · HYB-01／RAG-01／REF-01
 

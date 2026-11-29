@@ -4,11 +4,11 @@
 > Notion ID: `4252cf37e09d81a6bf48e17a2421ea43` — Notion is authoritative.
 
 
-**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。對照編號：1-C、1-E。
+**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。對照編號：1-C、1-E。
 
 ## User Stories 與工作交付
 
-設計與驗收來源：[07.2 — Wiki Human Review 與發布決策](https://app.notion.com/p/4252cf37e09d81ddb2dddd7822e1321e)、[09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](https://app.notion.com/p/4252cf37e09d81a9ab22e3589a6312ae)。
+設計與驗收來源：[07.2 — Wiki Human Review 與發布決策](../../07-knowledge-evolution/pages/07.2-wiki-human-review-與發布決策.md)、[09.5 — 治理權限、稽核與保留](../../09-security-governance/pages/09.5-治理權限稽核與保留.md)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](../../91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md)。
 
 **Story 1-4-01** · GOV-02／QLT-02／ASSET-02
 

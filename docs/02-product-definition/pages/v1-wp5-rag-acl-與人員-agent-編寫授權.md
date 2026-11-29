@@ -4,11 +4,11 @@
 > Notion ID: `4252cf37e09d8108baaed014b6d1700b` — Notion is authoritative.
 
 
-**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。對照編號：1-A、1-C、1-D、1-E、1-F、1-G、1-H、1-I、1-J、1-K、1-L。
+**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。對照編號：1-A、1-C、1-D、1-E、1-F、1-G、1-H、1-I、1-J、1-K、1-L。
 
 ## User Stories 與工作交付
 
-設計與驗收來源：[09.1 — 身分驗證與授權執行](https://app.notion.com/p/4252cf37e09d8128911fe7a91b64e801)、[09.4 — Agent 執行身分與撤權](https://app.notion.com/p/4252cf37e09d81f9a5f3d71d70ad767e)、[09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)。
+設計與驗收來源：[09.1 — 身分驗證與授權執行](../../09-security-governance/pages/09.1-身分驗證與授權執行.md)、[09.4 — Agent 執行身分與撤權](../../09-security-governance/pages/09.4-agent-執行身分與撤權.md)、[09.5 — 治理權限、稽核與保留](../../09-security-governance/pages/09.5-治理權限稽核與保留.md)。
 
 **Story 1-5-01** · SEC-01／HYB-01／SRC-01／SRC-02／PLAT-02
 

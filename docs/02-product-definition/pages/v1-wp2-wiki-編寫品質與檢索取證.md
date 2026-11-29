@@ -4,11 +4,11 @@
 > Notion ID: `4252cf37e09d81b7be7ffb578b945671` — Notion is authoritative.
 
 
-**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。對照編號：1-A、1-E、1-M、1-N。
+**建議分工，User Stories 為草案。** 版本範圍與驗收見 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。對照編號：1-A、1-E、1-M、1-N。
 
 ## User Stories 與工作交付
 
-設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)、[08.1 — Knowledge Serving、Retrieval 與 Reference](https://app.notion.com/p/4252cf37e09d8103829df65250fddf18)、[12.2 — 契約測試、整合驗證與證據](https://app.notion.com/p/4252cf37e09d815496eaf40028dec7ec)。
+設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](../../05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md)、[08.1 — Knowledge Serving、Retrieval 與 Reference](../../08-agent-knowledge-services/pages/08.1-knowledge-serving-retrieval-與-reference.md)、[12.2 — 契約測試、整合驗證與證據](../../12-engineering-implementation/pages/12.2-契約測試整合驗證與證據.md)。
 
 **Story 1-2-01** · QLT-02／ASSET-02／REF-01／OPS-02／WIKI-02
 
