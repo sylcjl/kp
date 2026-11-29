@@ -21,7 +21,7 @@
 
 建立知識更新後的新鮮度、舊答案退出及版本相關回歸評測。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[06 — Knowledge Management](../../06-knowledge-management/README.md)、[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)。
 
 ## 限制與驗證要求
 

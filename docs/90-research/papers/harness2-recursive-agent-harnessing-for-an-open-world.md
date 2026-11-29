@@ -21,7 +21,7 @@
 
 07.3 可借鑑候選的對照與證據留存；用獨立測試、人工核准及版本控制約束 KP 知識資產，Runtime harness 自動修改仍為外部專案。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、External Agent Platform。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

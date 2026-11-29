@@ -21,7 +21,7 @@
 
 可借鑑測試環境及驗證任務的設計；訓練環境演進本身不屬 KP。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、External Agent Platform。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

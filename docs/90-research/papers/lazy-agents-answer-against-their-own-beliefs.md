@@ -21,7 +21,7 @@
 
 08 Knowledge Serving 可參考 Evidence Sufficiency Check；模型訓練本身不屬 KP。
 
-相關卷：[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、External Agent Platform。
+相關卷：[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

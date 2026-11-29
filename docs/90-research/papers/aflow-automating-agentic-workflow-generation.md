@@ -21,7 +21,7 @@
 
 參考處理流程的候選生成與比較；外部 Agent Workflow 自動設計不直接納入 KP 交付。
 
-相關卷：[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、External Agent Platform。
+相關卷：[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 
