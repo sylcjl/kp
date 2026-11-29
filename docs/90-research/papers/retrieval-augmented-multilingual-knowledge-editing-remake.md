@@ -1,7 +1,7 @@
-# Fast Model Editing at Scale (MEND)
+# Retrieval-Augmented Multilingual Knowledge Editing (ReMaKE)
 
-> Source: https://app.notion.com/p/4262cf37e09d8164942cde0356109e29  
-> Notion ID: `4262cf37e09d8164942cde0356109e29`  
+> Source: https://app.notion.com/p/4262cf37e09d8108b419caadf3f3ecde  
+> Notion ID: `4262cf37e09d8108b419caadf3f3ecde`  
 > Database: 90.1 Research Paper Library
 
 ## Research record
@@ -9,19 +9,19 @@
 
 ## 研究來源與狀態
 
-- 來源：[原始論文／歷史來源連結](https://arxiv.org/abs/2110.11309)
+- 來源：[原始論文／歷史來源連結](https://aclanthology.org/2024.acl-long.21/)
 - 歷史來源：2026-10-21 專題研究；2026-10-21 專題研究檔案（knowledge\_evolution\_[research.md](http://research.md) / self\_evolving\_agents\_knowledge\_[evolution.md](http://evolution.md)）。
-- 原筆記書目資訊：(Mitchell et al., 2021/2022)；驗證狀態：Historical — verify。保留歷史研究筆記，不宣稱本次已逐篇核對全文、書目或出版狀態。
+- 原筆記書目資訊：(Wang et al., ACL 2024)；驗證狀態：Historical — verify。保留歷史研究筆記，不宣稱本次已逐篇核對全文、書目或出版狀態。
 
 ## 研究發現
 
-利用學習到的編輯器快速修改模型，為後續知識編輯方法的重要基線。
+研究跨語言提供新知識、以另一語言查詢時的知識編輯問題。
 
 ## KP 關聯與可驗證方向（Proposed）
 
 作為外部非參數知識與參數式更新的取捨證據；模型訓練、權重更新非 KP 既定職責。
 
-相關卷：[01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)、External Agent Platform。
+相關卷：[01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 
@@ -30,16 +30,17 @@
 
 ## Database properties
 
-- **Key Finding:** 利用學習到的編輯器快速修改模型，為後續知識編輯方法的重要基線。
-- **Canonical ID:** arXiv:2110.11309
-- **Year:** 2021
+- **Key Finding:** 研究跨語言提供新知識、以另一語言查詢時的知識編輯問題。
+- **Canonical ID:** [https://aclanthology.org/2024.acl-long.21](https://aclanthology.org/2024.acl-long.21)
+- **Secondary Topics:** ["Ingestion / Retrieval"]
+- **Year:** 2024
 - **KP Volumes:** ["01 Foundation","External Agent Platform"]
 - **KP Relevance:** Low / External
 - **Primary Topic:** Model / Policy
-- **Source:** https://arxiv.org/abs/2110.11309
+- **Source:** https://aclanthology.org/2024.acl-long.21/
 - **Verification:** Historical — verify
 - **date:Digest Date:is_datetime:** 0
 - **Origin:** ["2026-10-21 專題研究"]
 - **KP Implication:** 作為外部非參數知識與參數式更新的取捨證據；模型訓練、權重更新非 KP 既定職責。
 - **Publication Type:** Paper
-- **Paper:** Fast Model Editing at Scale (MEND)
+- **Paper:** Retrieval-Augmented Multilingual Knowledge Editing (ReMaKE)

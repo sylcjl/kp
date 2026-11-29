@@ -21,7 +21,7 @@
 
 評估知識資產的建模、來源追溯、去重、關聯與受控更新；對接 KP 的 DIKW 與 Wiki / Graph 資產。
 
-相關卷：[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)。
+相關卷：[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[06 — Knowledge Management](../../06-knowledge-management/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)。
 
 ## 限制與驗證要求
 
