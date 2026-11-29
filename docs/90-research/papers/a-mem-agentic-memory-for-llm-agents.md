@@ -21,7 +21,7 @@
 
 評估 Wiki／知識單元的相互連結與增量修改，保留舊版本及來源；不要把 A-MEM 個人記憶直接等同企業 Wiki。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、External Agent Platform。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

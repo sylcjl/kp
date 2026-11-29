@@ -21,7 +21,7 @@
 
 研究經驗記憶如何形成可驗證、可跨任務使用的知識候選；個別 Agent 記憶管理屬外部 Runtime，不能直接發布為 KP 正式資產。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、External Agent Platform。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

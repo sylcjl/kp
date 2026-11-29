@@ -21,7 +21,7 @@
 
 設計跨輪次固定測試流，衡量準確檢索、測試時適應、長程理解與選擇性遺忘；不直接套用個人記憶指標。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[10 — Operations & Administration](https://app.notion.com/p/4252cf37e09d81ebaeeff87ec8dbc339)。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[10 — Operations & Administration](../../10-operations/README.md)。
 
 ## 限制與驗證要求
 
