@@ -21,7 +21,7 @@
 
 參考 Generate Tuning 的候選規約與選擇，而非自動修改正式 Wiki schema。
 
-相關卷：[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、External Agent Platform。
+相關卷：[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

@@ -21,7 +21,7 @@
 
 作為 Agent 使用 KP API／MCP 的參考；工具選擇、工具生成、呼叫策略演進屬外部 Agent Platform。
 
-相關卷：[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)、External Agent Platform。
+相關卷：[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

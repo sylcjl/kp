@@ -21,7 +21,7 @@
 
 比較 Wiki generation instruction / schema tuning 的候選驗證方式；一般 Agent system prompt 最佳化屬外部 Runtime。
 
-相關卷：[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、External Agent Platform。
+相關卷：[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

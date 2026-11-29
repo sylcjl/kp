@@ -21,7 +21,7 @@
 
 作為外部非參數知識與參數式更新的取捨證據；模型訓練、權重更新非 KP 既定職責。
 
-相關卷：[01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)、External Agent Platform。
+相關卷：[01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

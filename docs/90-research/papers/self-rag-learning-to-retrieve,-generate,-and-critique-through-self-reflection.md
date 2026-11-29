@@ -21,7 +21,7 @@
 
 在 08 評估 evidence sufficiency、檢索觸發和回答引用；回答反思不應直接更新正式知識。
 
-相關卷：[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)。
+相關卷：[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)。
 
 ## 限制與驗證要求
 
