@@ -18,31 +18,31 @@
 
 ## 子頁導覽
 
-- [03.1 — 知識領域模型與 DIKW](https://app.notion.com/p/4252cf37e09d81b9a169ca01c636d46c)
+- [03.1 — 知識領域模型與 DIKW](pages/03.1-知識領域模型與-dikw.md)
 
 界定 Canonical、Knowledge Type 和基礎知識物件。
 
-- [03.2 — Workspace 與知識資源綁定](https://app.notion.com/p/4252cf37e09d81cf9013cd05f093cdb2)
+- [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)
 
 說明 Workspace 如何透過資源綁定納管 KB 來源、App 如何選用其中的來源，以及來源版本與 Wiki 資產的關係。
 
-- [03.3 — 來源 Lineage、版本與 Reference](https://app.notion.com/p/4252cf37e09d8125ad9bdb5b7f223fa3)
+- [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)
 
 區分來源依賴與可呈現引用，說明如何解析到原始版本。
 
 ## 跨卷依賴
 
-[01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)、[04 — Platform Technical Architecture](https://app.notion.com/p/4252cf37e09d81f6b788dc164b09e6ed)、[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)。
+[01 — Platform Strategy & Foundation](../01-platform-strategy/README.md)、[04 — Platform Technical Architecture](../04-platform-technical-architecture/README.md)、[05 — Knowledge Processing & Transformation](../05-knowledge-processing/README.md)、[06 — Knowledge Management](../06-knowledge-management/README.md)、[09 — Security & Governance](../09-security-governance/README.md)。
 
 ## 決策與待確認事項
 
-**Confirmed。** Workspace 是平台管理及隔離單位。每個 Workspace 可擁有多個 Knowledge Base（KB）。來源綁定至指定 KB，App 可從同一 Workspace 的多個 KB 選用來源，並在一次查詢中取用各 KB 的授權內容。Canonical 獨立版控，回復會追加版本。[ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](https://app.notion.com/p/4262cf37e09d81569409f4168eefb8ea)。**Open。** 外部組織／來源對映、Wiki 與服務綁定基數、精確實體欄位、索引及跨庫一致性待評審。現行模型見 [03.2 — Workspace 與知識資源綁定](https://app.notion.com/p/4252cf37e09d81cf9013cd05f093cdb2)，引用與回復見 [03.3 — 來源 Lineage、版本與 Reference](https://app.notion.com/p/4252cf37e09d8125ad9bdb5b7f223fa3)。
+**Confirmed。** Workspace 是平台管理及隔離單位。每個 Workspace 可擁有多個 Knowledge Base（KB）。來源綁定至指定 KB，App 可從同一 Workspace 的多個 KB 選用來源，並在一次查詢中取用各 KB 的授權內容。Canonical 獨立版控，回復會追加版本。[ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。**Open。** 外部組織／來源對映、Wiki 與服務綁定基數、精確實體欄位、索引及跨庫一致性待評審。現行模型見 [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)，引用與回復見 [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)。
 
-來源跨 Workspace 共用處理結果僅屬後續候選設計，見 [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](https://app.notion.com/p/4252cf37e09d815aba3fd0d64a2dc63f)。決策狀態由 [91 — Architecture Decisions (ADR)](https://app.notion.com/p/4252cf37e09d81ed8574f4ffbb24df38) 維護。
+來源跨 Workspace 共用處理結果僅屬後續候選設計，見 [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)。決策狀態由 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md) 維護。
 
 ## 參考資料
 
-應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](https://app.notion.com/p/4252cf37e09d81a19168dfea357d0382)。
+應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
-[Knowledge Platform — Architecture & Capability Consolidation v0.1](https://app.notion.com/p/4252cf37e09d81d39d5ac90665eec868)、[KP Blueprint — Volume Boundary Audit v0.1](https://app.notion.com/p/4252cf37e09d813bba79dee4434f4edf)。
+[Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
 

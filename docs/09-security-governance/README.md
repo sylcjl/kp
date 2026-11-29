@@ -26,39 +26,39 @@
 
 ## 子頁導覽
 
-- [09.1 — 身分驗證與授權執行](https://app.notion.com/p/4252cf37e09d8128911fe7a91b64e801)
+- [09.1 — 身分驗證與授權執行](pages/09.1-身分驗證與授權執行.md)
 
 說明企業 SSO、公司 PDP、平台 PEP 與 API 憑證。
 
-- [09.2 — Workspace 隔離、資源角色與委派](https://app.notion.com/p/4252cf37e09d81deaaade7847d2b1f8d)
+- [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)
 
 說明 Workspace 的隔離邊界、Owner 關係，以及 Principal、Scope、Action 與企業角色的對照。
 
-- [09.3 — 來源 ACL 與衍生資料可見性](https://app.notion.com/p/4252cf37e09d8116b0f4f14ba0939302)
+- [09.3 — 來源 ACL 與衍生資料可見性](pages/09.3-來源-acl-與衍生資料可見性.md)
 
 說明上傳與讀取的獨立授權、App 來源範圍及後續多來源可見性。
 
-- [09.4 — Agent 執行身分與撤權](https://app.notion.com/p/4252cf37e09d81f9a5f3d71d70ad767e)
+- [09.4 — Agent 執行身分與撤權](pages/09.4-agent-執行身分與撤權.md)
 
 區分背景與代人執行，定義撤權與失效的責任。
 
-- [09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)
+- [09.5 — 治理權限、稽核與保留](pages/09.5-治理權限稽核與保留.md)
 
 界定品質處置、人審、發布、例外及稽核的權限。
 
 ## 跨卷依賴
 
-[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[04 — Platform Technical Architecture](https://app.notion.com/p/4252cf37e09d81f6b788dc164b09e6ed)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)、[10 — Operations & Administration](https://app.notion.com/p/4252cf37e09d81ebaeeff87ec8dbc339)。
+[03 — Knowledge Architecture](../03-knowledge-architecture/README.md)、[04 — Platform Technical Architecture](../04-platform-technical-architecture/README.md)、[06 — Knowledge Management](../06-knowledge-management/README.md)、[07 — Knowledge Evolution](../07-knowledge-evolution/README.md)、[08 — Agent & Knowledge Services](../08-agent-knowledge-services/README.md)、[10 — Operations & Administration](../10-operations/README.md)。
 
 ## 決策與待確認事項
 
 **Open：** 公司 PDP／SpiceDB 契約、來源權限傳播、授權狀態一致性及資產分享政策。跨 Workspace 處理結果重用仍是提案。
 
-相關決策：[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](https://app.notion.com/p/4252cf37e09d815aba3fd0d64a2dc63f)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](https://app.notion.com/p/4252cf37e09d81ed8574f4ffbb24df38)。
+相關決策：[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md)。
 
 ## 參考資料
 
-應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](https://app.notion.com/p/4252cf37e09d81a19168dfea357d0382)。
+應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
-[Knowledge Platform — Architecture & Capability Consolidation v0.1](https://app.notion.com/p/4252cf37e09d81d39d5ac90665eec868)、[KP Blueprint — Volume Boundary Audit v0.1](https://app.notion.com/p/4252cf37e09d813bba79dee4434f4edf)。
+[Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
 

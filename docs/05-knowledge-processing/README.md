@@ -18,35 +18,35 @@
 
 ## 子頁導覽
 
-- [05.1 — 來源 Connector、匯入與同步](https://app.notion.com/p/4252cf37e09d81399400dac238dffa8e)
+- [05.1 — 來源 Connector、匯入與同步](pages/05.1-來源-connector-匯入與同步.md)
 
 說明上傳 API 如何接收首版與新版、如何辨別作業結果，以及後續 Connector 的來源識別與權限訊號。
 
-- [05.2 — Data Pipeline、Projection 與重跑](https://app.notion.com/p/4252cf37e09d81adb62fe158e2b93342)
+- [05.2 — Data Pipeline、Projection 與重跑](pages/05.2-data-pipeline-projection-與重跑.md)
 
 說明正規化、衍生表示、Job 與失敗復原。
 
-- [05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)
+- [05.3 — Canonical 與 Wiki Quality Gate](pages/05.3-canonical-與-wiki-quality-gate.md)
 
 定義兩道檢查的輸出契約和失敗行為。
 
-- [05.4 — LLM Wiki Generate Profile 與重建](https://app.notion.com/p/4252cf37e09d81e6914ceca03d2f79a2)
+- [05.4 — LLM Wiki Generate Profile 與重建](pages/05.4-llm-wiki-generate-profile-與重建.md)
 
 說明預設、Preset、自訂、生成設定版控及候選產出。
 
 ## 跨卷依賴
 
-[02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba)、[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[04 — Platform Technical Architecture](https://app.notion.com/p/4252cf37e09d81f6b788dc164b09e6ed)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)、[10 — Operations & Administration](https://app.notion.com/p/4252cf37e09d81ebaeeff87ec8dbc339)。
+[02 — Product Definition & Capability Architecture](../02-product-definition/README.md)、[03 — Knowledge Architecture](../03-knowledge-architecture/README.md)、[04 — Platform Technical Architecture](../04-platform-technical-architecture/README.md)、[06 — Knowledge Management](../06-knowledge-management/README.md)、[09 — Security & Governance](../09-security-governance/README.md)、[10 — Operations & Administration](../10-operations/README.md)。
 
 ## 決策與待確認事項
 
 **Open：** Connector 順序、可重用階段、處理狀態儲存與增量重建規則。跨 Workspace 的處理結果重用仍是提案。
 
-相關決策：[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](https://app.notion.com/p/4252cf37e09d815aba3fd0d64a2dc63f)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](https://app.notion.com/p/4252cf37e09d81ed8574f4ffbb24df38)。
+相關決策：[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md)。
 
 ## 參考資料
 
-應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](https://app.notion.com/p/4252cf37e09d81a19168dfea357d0382)。
+應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
-[Knowledge Platform — Architecture & Capability Consolidation v0.1](https://app.notion.com/p/4252cf37e09d81d39d5ac90665eec868)、[KP Blueprint — Volume Boundary Audit v0.1](https://app.notion.com/p/4252cf37e09d813bba79dee4434f4edf)。
+[Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
 

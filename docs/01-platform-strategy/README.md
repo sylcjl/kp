@@ -6,7 +6,7 @@
 
 ## 目的
 
-確立 Knowledge Platform（KP）的企業使命、治理原則與長期價值。本卷回答「為什麼需要平台、平台負責什麼」。產品使用情境與能力由 [02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba) 維護。跨版本的交付分期見 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)，各版的範圍、排除項與驗收條件由對應的 Release 頁維護。
+確立 Knowledge Platform（KP）的企業使命、治理原則與長期價值。本卷回答「為什麼需要平台、平台負責什麼」。產品使用情境與能力由 [02 — Product Definition & Capability Architecture](../02-product-definition/README.md) 維護。跨版本的交付分期見 [02.2 — Release Roadmap｜版本與交付範圍](../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md)，各版的範圍、排除項與驗收條件由對應的 Release 頁維護。
 
 ## 範圍與責任邊界
 
@@ -31,11 +31,11 @@
 
 **大循環：** 擷取與轉換來源 → 整理和驗證可用知識 → 以服務提供 → 收集任務成效、回饋與證據 → 產生候選、評估並按政策核准 → 版本化發布，再供其他任務重用。這是知識複利的路徑，不要求每份資料都走到 Wisdom，也不是四個部署層。
 
-**後續產品目標（Confirmed，2026-11-29）：** 將 Knowledge Factory 納入 DIKW 大循環的長程方向，使平台能持續從實際工作與受授權來源中發現知識缺口，形成改善候選、驗證、治理及發布，讓後續獨立任務受益。這是既有知識複利目標的具體化，而非取代 DIKW/WKID 或新增部署層。版本與範圍以 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc) 為準；研究與待驗證機制見 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef)。實作方案、Feature ID 與版本待評審。
+**後續產品目標（Confirmed，2026-11-29）：** 將 Knowledge Factory 納入 DIKW 大循環的長程方向，使平台能持續從實際工作與受授權來源中發現知識缺口，形成改善候選、驗證、治理及發布，讓後續獨立任務受益。這是既有知識複利目標的具體化，而非取代 DIKW/WKID 或新增部署層。版本與範圍以 [02.2 — Release Roadmap｜版本與交付範圍](../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md) 為準；研究與待驗證機制見 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../90-research/pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md)。實作方案、Feature ID 與版本待評審。
 
 ### WKID 任務執行小循環（Task Execution Loop）與正式資產的界線
 
-Agent 從 Goal 與當前問題出發，由 Wisdom 層的 Skill 或 Workflow 選擇解法，再按需要取用 Knowledge、Information 或 Data。WKID 描述由目標帶動的逆向取用路徑，各層可按任務需要選用。任務內可調整的範圍僅限 Knowledge 與 Wisdom；Data 與 Information 維持唯讀。若要將任務成果升級為可跨任務重用的企業資產，須走評估與適用的發布治理流程。編修、重建、回寫及正式發布走各自的授權與治理流程。任務若需要重新匯入 Data，須先經人工核准。來源管理者或 Connector 依授權執行例行更新，與任務內的重新匯入分開處理；例行更新的核准方式由來源契約決定。獲明確委派的 Agent 可另行執行 Wiki 資產維護，留下可追溯的內容變更，發布依治理流程。見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](https://app.notion.com/p/4252cf37e09d812abe7be59ba4f62879)。
+Agent 從 Goal 與當前問題出發，由 Wisdom 層的 Skill 或 Workflow 選擇解法，再按需要取用 Knowledge、Information 或 Data。WKID 描述由目標帶動的逆向取用路徑，各層可按任務需要選用。任務內可調整的範圍僅限 Knowledge 與 Wisdom；Data 與 Information 維持唯讀。若要將任務成果升級為可跨任務重用的企業資產，須走評估與適用的發布治理流程。編修、重建、回寫及正式發布走各自的授權與治理流程。任務若需要重新匯入 Data，須先經人工核准。來源管理者或 Connector 依授權執行例行更新，與任務內的重新匯入分開處理；例行更新的核准方式由來源契約決定。獲明確委派的 Agent 可另行執行 Wiki 資產維護，留下可追溯的內容變更，發布依治理流程。見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](../91-architecture-decisions/pages/adr-km-至知識服務的七步邏輯流程與介面邊界.md)。
 
 ### 平台原則
 
@@ -52,19 +52,19 @@ PaaS 提供處理、資產和治理基礎；AaaS 提供 Agent／應用可使用�
 
 ### 術語
 
-Workspace 是 KP 的管理與資料隔離單位，也是平台所稱的租戶（Tenant）邊界。每個 Workspace 可擁有多個知識庫（Knowledge Base，KB），每個 KB 歸屬於一個 Workspace。Resource Binding 是將來源資源納入指定 KB 的動作。應用程式可選用所屬 Workspace 的一個或多個 KB，並限定各 KB 的來源範圍，合稱 App Knowledge Scope。使用者可透過該 App 在一次查詢中取用多個已選 KB 的內容。實際讀取仍須通過來源授權。決策見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](https://app.notion.com/p/4262cf37e09d81569409f4168eefb8ea)。實體關係見 [03.2 — Workspace 與知識資源綁定](https://app.notion.com/p/4252cf37e09d81cf9013cd05f093cdb2)。
+Workspace 是 KP 的管理與資料隔離單位，也是平台所稱的租戶（Tenant）邊界。每個 Workspace 可擁有多個知識庫（Knowledge Base，KB），每個 KB 歸屬於一個 Workspace。Resource Binding 是將來源資源納入指定 KB 的動作。應用程式可選用所屬 Workspace 的一個或多個 KB，並限定各 KB 的來源範圍，合稱 App Knowledge Scope。使用者可透過該 App 在一次查詢中取用多個已選 KB 的內容。實際讀取仍須通過來源授權。決策見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。實體關係見 [03.2 — Workspace 與知識資源綁定](../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
 
 Knowledge Asset 是受治理的知識資產；Representation 是資料或知識的表示；Projection 是由來源或 Canonical 產出的用途特定表示。DIKW 是概念模型，正式實體與版本在 03 定義。Wiki 索引／連結遍歷與獨立實體關係 KG 不同，後者交付另看 Roadmap。
 
 ## 跨卷依賴
 
-[02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba) 定義產品情境；[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4) 定義實體；[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72) 定義正式演進；[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c) 定義政策與授權。
+[02 — Product Definition & Capability Architecture](../02-product-definition/README.md) 定義產品情境；[03 — Knowledge Architecture](../03-knowledge-architecture/README.md) 定義實體；[07 — Knowledge Evolution](../07-knowledge-evolution/README.md) 定義正式演進；[09 — Security & Governance](../09-security-governance/README.md) 定義政策與授權。
 
 ## 決策與待確認事項
 
-**Confirmed：** 優先服務企業知識管理情境，資料來源可擴充。轉換內容或更換取用介面後，仍遵守來源授權。**Open：** 各交付型態的首批採用者、成功指標與回寫治理。看 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc) 的對應版本，不在本卷另列一份 Release 承諾。
+**Confirmed：** 優先服務企業知識管理情境，資料來源可擴充。轉換內容或更換取用介面後，仍遵守來源授權。**Open：** 各交付型態的首批採用者、成功指標與回寫治理。看 [02.2 — Release Roadmap｜版本與交付範圍](../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md) 的對應版本，不在本卷另列一份 Release 承諾。
 
 ## 參考資料
 
-原稿保留供追溯：[Knowledge Platform — DIKW & Knowledge Compounding](https://app.notion.com/p/4252cf37e09d8119aaa5fc50b4de27c2)、[Platform Foundation v0.1](https://app.notion.com/p/4252cf37e09d81f1bd6fc1b5113f12d5)；文件正文以本卷為準。
+原稿保留供追溯：[Knowledge Platform — DIKW & Knowledge Compounding](../92-working-notes/pages/knowledge-platform-dikw-knowledge-compounding.md)、[Platform Foundation v0.1](../92-working-notes/pages/platform-foundation-v0.1.md)；文件正文以本卷為準。
 
