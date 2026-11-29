@@ -21,7 +21,7 @@
 
 將測試集、評估結果與版本差異納入改善候選的證據，衡量知識時效、正確性及回歸。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[10 — Operations & Administration](https://app.notion.com/p/4252cf37e09d81ebaeeff87ec8dbc339)。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[10 — Operations & Administration](../../10-operations/README.md)。
 
 ## 限制與驗證要求
 

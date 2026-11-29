@@ -21,7 +21,7 @@
 
 作為研究分類、術語與評估框架參考；不單憑綜述形成架構決策。
 
-相關卷：[01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)。
+相關卷：[01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)。
 
 ## 限制與驗證要求
 

@@ -21,7 +21,7 @@
 
 對照 KP 知識單元是否保有高階原則及具體證據，測試分層檢索效果。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、External Agent Platform。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

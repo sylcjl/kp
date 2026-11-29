@@ -21,7 +21,7 @@
 
 對照 05 Wiki 編譯、08 Agent-native retrieval、07 錯誤回饋；驗證不同 Schema 與實際企業 KM 的跨文件查詢、來源追溯及版本一致性。
 
-相關卷：[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)。
+相關卷：[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[06 — Knowledge Management](../../06-knowledge-management/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)。
 
 ## 限制與驗證要求
 

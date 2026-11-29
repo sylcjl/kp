@@ -21,7 +21,7 @@
 
 借鑑最終狀態驗證、Trajectory Logging 及 recovery 評測；GUI benchmark 不直接等同 KP API 測試。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[10 — Operations & Administration](https://app.notion.com/p/4252cf37e09d81ebaeeff87ec8dbc339)、External Agent Platform。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[10 — Operations & Administration](../../10-operations/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

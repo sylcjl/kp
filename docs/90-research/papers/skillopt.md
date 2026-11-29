@@ -21,7 +21,7 @@
 
 保留對照實驗候選，先核查正式來源與比較設計。
 
-相關卷：[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)、External Agent Platform。
+相關卷：[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 
