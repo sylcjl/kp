@@ -6,7 +6,7 @@
 
 ## 決策更新（Confirmed｜2026-11-28）
 
-Workspace 即 Tenant：單一管理隔離實體，UI 稱 Workspace。每個 Workspace 可擁有多個 Knowledge Base。Resource Binding 是把來源納入指定 KB 的配置動作。App 可從同一 Workspace 的多個 KB 選用來源，形成自己的 Knowledge Scope，並在一次查詢中跨所選 KB 取用授權內容。原先把 App Knowledge Scope 稱為 KB、並據此排除 KB 身分的定義已被取代（Superseded）。歸屬與待決的實體模型見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](https://app.notion.com/p/4262cf37e09d81569409f4168eefb8ea)。保留 Workspace → App → Wiki／RAG 的配置體驗，來源與處理結果透過參照連結；不因此授予跨 Workspace 讀權。具體模型見 [03.2 — Workspace 與知識資源綁定](https://app.notion.com/p/4252cf37e09d81cf9013cd05f093cdb2)。
+Workspace 即 Tenant：單一管理隔離實體，UI 稱 Workspace。每個 Workspace 可擁有多個 Knowledge Base。Resource Binding 是把來源納入指定 KB 的配置動作。App 可從同一 Workspace 的多個 KB 選用來源，形成自己的 Knowledge Scope，並在一次查詢中跨所選 KB 取用授權內容。原先把 App Knowledge Scope 稱為 KB、並據此排除 KB 身分的定義已被取代（Superseded）。歸屬與待決的實體模型見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。保留 Workspace → App → Wiki／RAG 的配置體驗，來源與處理結果透過參照連結；不因此授予跨 Workspace 讀權。具體模型見 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
 
 **已確認｜v1 App 配置。** 維護者可在 App 設定頁自助從 Workspace KB 選用同一既有 KM 已納管的多個 Space，加選或移除後儲存，再次開啟可核對該 App 生效的 Space 集合。跨獨立來源與其他 Provider 的綁定擴充列入 backlog。各資源角色、服務綁定基數及實體資料模型仍待評審。
 
@@ -45,11 +45,11 @@ Serving Release 記錄有效的 Agent/Harness 配置版本（模型、Prompt、�
 
 固定一 Wiki 一 Agent／API／Chat 設計易懂，但會讓版本、權限與回饋被複製，且難表達一個 App 的 Hybrid 查詢。統一綁定提高追溯能力，但多一個設定與授權檢查點。驗證同一發布版從 GUI、Agent、API 查詢時結果維持相同 ACL；三入口的回饋能進同一佇列，且不以入口或 App Owner 身分擴權。統一回饋的交付版本、試行入口、佇列責任人及服務基數待評審。
 
-參見 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](https://app.notion.com/p/4252cf37e09d81c3b173ca1d4d02ed41)、[ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本](https://app.notion.com/p/4252cf37e09d81e2bea3e3d0b6d0ca76)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](https://app.notion.com/p/4252cf37e09d81a9ab22e3589a6312ae)、[WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](https://app.notion.com/p/4252cf37e09d8140bccdf24a5fd623c6)。
+參見 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](adr-workspace-資源授權與-application-agent-身分.md)、[ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本](adr-llm-wiki-生成設定的作用範圍與版本.md)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](adr-依風險分流的知識發布-gating-policy.md)、[WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](../../90-research/pages/weknora-nashsu-openwiki-與-gitbook-對照.md)。
 
 ## Resource Management & Knowledge Scope（Proposed｜2026-11-28）
 
 保留 Workspace → App → Wiki／RAG 的產品導覽與配置關係，但不以此作底層資料複製或強制所有權階層。Workspace 構成管理隔離邊界。App 從所屬 Workspace 的一個或多個 KB 選用來源，形成 App Knowledge Scope。Wiki Generate Profile、Retrieval Profile、Serving Binding 可在其中再限縮。Wiki 是可獨立版本化的資產，RAG Representation 可受控重用，Retrieval Profile 則是應用設定。Binding 不授予來源讀權。Named Scope、跨 App 資產共享及動態個人 Scope 不納入 MVP 承諾。
 
-來源異質性由 Source Resource Descriptor 與 Resource Selection 契約吸收，不強制所有來源映射成 Space 或 Dataset。詳見 [03.2 — Workspace 與知識資源綁定](https://app.notion.com/p/4252cf37e09d81cf9013cd05f093cdb2)、[05.1 — 來源 Connector、匯入與同步](https://app.notion.com/p/4252cf37e09d81399400dac238dffa8e)、[11.1 — Console 導覽與管理體驗](https://app.notion.com/p/4252cf37e09d81d2b2d2d6636ebcec31)、[09.2 — Workspace 隔離、資源角色與委派](https://app.notion.com/p/4252cf37e09d81deaaade7847d2b1f8d)。沿用 SRC-01、SRC-02、PLAT-01、PLAT-02、SEC-01；不改 Release Roadmap。
+來源異質性由 Source Resource Descriptor 與 Resource Selection 契約吸收，不強制所有來源映射成 Space 或 Dataset。詳見 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)、[05.1 — 來源 Connector、匯入與同步](../../05-knowledge-processing/pages/05.1-來源-connector-匯入與同步.md)、[11.1 — Console 導覽與管理體驗](../../11-ui-ux-applications/pages/11.1-console-導覽與管理體驗.md)、[09.2 — Workspace 隔離、資源角色與委派](../../09-security-governance/pages/09.2-workspace-隔離資源角色與委派.md)。沿用 SRC-01、SRC-02、PLAT-01、PLAT-02、SEC-01；不改 Release Roadmap。
 

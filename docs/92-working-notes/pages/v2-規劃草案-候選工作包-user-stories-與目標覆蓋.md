@@ -4,19 +4,19 @@
 > Notion ID: `4252cf37e09d8170ab32fc2921636cd2` — Notion is authoritative.
 
 
-**歷史彙整稿。** 每個工作包已拆成 Release 的直屬子頁；閱讀與維護請進 [v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e) 的「工作包一覽」。下文保留先前「Wiki 維護深化」的候選盤點。現行 v2 以 Knowledge Feedback 實現 WKID 任務執行小循環，請以上述 Release 為準。
+**歷史彙整稿。** 每個工作包已拆成 Release 的直屬子頁；閱讀與維護請進 [v2｜Knowledge Feedback 與 WKID 小循環](../../02-product-definition/pages/v2-knowledge-feedback-與-wkid-小循環.md) 的「工作包一覽」。下文保留先前「Wiki 維護深化」的候選盤點。現行 v2 以 Knowledge Feedback 實現 WKID 任務執行小循環，請以上述 Release 為準。
 
 ## 目的與維護邊界
 
 **候選，未承諾交付。** 基礎人員和 Agent 編寫均已列入 v1；v2 未確認增量、驗收、團隊或日期。暫無新來源／索引（WP1）或獨立新授權產品（WP5）；若選進階工作線，驗既有權限與安全邊界。
 
-能力定義：[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597)；跨版對照：[02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)；正式版本範圍與驗收只看 [v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e)。本頁維護工作包與驗證例，不另立版本承諾。
+能力定義：[02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md)；跨版對照：[02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md)；正式版本範圍與驗收只看 [v2｜Knowledge Feedback 與 WKID 小循環](../../02-product-definition/pages/v2-knowledge-feedback-與-wkid-小循環.md)。本頁維護工作包與驗證例，不另立版本承諾。
 
 ## 各工作包的 User Stories
 
 ### v2 候選 WP0｜增量定義（未承諾）
 
-設計與驗收來源：[v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e)、[12.2 — 契約測試、整合驗證與證據](https://app.notion.com/p/4252cf37e09d815496eaf40028dec7ec)。
+設計與驗收來源：[v2｜Knowledge Feedback 與 WKID 小循環](../../02-product-definition/pages/v2-knowledge-feedback-與-wkid-小循環.md)、[12.2 — 契約測試、整合驗證與證據](../../12-engineering-implementation/pages/12.2-契約測試整合驗證與證據.md)。
 
 **Story 2-0-01** · ASSET-02／QLT-02／GOV-02／FB-01
 
@@ -27,7 +27,7 @@
 
 ### v2 候選 WP2｜進階品質證據（未承諾）
 
-設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)、[07.2 — Wiki Human Review 與發布決策](https://app.notion.com/p/4252cf37e09d81ddb2dddd7822e1321e)。
+設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](../../05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md)、[07.2 — Wiki Human Review 與發布決策](../../07-knowledge-evolution/pages/07.2-wiki-human-review-與發布決策.md)。
 
 **Story 2-2-01** · QLT-02
 
@@ -38,7 +38,7 @@
 
 ### v2 候選 WP3｜進階 Wiki 維護（未承諾）
 
-設計與驗收來源：[06.3 — Wiki 編修與人員／Agent 協作](https://app.notion.com/p/4252cf37e09d8138b2ecd3853b461a32)、[06.2 — Wiki 候選、發布與回復](https://app.notion.com/p/4252cf37e09d819d874feb2f3035793c)。
+設計與驗收來源：[06.3 — Wiki 編修與人員／Agent 協作](../../06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md)、[06.2 — Wiki 候選、發布與回復](../../06-knowledge-management/pages/06.2-wiki-候選發布與回復.md)。
 
 **Story 2-3-01** · ASSET-02／ASSET-01
 
@@ -49,7 +49,7 @@
 
 ### v2 候選 WP4｜人審分流與回復治理（未承諾）
 
-設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)、[07.2 — Wiki Human Review 與發布決策](https://app.notion.com/p/4252cf37e09d81ddb2dddd7822e1321e)、[09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)。
+設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](../../05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md)、[07.2 — Wiki Human Review 與發布決策](../../07-knowledge-evolution/pages/07.2-wiki-human-review-與發布決策.md)、[09.5 — 治理權限、稽核與保留](../../09-security-governance/pages/09.5-治理權限稽核與保留.md)。
 
 **Story 2-4-01** · GOV-02
 
@@ -60,7 +60,7 @@
 
 ### v2 候選 WP6｜進階 Agent 協作與回饋（未承諾）
 
-設計與驗收來源：[08.2 — 服務介面與呼叫者契約](https://app.notion.com/p/4252cf37e09d81729aaad895eef4d147)、[v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e)。
+設計與驗收來源：[08.2 — 服務介面與呼叫者契約](../../08-agent-knowledge-services/pages/08.2-服務介面與呼叫者契約.md)、[v2｜Knowledge Feedback 與 WKID 小循環](../../02-product-definition/pages/v2-knowledge-feedback-與-wkid-小循環.md)。
 
 **Story 2-6-01** · FB-01／ASSET-02／GOV-02
 

@@ -4,7 +4,7 @@
 > Notion ID: `4252cf37e09d81f1bd6fc1b5113f12d5` — Notion is authoritative.
 
 
-> **文件定位：v0.1 歷史參考。** 策略、平台定位與 DIKW 的主要維護位置為 [01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)；產品責任與優先順序以 [02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba) 為入口。以下保留當時的設計與目錄脈絡，不作為平行維護版本。
+> **文件定位：v0.1 歷史參考。** 策略、平台定位與 DIKW 的主要維護位置為 [01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md)；產品責任與優先順序以 [02 — Product Definition & Capability Architecture](../../02-product-definition/README.md) 為入口。以下保留當時的設計與目錄脈絡，不作為平行維護版本。
 
 ## 1. Executive Summary
 

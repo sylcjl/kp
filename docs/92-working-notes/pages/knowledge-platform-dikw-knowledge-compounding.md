@@ -4,7 +4,7 @@
 > Notion ID: `4252cf37e09d8119aaa5fc50b4de27c2` — Notion is authoritative.
 
 
-> **文件定位：概念沿革。** DIKW 與知識複利的現行入口為 [01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)；領域模型、演進與治理分別見 [03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)。下文保留早期概念描述；Data re-ingestion 是否一律需要人工核准仍待 05／09 確認，不以此歷史稿視為已接受的架構決策。
+> **文件定位：概念沿革。** DIKW 與知識複利的現行入口為 [01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md)；領域模型、演進與治理分別見 [03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[09 — Security & Governance](../../09-security-governance/README.md)。下文保留早期概念描述；Data re-ingestion 是否一律需要人工核准仍待 05／09 確認，不以此歷史稿視為已接受的架構決策。
 
 企業級 Knowledge Platform 的核心使命，是將企業多模態知識資產持續轉換、治理、沉澱，並以 RAG、LLM Wiki、Knowledge Graph、Agent、API、MCP、A2A 等形式提供服務。平台涵蓋 PaaS、AaaS、SaaS 能力，形成企業知識複利的基礎。
 

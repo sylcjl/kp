@@ -11,7 +11,7 @@
 
 **Confirmed（流程要求）：** Canonical 在步驟 3 完成後、進入步驟 4 Projection 前，必須經過 Quality Gate。LLM Wiki 在步驟 5 產出候選版後、對步驟 6 正式供應前，必須有 Quality Gate 與 Human Review 機制。本次不將 Wiki 的 Human Review 要求擴張到 RAG、KG 或 Canonical。
 
-本 ADR 只提議 Wiki 知識發布的分流方式，不定義 Canonical 的處置角色；風險分流、允許低風險自動放行的條件及必審類型尚待批准。見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](https://app.notion.com/p/4252cf37e09d812abe7be59ba4f62879)。
+本 ADR 只提議 Wiki 知識發布的分流方式，不定義 Canonical 的處置角色；風險分流、允許低風險自動放行的條件及必審類型尚待批准。見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](adr-km-至知識服務的七步邏輯流程與介面邊界.md)。
 
 ## 背景與變更範圍
 
@@ -26,13 +26,13 @@
 
 ## Wiki 編修的候選流程（Proposed）
 
-v1 的人員與 Agent 在授權範圍編寫 Wiki，仍須遵守既有品質、適用人審與正式發布邊界。以下是候選流程提案；Agent 編寫能力已確認，送審／發布權與角色規則仍待決。候選先綁定基準版、差異、來源證據及提報人；通過 Quality Gate 後依規則分流。基準版已更新則先處理衝突；確認可見性、編輯與發布權後才發布新版本，並保留回復軌跡。任何修改都不隱含回寫 KM。借 WeKnora 的版本／問題清單、GitBook 的 Change Request／合併檢查與 Nashsu 的非同步佇列。參見 [WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](https://app.notion.com/p/4252cf37e09d8140bccdf24a5fd623c6)。
+v1 的人員與 Agent 在授權範圍編寫 Wiki，仍須遵守既有品質、適用人審與正式發布邊界。以下是候選流程提案；Agent 編寫能力已確認，送審／發布權與角色規則仍待決。候選先綁定基準版、差異、來源證據及提報人；通過 Quality Gate 後依規則分流。基準版已更新則先處理衝突；確認可見性、編輯與發布權後才發布新版本，並保留回復軌跡。任何修改都不隱含回寫 KM。借 WeKnora 的版本／問題清單、GitBook 的 Change Request／合併檢查與 Nashsu 的非同步佇列。參見 [WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](../../90-research/pages/weknora-nashsu-openwiki-與-gitbook-對照.md)。
 
 ## 研究參考（不構成流程決策）
 
 [OpenWiki Ledger](https://github.com/langchain-ai/openwiki/blob/main/evals/ledger/README.md) 是離線評估，重播 Git Checkpoint 並檢查固定 Wiki 快照的主張與來源證據，可借鑑來源更新後辨識過時內容及保留品質證據。[Grounded Claims](https://github.com/langchain-ai/openwiki/blob/main/openwiki/concepts/grounded-claims.md) 的版本化證據目前限定 repository code wiki，不證明企業 KM Connector 或其 ACL 流程可直接套用。Wiki Quality Gate 與 Human Review 的程序、角色、門檻均待定；Canonical 處置不由本 ADR 決議。
 
-**v0.5 設計位置：** [05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802) 維護品質結果契約，[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72) 維護發布決策，[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6) 維護候選／正式版切換。本草案仍是 Proposed，未選定品質門檻、必審規則或角色。
+**v0.5 設計位置：** [05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md) 維護品質結果契約，[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md) 維護發布決策，[06 — Knowledge Management](../../06-knowledge-management/README.md) 維護候選／正式版切換。本草案仍是 Proposed，未選定品質門檻、必審規則或角色。
 
 ## 替代方案與代價
 
@@ -42,13 +42,13 @@ v1 的人員與 Agent 在授權範圍編寫 Wiki，仍須遵守既有品質、�
 
 若上述分流方案獲核准，可測試自動處理格式修正及 Agent 修改 SOP 的人審路徑。來源撤權則不得發布，若已發布須先限制曝光。觀測人工審核比例、等待時間、撤回率和放行錯誤；待確認政策維護者、審核 SLA、不同知識類型的風險分類及聲明級證據要求。
 
-關聯：[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)、[11 — UI/UX & Applications](https://app.notion.com/p/4252cf37e09d81d4b7b3f65165c751f6)。
+關聯：[06 — Knowledge Management](../../06-knowledge-management/README.md)、[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[09 — Security & Governance](../../09-security-governance/README.md)、[11 — UI/UX & Applications](../../11-ui-ux-applications/README.md)。
 
 ## 來源
 
-[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](https://app.notion.com/p/4252cf37e09d81a19168dfea357d0382)。
+[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
 ## 設計子頁
 
-[05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)、[07.2 — Wiki Human Review 與發布決策](https://app.notion.com/p/4252cf37e09d81ddb2dddd7822e1321e)、[09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)。此處只提供設計入口，不變更決策狀態。
+[05.3 — Canonical 與 Wiki Quality Gate](../../05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md)、[07.2 — Wiki Human Review 與發布決策](../../07-knowledge-evolution/pages/07.2-wiki-human-review-與發布決策.md)、[09.5 — 治理權限、稽核與保留](../../09-security-governance/pages/09.5-治理權限稽核與保留.md)。此處只提供設計入口，不變更決策狀態。
 

@@ -4,19 +4,19 @@
 > Notion ID: `4252cf37e09d81558071fc80224960d1` — Notion is authoritative.
 
 
-**歷史彙整稿。** 每個工作包已拆成 Release 的直屬子頁；閱讀與維護請進 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be) 的「工作包一覽」。下文只供追溯。
+**歷史彙整稿。** 每個工作包已拆成 Release 的直屬子頁；閱讀與維護請進 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](../../02-product-definition/pages/v1-文字向量-hybrid-rag-與可編修-llm-wiki.md) 的「工作包一覽」。下文只供追溯。
 
 ## 目的與維護邊界
 
 **工作包／Stories 草案。** 七組是建議分工，不是團隊指派。v1 有權人員和明確授權的 Agent 都需能寫入實際 KP Wiki 變更；Agent 讀取、編寫與發布分權。
 
-能力定義：[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597)；跨版對照：[02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)；正式版本範圍與驗收只看 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。本頁維護工作包與驗證例，不另立版本承諾。
+能力定義：[02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md)；跨版對照：[02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md)；正式版本範圍與驗收只看 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](../../02-product-definition/pages/v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。本頁維護工作包與驗證例，不另立版本承諾。
 
 ## 各工作包的 User Stories
 
 ### v1 WP0｜整合驗收（建議）
 
-設計與驗收來源：[12.2 — 契約測試、整合驗證與證據](https://app.notion.com/p/4252cf37e09d815496eaf40028dec7ec)、[v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。
+設計與驗收來源：[12.2 — 契約測試、整合驗證與證據](../../12-engineering-implementation/pages/12.2-契約測試整合驗證與證據.md)、[v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](../../02-product-definition/pages/v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。
 
 **Story 1-0-01** · RAG-01／HYB-01／WIKI-01／ASSET-02／REF-01／SEC-01
 
@@ -27,7 +27,7 @@
 
 ### v1 WP1｜文件索引與來源處理（建議）
 
-設計與驗收來源：[05.2 — Data Pipeline、Projection 與重跑](https://app.notion.com/p/4252cf37e09d81adb62fe158e2b93342)、[03.3 — 來源 Lineage、版本與 Reference](https://app.notion.com/p/4252cf37e09d8125ad9bdb5b7f223fa3)、[08.1 — Knowledge Serving、Retrieval 與 Reference](https://app.notion.com/p/4252cf37e09d8103829df65250fddf18)。
+設計與驗收來源：[05.2 — Data Pipeline、Projection 與重跑](../../05-knowledge-processing/pages/05.2-data-pipeline-projection-與重跑.md)、[03.3 — 來源 Lineage、版本與 Reference](../../03-knowledge-architecture/pages/03.3-來源-lineage-版本與-reference.md)、[08.1 — Knowledge Serving、Retrieval 與 Reference](../../08-agent-knowledge-services/pages/08.1-knowledge-serving-retrieval-與-reference.md)。
 
 **Story 1-1-01** · PIPE-02／RAG-01／REF-01
 
@@ -38,7 +38,7 @@
 
 ### v1 WP2｜Wiki 編寫品質與檢索取證（建議）
 
-設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)、[08.1 — Knowledge Serving、Retrieval 與 Reference](https://app.notion.com/p/4252cf37e09d8103829df65250fddf18)、[12.2 — 契約測試、整合驗證與證據](https://app.notion.com/p/4252cf37e09d815496eaf40028dec7ec)。
+設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](../../05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md)、[08.1 — Knowledge Serving、Retrieval 與 Reference](../../08-agent-knowledge-services/pages/08.1-knowledge-serving-retrieval-與-reference.md)、[12.2 — 契約測試、整合驗證與證據](../../12-engineering-implementation/pages/12.2-契約測試整合驗證與證據.md)。
 
 **Story 1-2-01** · QLT-02／ASSET-02／REF-01
 
@@ -56,7 +56,7 @@
 
 ### v1 WP3｜Wiki 編寫與資產版本（建議）
 
-設計與驗收來源：[06.3 — Wiki 編修與人員／Agent 協作](https://app.notion.com/p/4252cf37e09d8138b2ecd3853b461a32)、[06.2 — Wiki 候選、發布與回復](https://app.notion.com/p/4252cf37e09d819d874feb2f3035793c)、[11.3 — Wiki 設定、編修與審核介面](https://app.notion.com/p/4252cf37e09d81e5ac10cdf07a6369c6)。
+設計與驗收來源：[06.3 — Wiki 編修與人員／Agent 協作](../../06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md)、[06.2 — Wiki 候選、發布與回復](../../06-knowledge-management/pages/06.2-wiki-候選發布與回復.md)、[11.3 — Wiki 設定、編修與審核介面](../../11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md)。
 
 **Story 1-3-01** · ASSET-02／REF-01
 
@@ -81,7 +81,7 @@
 
 ### v1 WP4｜編寫後的審核與發布（建議）
 
-設計與驗收來源：[07.2 — Wiki Human Review 與發布決策](https://app.notion.com/p/4252cf37e09d81ddb2dddd7822e1321e)、[09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](https://app.notion.com/p/4252cf37e09d81a9ab22e3589a6312ae)。
+設計與驗收來源：[07.2 — Wiki Human Review 與發布決策](../../07-knowledge-evolution/pages/07.2-wiki-human-review-與發布決策.md)、[09.5 — 治理權限、稽核與保留](../../09-security-governance/pages/09.5-治理權限稽核與保留.md)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](../../91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md)。
 
 **Story 1-4-01** · GOV-02／QLT-02／ASSET-02
 
@@ -92,7 +92,7 @@
 
 ### v1 WP5｜RAG ACL 與人員／Agent 編寫授權（建議）
 
-設計與驗收來源：[09.1 — 身分驗證與授權執行](https://app.notion.com/p/4252cf37e09d8128911fe7a91b64e801)、[09.4 — Agent 執行身分與撤權](https://app.notion.com/p/4252cf37e09d81f9a5f3d71d70ad767e)、[09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)。
+設計與驗收來源：[09.1 — 身分驗證與授權執行](../../09-security-governance/pages/09.1-身分驗證與授權執行.md)、[09.4 — Agent 執行身分與撤權](../../09-security-governance/pages/09.4-agent-執行身分與撤權.md)、[09.5 — 治理權限、稽核與保留](../../09-security-governance/pages/09.5-治理權限稽核與保留.md)。
 
 **Story 1-5-01** · SEC-01／HYB-01
 
@@ -110,7 +110,7 @@
 
 ### v1 WP6｜檢索、Wiki 取用與 Agent 編寫入口（建議）
 
-設計與驗收來源：[08.1 — Knowledge Serving、Retrieval 與 Reference](https://app.notion.com/p/4252cf37e09d8103829df65250fddf18)、[08.2 — 服務介面與呼叫者契約](https://app.notion.com/p/4252cf37e09d81729aaad895eef4d147)、[11.2 — Wiki Reader、搜尋、Reference 與 Chat](https://app.notion.com/p/4252cf37e09d81e8a7c8f8db95568b12)、[11.3 — Wiki 設定、編修與審核介面](https://app.notion.com/p/4252cf37e09d81e5ac10cdf07a6369c6)。
+設計與驗收來源：[08.1 — Knowledge Serving、Retrieval 與 Reference](../../08-agent-knowledge-services/pages/08.1-knowledge-serving-retrieval-與-reference.md)、[08.2 — 服務介面與呼叫者契約](../../08-agent-knowledge-services/pages/08.2-服務介面與呼叫者契約.md)、[11.2 — Wiki Reader、搜尋、Reference 與 Chat](../../11-ui-ux-applications/pages/11.2-wiki-reader-搜尋-reference-與-chat.md)、[11.3 — Wiki 設定、編修與審核介面](../../11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md)。
 
 **Story 1-6-01** · HYB-01／RAG-01／REF-01
 

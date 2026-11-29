@@ -4,7 +4,7 @@
 > Notion ID: `4252cf37e09d81988951fa984730cbac` — Notion is authoritative.
 
 
-> **文件定位：v0.1 能力明細與歷史參考。** 正式產品入口為 [02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba)。以下保留 D1–D9 定義、旅程及原始優先順序供追溯；P0–P2 為 Proposed，不等同交付承諾。畫面、外部服務及工程細節分別由 [11 — UI/UX & Applications](https://app.notion.com/p/4252cf37e09d81d4b7b3f65165c751f6)、[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)、[12 — Engineering & Implementation](https://app.notion.com/p/4252cf37e09d8189bfcdc7f985b2127f) 維護。
+> **文件定位：v0.1 能力明細與歷史參考。** 正式產品入口為 [02 — Product Definition & Capability Architecture](../../02-product-definition/README.md)。以下保留 D1–D9 定義、旅程及原始優先順序供追溯；P0–P2 為 Proposed，不等同交付承諾。畫面、外部服務及工程細節分別由 [11 — UI/UX & Applications](../../11-ui-ux-applications/README.md)、[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)、[12 — Engineering & Implementation](../../12-engineering-implementation/README.md) 維護。
 
 > **Status:** Working baseline / Proposed. This is a product capability definition, not a finalized implementation or technology decision. Capabilities are grouped by domain; delivery priorities are indicative.
 

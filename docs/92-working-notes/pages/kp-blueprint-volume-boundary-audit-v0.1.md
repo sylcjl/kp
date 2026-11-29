@@ -67,5 +67,5 @@
 
 ## 來源
 
-[Knowledge Platform](https://app.notion.com/p/4252cf37e09d8157a41ecf215e60da38) 與其 01–12 主頁；[93 — KP Agent 書寫規範（中文版）](https://app.notion.com/p/4252cf37e09d818db7b4ef50494ad1fc)。
+[Knowledge Platform](../../00-kp-index.md) 與其 01–12 主頁；[93 — KP Agent 書寫規範（中文版）](../../93-writing-guidelines/README.md)。
 

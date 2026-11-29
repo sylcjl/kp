@@ -8,7 +8,7 @@
 
 **Confirmed · 2026-11-28**　每個 Workspace 可擁有多個 Knowledge Base（KB），每個 KB 歸屬於一個 Workspace。Resource Binding 是把選定來源納入指定 KB 的配置動作。同一 Workspace 的 Application 可選用一個或多個 KB，並於一次查詢中檢索其選用的 KB。跨各 KB 選用的來源範圍合稱 App Knowledge Scope。
 
-本決策取代先前將 KB 定義為 App Knowledge Scope 的段落。原決策關於 Workspace 隔離、App 服務綁定與 Wiki 發布的各項狀態仍依原頁維護。[ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋](https://app.notion.com/p/4252cf37e09d817ab743c84fb7c65522)。
+本決策取代先前將 KB 定義為 App Knowledge Scope 的段落。原決策關於 Workspace 隔離、App 服務綁定與 Wiki 發布的各項狀態仍依原頁維護。[ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋](adr-workspace-application-wiki-的服務綁定與統一回饋.md)。
 
 ## 從來源到應用
 
@@ -41,5 +41,5 @@ v0.5 在既有 Workspace 下以預配置的 KB 來源和固定 App 範圍驗證 
 
 **Open**　查詢與管理 API、管理介面、跨 KB 檢索的實作及交付版本待決。
 
-[03.2 — Workspace 與知識資源綁定](https://app.notion.com/p/4252cf37e09d81cf9013cd05f093cdb2)　[02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)　[09.2 — Workspace 隔離、資源角色與委派](https://app.notion.com/p/4252cf37e09d81deaaade7847d2b1f8d)
+[03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)　[02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md)　[09.2 — Workspace 隔離、資源角色與委派](../../09-security-governance/pages/09.2-workspace-隔離資源角色與委派.md)
 

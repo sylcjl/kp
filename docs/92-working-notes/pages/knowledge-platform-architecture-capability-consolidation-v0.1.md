@@ -4,7 +4,7 @@
 > Notion ID: `4252cf37e09d81d39d5ac90665eec868` — Notion is authoritative.
 
 
-> **文件定位：原始工作稿，非正式決策。** 已整理的內容由 [02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba)、[04 — Platform Technical Architecture](https://app.notion.com/p/4252cf37e09d81f6b788dc164b09e6ed)、[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6) 維護；外部比較從 [90 — Research & Reference](https://app.notion.com/p/4252cf37e09d81dc86dadefe2dfbe2e9) 進入。下文保留資料與研究脈絡；技術比較或舊說法不代表架構已定案。
+> **文件定位：原始工作稿，非正式決策。** 已整理的內容由 [02 — Product Definition & Capability Architecture](../../02-product-definition/README.md)、[04 — Platform Technical Architecture](../../04-platform-technical-architecture/README.md)、[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[06 — Knowledge Management](../../06-knowledge-management/README.md) 維護；外部比較從 [90 — Research & Reference](../../90-research/README.md) 進入。下文保留資料與研究脈絡；技術比較或舊說法不代表架構已定案。
 
 > Working consolidation of previously discussed platform design decisions and capability ideas. This is an evidence-backed working draft, not a final architecture decision record. Confirmed direction, proposals, and open decisions are distinguished.
 
