@@ -21,7 +21,7 @@
 
 評估從使用回饋改善記憶抽取、合併與裁剪規則；可借鑑 KP 的 Generate Tuning 與候選評估，需分開 Runtime 的記憶政策。
 
-相關卷：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、External Agent Platform。
+相關卷：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、External Agent Platform。
 
 ## 限制與驗證要求
 

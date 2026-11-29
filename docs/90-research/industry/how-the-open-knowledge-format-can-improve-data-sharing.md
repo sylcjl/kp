@@ -13,7 +13,7 @@
 
 ## Contribution
 
-Open Knowledge Format（OKF）v0.1 使用目錄與 Markdown、YAML frontmatter（type）、連結，選用 index/log；提供 BigQuery metadata（schema、join 關係）等示例及參考 enrich agent/visualizer。區分知識生產者、消費者。相較 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef) 的 OpenWiki/Context Hub，重點是跨系統交換表示而非完整知識維護產品。
+Open Knowledge Format（OKF）v0.1 使用目錄與 Markdown、YAML frontmatter（type）、連結，選用 index/log；提供 BigQuery metadata（schema、join 關係）等示例及參考 enrich agent/visualizer。區分知識生產者、消費者。相較 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md) 的 OpenWiki/Context Hub，重點是跨系統交換表示而非完整知識維護產品。
 
 ## Evidence & Limitations
 
@@ -25,7 +25,7 @@ Open Knowledge Format（OKF）v0.1 使用目錄與 Markdown、YAML frontmatter�
 
 ## KP Impact — 直接／High（Proposed）
 
-[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef)、[01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)、[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) WIKI-01/02、REF-01。可作為外部匯入／匯出 representation；保留內部 Canonical、來源 ID、版本與授權。
+[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md)、[01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md)、[02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md) WIKI-01/02、REF-01。可作為外部匯入／匯出 representation；保留內部 Canonical、來源 ID、版本與授權。
 
 ## Recommendation
 

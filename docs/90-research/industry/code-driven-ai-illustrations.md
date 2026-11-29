@@ -25,7 +25,7 @@
 
 ## KP Impact — 間接／Medium（Proposed）
 
-對照 [01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5) 的多 representation 原則；可研究可版本化圖文來源及渲染輸出，不預設新增交付。
+對照 [01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md) 的多 representation 原則；可研究可版本化圖文來源及渲染輸出，不預設新增交付。
 
 ## Recommendation
 
