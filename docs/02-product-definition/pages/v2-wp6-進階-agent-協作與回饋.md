@@ -4,11 +4,11 @@
 > Notion ID: `4252cf37e09d8195a572f9f4fc98bb24` — Notion is authoritative.
 
 
-**2-B 主目標的建議分工，故事與驗收待確認。** 版本範圍與驗收見 [v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e)。對照編號：2-B。
+**2-B 主目標的建議分工，故事與驗收待確認。** 版本範圍與驗收見 [v2｜Knowledge Feedback 與 WKID 小循環](v2-knowledge-feedback-與-wkid-小循環.md)。對照編號：2-B。
 
 ## User Stories 與工作交付
 
-設計與驗收來源：[08.3 — Serving Binding、回饋與版本端點](https://app.notion.com/p/4252cf37e09d81deb2eacdc1313d0157)、[08.2 — 服務介面與呼叫者契約](https://app.notion.com/p/4252cf37e09d81729aaad895eef4d147)、[v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e)。
+設計與驗收來源：[08.3 — Serving Binding、回饋與版本端點](../../08-agent-knowledge-services/pages/08.3-serving-binding-回饋與版本端點.md)、[08.2 — 服務介面與呼叫者契約](../../08-agent-knowledge-services/pages/08.2-服務介面與呼叫者契約.md)、[v2｜Knowledge Feedback 與 WKID 小循環](v2-knowledge-feedback-與-wkid-小循環.md)。
 
 **Story 2-6-01** · FB-01／ASSET-02／GOV-02
 

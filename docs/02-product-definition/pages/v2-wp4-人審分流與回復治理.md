@@ -4,11 +4,11 @@
 > Notion ID: `4252cf37e09d815fb826c10d0ddfe134` — Notion is authoritative.
 
 
-**2-A 支援候選，適用於正式資產的發布或回復。** 版本範圍與驗收見 [v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e)。對照編號：2-A。
+**2-A 支援候選，適用於正式資產的發布或回復。** 版本範圍與驗收見 [v2｜Knowledge Feedback 與 WKID 小循環](v2-knowledge-feedback-與-wkid-小循環.md)。對照編號：2-A。
 
 ## User Stories 與工作交付
 
-設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)、[07.2 — Wiki Human Review 與發布決策](https://app.notion.com/p/4252cf37e09d81ddb2dddd7822e1321e)、[09.5 — 治理權限、稽核與保留](https://app.notion.com/p/4252cf37e09d8116b2e6e69a72c102b4)。
+設計與驗收來源：[05.3 — Canonical 與 Wiki Quality Gate](../../05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md)、[07.2 — Wiki Human Review 與發布決策](../../07-knowledge-evolution/pages/07.2-wiki-human-review-與發布決策.md)、[09.5 — 治理權限、稽核與保留](../../09-security-governance/pages/09.5-治理權限稽核與保留.md)。
 
 **Story 2-4-01** · GOV-02
 
