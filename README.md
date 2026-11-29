@@ -1,0 +1,36 @@
+# Knowledge Platform — Notion Mirror
+
+> **Canonical source / 唯一正式來源：** [Knowledge Platform on Notion](https://app.notion.com/p/4252cf37e09d8157a41ecf215e60da38).  
+> **GitHub role:** read-only Markdown mirror for version control, offline review, coding assistants and code review. Do not edit this copy as a source of product decisions.
+
+## Documentation
+
+| Volume | Topic |
+| --- | --- |
+| [01](docs/01-platform-strategy/README.md) | Platform Strategy & Foundation |
+| [02](docs/02-product-definition/README.md) | Product Definition & Capability Architecture |
+| [03](docs/03-knowledge-architecture/README.md) | Knowledge Architecture |
+| [04](docs/04-platform-technical-architecture/README.md) | Platform Technical Architecture |
+| [05](docs/05-knowledge-processing/README.md) | Knowledge Processing & Transformation |
+| [06](docs/06-knowledge-management/README.md) | Knowledge Management |
+| [07](docs/07-knowledge-evolution/README.md) | Knowledge Evolution |
+| [08](docs/08-agent-knowledge-services/README.md) | Agent & Knowledge Services |
+| [09](docs/09-security-governance/README.md) | Security & Governance |
+| [10](docs/10-operations/README.md) | Operations & Administration |
+| [11](docs/11-ui-ux-applications/README.md) | UI/UX & Applications |
+| [12](docs/12-engineering-implementation/README.md) | Engineering & Implementation |
+| [90](docs/90-research/README.md) | Research & Reference |
+| [91](docs/91-architecture-decisions/README.md) | Architecture Decisions (ADR) |
+| [92](docs/92-working-notes/README.md) | Working Notes & Open Questions |
+| [93](docs/93-writing-guidelines/README.md) | KP Agent 書寫規範（中文版） |
+
+## Sync policy
+
+- **One-way:** Notion → GitHub. Revisions and decision authority remain in Notion.
+- **Scope:** the KP root, 01–12, 90–93, child pages, release work packages, research database items, and available textual content.
+- **Status matters:** *Confirmed*, *Proposed*, *Open*, *Assumption*, *Experimental*, and *Deprecated* remain distinct. Mirroring a page never approves its recommendations.
+- **Traceability:** each mirrored file contains its original Notion page URL and ID; supporting references retain links.
+- **Privacy:** this repository must remain **Private**; re-check visibility before every bulk sync.
+- **Re-sync:** update pages by their source Notion page ID. Preserve files not explicitly managed by the mirror; never force-push.
+
+This directory is a documentation mirror, not the runnable platform implementation.
