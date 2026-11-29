@@ -13,7 +13,7 @@
 
 ## 已確認｜v1 Wiki 內容 Schema
 
-有設定權的維護者可從至少兩種結構不同的 Wiki 內容 Schema 選擇，調整頁型、章節、欄位或頁面模板，儲存後綁定目標 Wiki，並查明其生效版本。每次生成記錄所用的 Schema 識別與版本，供維護者從作業追到候選頁，核對實際產出符合所選及客製結構。儲存設定或生成候選後，仍須通過既有品質檢查及適用發布治理才供一般 Reader 使用。驗收操作見 [05.4 — LLM Wiki Generate Profile 與重建](https://app.notion.com/p/4252cf37e09d81e6914ceca03d2f79a2) 及 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。
+有設定權的維護者可從至少兩種結構不同的 Wiki 內容 Schema 選擇，調整頁型、章節、欄位或頁面模板，儲存後綁定目標 Wiki，並查明其生效版本。每次生成記錄所用的 Schema 識別與版本，供維護者從作業追到候選頁，核對實際產出符合所選及客製結構。儲存設定或生成候選後，仍須通過既有品質檢查及適用發布治理才供一般 Reader 使用。驗收操作見 [05.4 — LLM Wiki Generate Profile 與重建](../../05-knowledge-processing/pages/05.4-llm-wiki-generate-profile-與重建.md) 及 [v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](../../02-product-definition/pages/v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。
 
 ## 其餘生成設定的建議方案
 
@@ -24,7 +24,7 @@
 
 ## 多來源場景的適用限制
 
-[02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba) 在 v1 驗證有配置權者為目標 App 從 Workspace KB 自助選用同一既有 KM 的多個 Space，調整後儲存並查閱生效集合。跨獨立來源的擴充列入 backlog。每份 Wiki 的實際輸入受同一 Workspace 內的 App 範圍限縮。每個來源對應幾份 Wiki 仍待評審。生成設定、來源範圍與使用者可見範圍是不同約束。候選和發布版需保留實際來源依賴；對混合來源的內容，只有在讀者能讀取所有必要來源或能安全分離時才提供。來源變動或撤權先套用 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](https://app.notion.com/p/4252cf37e09d81c3b173ca1d4d02ed41)，再非同步更新內容。
+[02 — Product Definition & Capability Architecture](../../02-product-definition/README.md) 在 v1 驗證有配置權者為目標 App 從 Workspace KB 自助選用同一既有 KM 的多個 Space，調整後儲存並查閱生效集合。跨獨立來源的擴充列入 backlog。每份 Wiki 的實際輸入受同一 Workspace 內的 App 範圍限縮。每個來源對應幾份 Wiki 仍待評審。生成設定、來源範圍與使用者可見範圍是不同約束。候選和發布版需保留實際來源依賴；對混合來源的內容，只有在讀者能讀取所有必要來源或能安全分離時才提供。來源變動或撤權先套用 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](adr-workspace-資源授權與-application-agent-身分.md)，再非同步更新內容。
 
 ## 替代方案與代價
 
@@ -42,9 +42,9 @@ Workspace 內統一設定最簡單，但應用間互相影響；每個 App 各�
 
 後續多 Wiki 測試可在同一 Workspace 內，以 App 從 Workspace KB 選用的同一組授權來源配置兩份 Wiki，修改其中一組 Profile 後，只產生該 Wiki 的預覽新版，不影響另一組或現行已發布內容。以缺少來源權限的開發者測試預覽與生成均不擴權。待確認來源及 Wiki 基數、自訂欄位、配額、人工編輯與再生成的合併規則。
 
-關聯：[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)、[11 — UI/UX & Applications](https://app.notion.com/p/4252cf37e09d81d4b7b3f65165c751f6)。
+關聯：[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[06 — Knowledge Management](../../06-knowledge-management/README.md)、[09 — Security & Governance](../../09-security-governance/README.md)、[11 — UI/UX & Applications](../../11-ui-ux-applications/README.md)。
 
 ## 來源
 
-[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](https://app.notion.com/p/4252cf37e09d81a19168dfea357d0382)。
+[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 

@@ -29,7 +29,7 @@
 
 保留 Workspace → Application → Wiki 的產品想像；Wiki 可提供預設 Agent、API 與 Chat，但把三個入口映射到同一個可服務的發布版，不讓每個入口擁有不同的內容副本或回饋管線。一筆回饋記錄來源介面、App、回覆或查詢識別及已知的知識版本；混合檢索可對多個證據標註而不硬指定單一 Wiki。回饋先分類為內容／檢索／回答問題；只有可定位的內容問題才建立 Wiki 變更候選。回饋本身不是可發布知識，也不是授權證明。
 
-關聯：[WeKnora 設計對照｜租戶權限、Wiki 版本與知識發布](https://app.notion.com/p/4252cf37e09d81b3bee5cc610042e361)、[02 — Product Definition & Capability Architecture](https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba)、[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](https://app.notion.com/p/4252cf37e09d81a9ab22e3589a6312ae)。
+關聯：[WeKnora 設計對照｜租戶權限、Wiki 版本與知識發布](weknora-設計對照-租戶權限-wiki-版本與知識發布.md)、[02 — Product Definition & Capability Architecture](../../02-product-definition/README.md)、[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](../../91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md)。
 
 ## Wiki 維護與使用情境的三方對照
 
@@ -48,5 +48,5 @@ WeKnora 是 KP 的產品與介面主參照。另以 nashsu/llm\_wiki 對照文�
 
 **OpenWiki。** [官方 CLI、MCP 與瀏覽器閱讀介面](https://github.com/langchain-ai/openwiki/blob/main/README.md) · [Repository Claims 與適用範圍](https://github.com/langchain-ai/openwiki/blob/main/openwiki/concepts/grounded-claims.md) · [離線評估元件](https://github.com/langchain-ai/openwiki/blob/main/openwiki/architecture/source-map.md) · [v0.9.0 發行變更](https://github.com/langchain-ai/openwiki/commit/b7027e3299c666e426cf218b3412a05767f702b6)。
 
-**KP 的取捨。** 唯讀 MVP 先讓人及既有 Agent 對同一個已發布 Wiki 查到可核對的證據；以一次手動更新檢查頁面與引用是否跟著正確版本。逐主張 Ledger、圖譜畫面、多編輯模式、自動同步均不構成 MVP 交付條件。可編寫 Wiki 的階段則觀察一次由人或 Agent 送出的實際修訂、來源沿革、與重建相遇時的處置，以及治理後的讀回。資料層、品質、資產與畫面分別見 [03.3 — 來源 Lineage、版本與 Reference](https://app.notion.com/p/4252cf37e09d8125ad9bdb5b7f223fa3)、[05.3 — Canonical 與 Wiki Quality Gate](https://app.notion.com/p/4252cf37e09d81daba98deefe0a13091)、[06.3 — Wiki 編修與人員／Agent 協作](https://app.notion.com/p/4252cf37e09d8138b2ecd3853b461a32)、[11.2 — Wiki Reader、搜尋、Reference 與 Chat](https://app.notion.com/p/4252cf37e09d81e8a7c8f8db95568b12)、[11.3 — Wiki 設定、編修與審核介面](https://app.notion.com/p/4252cf37e09d81e5ac10cdf07a6369c6)。
+**KP 的取捨。** 唯讀 MVP 先讓人及既有 Agent 對同一個已發布 Wiki 查到可核對的證據；以一次手動更新檢查頁面與引用是否跟著正確版本。逐主張 Ledger、圖譜畫面、多編輯模式、自動同步均不構成 MVP 交付條件。可編寫 Wiki 的階段則觀察一次由人或 Agent 送出的實際修訂、來源沿革、與重建相遇時的處置，以及治理後的讀回。資料層、品質、資產與畫面分別見 [03.3 — 來源 Lineage、版本與 Reference](../../03-knowledge-architecture/pages/03.3-來源-lineage-版本與-reference.md)、[05.3 — Canonical 與 Wiki Quality Gate](../../05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md)、[06.3 — Wiki 編修與人員／Agent 協作](../../06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md)、[11.2 — Wiki Reader、搜尋、Reference 與 Chat](../../11-ui-ux-applications/pages/11.2-wiki-reader-搜尋-reference-與-chat.md)、[11.3 — Wiki 設定、編修與審核介面](../../11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md)。
 

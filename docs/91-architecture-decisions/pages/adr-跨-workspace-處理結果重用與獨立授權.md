@@ -52,7 +52,7 @@ KP 希望同一份資料不必為每個 Workspace 重複解析、切塊或產生
 
 ## 相關章節
 
-[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4) 定義身分、來源沿革與參照；[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c) 定義授權、新鮮度與保留政策。[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802) 落實重用鍵與冪等；[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6) 落實參照生命週期；[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95) 落實讀取及引用邊界。
+[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md) 定義身分、來源沿革與參照；[09 — Security & Governance](../../09-security-governance/README.md) 定義授權、新鮮度與保留政策。[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md) 落實重用鍵與冪等；[06 — Knowledge Management](../../06-knowledge-management/README.md) 落實參照生命週期；[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md) 落實讀取及引用邊界。
 
-來源：[KP Blueprint — Volume Boundary Audit v0.1](https://app.notion.com/p/4252cf37e09d813bba79dee4434f4edf)、[Knowledge Platform — Architecture & Capability Consolidation v0.1](https://app.notion.com/p/4252cf37e09d81d39d5ac90665eec868)。
+來源：[KP Blueprint — Volume Boundary Audit v0.1](../../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)、[Knowledge Platform — Architecture & Capability Consolidation v0.1](../../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)。
 

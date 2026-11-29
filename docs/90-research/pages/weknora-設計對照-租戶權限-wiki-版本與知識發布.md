@@ -18,13 +18,13 @@
 
 **WeKnora 觀察：** 產品裡的 Workspace 以 Tenant 表達，同一 User 可加入多個 Tenant。TenantMember 記錄租戶角色；KB、Agent 則有資源歸屬與建立者。授權分別檢查租戶角色、建立者或管理角色，以及能否接觸特定 KB。Organization 是透過顯式分享連接多個 Tenant 的協作層，不是 Workspace 裡固定再套的一層。來源：[空間與權限](https://github.com/Tencent/WeKnora/blob/main/website-docs/03-features/01-tenant-auth.md)、[KB 建立程式碼](https://github.com/Tencent/WeKnora/blob/main/internal/application/service/knowledgebase.go)。
 
-**KP 已確認的模型。** Workspace 是唯一的租戶邊界。KB 歸屬於 Workspace。有權者將來源綁定至 KB，個別 App 再從中選用來源以界定自己的 Knowledge Scope。授權時要分別核對主體、動作、資源歸屬與來源讀權。Workspace 的管理者或 App 的建立者需另具內容讀權，Agent 也只能依當次委派取用資料。現行模型見 [03.2 — Workspace 與知識資源綁定](https://app.notion.com/p/4252cf37e09d81cf9013cd05f093cdb2)。關聯：[03 — Knowledge Architecture](https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)、[ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](https://app.notion.com/p/4252cf37e09d81c3b173ca1d4d02ed41)。
+**KP 已確認的模型。** Workspace 是唯一的租戶邊界。KB 歸屬於 Workspace。有權者將來源綁定至 KB，個別 App 再從中選用來源以界定自己的 Knowledge Scope。授權時要分別核對主體、動作、資源歸屬與來源讀權。Workspace 的管理者或 App 的建立者需另具內容讀權，Agent 也只能依當次委派取用資料。現行模型見 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。關聯：[03 — Knowledge Architecture](../../03-knowledge-architecture/README.md)、[09 — Security & Governance](../../09-security-governance/README.md)、[ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](../../91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md)。
 
 ## 2. Application／Agent／API 有效權限
 
 **WeKnora 觀察：** 人員 JWT 與機器 API Key 走不同判斷。受限 Key 要有路由對應 capability，再進 KB 範圍檢查；未聲明 Key 政策的路由預設拒絕。Wiki Agent 的讀取範圍與寫入資格分開，文件另列網頁嵌入或其他唯讀呼叫場景。來源：[API 總覽](https://github.com/Tencent/WeKnora/blob/main/website-docs/04-api/01-api-overview.md)、[Key 路由守衛](https://github.com/Tencent/WeKnora/blob/main/internal/middleware/api_key_gate.go)、[Wiki 工具與 Scope](https://github.com/Tencent/WeKnora/blob/main/website-docs/03-features/14-wiki.md)。
 
-**KP 建議（Proposed）：** 借用 capability × resource scope 與預設拒絕；API 作入口，App／Agent 作為可獨立委派的執行身分。公司 PDP 判斷資源權限，平台 PEP 執行。仍需分別定義「管理 App、呼叫 App、讀取 Knowledge Scope 內的來源內容」；互動請求取使用者與執行身分權限交集，背景作業只用明確委派，且不借用配置者的身分。Key／Token 不應取代資源授權；不要照搬 full-access Key。來源範圍、長作業提交、快取與串流需用同一套授權語意。關聯：[08 — Agent & Knowledge Services](https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)、[ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](https://app.notion.com/p/4252cf37e09d81c3b173ca1d4d02ed41)。
+**KP 建議（Proposed）：** 借用 capability × resource scope 與預設拒絕；API 作入口，App／Agent 作為可獨立委派的執行身分。公司 PDP 判斷資源權限，平台 PEP 執行。仍需分別定義「管理 App、呼叫 App、讀取 Knowledge Scope 內的來源內容」；互動請求取使用者與執行身分權限交集，背景作業只用明確委派，且不借用配置者的身分。Key／Token 不應取代資源授權；不要照搬 full-access Key。來源範圍、長作業提交、快取與串流需用同一套授權語意。關聯：[08 — Agent & Knowledge Services](../../08-agent-knowledge-services/README.md)、[09 — Security & Governance](../../09-security-governance/README.md)、[ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](../../91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md)。
 
 ## 3. Wiki 設定、版本、人工編修與來源撤權
 
@@ -32,13 +32,13 @@
 
 **KP 建議（Proposed）：** 先借用「標準／聚焦／完整」三種抽取粒度與停用自動生成的操作概念，不先開放任意腳本。若不同用途需要同時維護不同發布內容，才將 Profile 綁定獨立 Wiki；若只是檢索範圍不同，可先驗證是否用 App 的 Scope 就能解決。再生成應產生候選版，帶著基準頁版、來源版與設定版；提交時若基準已變，保留差異，不無聲覆寫人工修改。回復按新發布處理，重新驗權、驗證證據並保留軌跡。
 
-**來源撤權另外處理：** WeKnora 有來源刪除後的非同步 Wiki 清理與管線剔除失效輸入，可參考它的影響追蹤；未驗證能在清理完成前，按個別讀者的來源 ACL 阻止所有衍生正文、摘要、引用、歷史與 App 回傳。KP 將來源撤權與內容重算分開。v0.5 的單一群組試點可整份停供；v1 再處理混合來源頁面及逐人授權，依據見 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](https://app.notion.com/p/4252cf37e09d81c3b173ca1d4d02ed41)。來源：[Wiki Ingest 程式碼](https://github.com/Tencent/WeKnora/blob/main/internal/application/service/wiki_ingest.go)。關聯：[05 — Knowledge Processing & Transformation](https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802)、[06 — Knowledge Management](https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6)、[ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本](https://app.notion.com/p/4252cf37e09d81e2bea3e3d0b6d0ca76)。
+**來源撤權另外處理：** WeKnora 有來源刪除後的非同步 Wiki 清理與管線剔除失效輸入，可參考它的影響追蹤；未驗證能在清理完成前，按個別讀者的來源 ACL 阻止所有衍生正文、摘要、引用、歷史與 App 回傳。KP 將來源撤權與內容重算分開。v0.5 的單一群組試點可整份停供；v1 再處理混合來源頁面及逐人授權，依據見 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](../../91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md)。來源：[Wiki Ingest 程式碼](https://github.com/Tencent/WeKnora/blob/main/internal/application/service/wiki_ingest.go)。關聯：[05 — Knowledge Processing & Transformation](../../05-knowledge-processing/README.md)、[06 — Knowledge Management](../../06-knowledge-management/README.md)、[ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本](../../91-architecture-decisions/pages/adr-llm-wiki-生成設定的作用範圍與版本.md)。
 
 ## 4. Gating Policy
 
 **WeKnora 觀察：** 官方列出 Agent 執行層的唯讀、確認後寫入與自動寫入模式；Wiki 另有 lint、問題記錄、人工或自動修復。手工來源文件也有草稿與發布入口。但已查的 Wiki 生成與寫入路徑未證實存在可配置的內容風險分流、Reviewer 與 Publisher 分權，或核准綁定候選版本的預發布流程。來源：[專案功能說明](https://github.com/Tencent/WeKnora/blob/main/README.md)、[Agent 官方文件](https://github.com/Tencent/WeKnora/blob/main/website-docs/03-features/07-agent.md)、[Wiki 官方文件](https://github.com/Tencent/WeKnora/blob/main/website-docs/03-features/14-wiki.md)。
 
-**KP 建議（Proposed）：** 分開「工具可不可以寫」與「這份知識可不可以發布」。借用問題分類與自動檢查，將可確定的格式／連結修正放入低風險放行清單；改 SOP、核心主張或證據衝突才打擾 Reviewer；缺授權或違反硬性政策就阻擋，不交給 Reviewer 代為放行。關聯：[07 — Knowledge Evolution](https://app.notion.com/p/4252cf37e09d8166b20debf2bad43f72)、[09 — Security & Governance](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](https://app.notion.com/p/4252cf37e09d81a9ab22e3589a6312ae)。
+**KP 建議（Proposed）：** 分開「工具可不可以寫」與「這份知識可不可以發布」。借用問題分類與自動檢查，將可確定的格式／連結修正放入低風險放行清單；改 SOP、核心主張或證據衝突才打擾 Reviewer；缺授權或違反硬性政策就阻擋，不交給 Reviewer 代為放行。關聯：[07 — Knowledge Evolution](../../07-knowledge-evolution/README.md)、[09 — Security & Governance](../../09-security-governance/README.md)、[ADR（草案）｜依風險分流的知識發布 Gating Policy](../../91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md)。
 
 ## 下一個驗證場景
 
@@ -56,7 +56,7 @@
 | 使用者查精確代號或語意相近的文件 | 文件文字與向量各自召回，混合時可按名次用加權 RRF 融合。Wiki 工具可另供 Agent 查用。[RAG 流程](https://github.com/Tencent/WeKnora/blob/main/website-docs/02-architecture/04-rag-pipeline.md) · [融合設定的程式變更](https://github.com/Tencent/WeKnora/commit/a77d83fe0ee40518aa057fa3e69f50538c72873a) | 把 RRF 當可比較的實驗基線。用同一語料檢查兩路對結果的貢獻、引用與授權；入口、融合策略、門檻和單路失效的處置仍由 KP 拍板。 |
 | 來源管理者撤掉某位讀者的權限 | WeKnora 記載 Workspace 角色、KB 所有權和組織分享所形成的產品存取範圍。[空間、資源與分享](https://github.com/Tencent/WeKnora/blob/main/website-docs/03-features/01-tenant-auth.md) | v0.5 用共讀群組與可信異動核對阻擋或停供；v1 再用原 KM 的逐人讀權和撤權測試。兩版皆需從實際開放入口取證。 |
 
-**介面分工。** 來源操作與結果看 [11.1 — Console 導覽與管理體驗](https://app.notion.com/p/4252cf37e09d81d2b2d2d6636ebcec31)，讀者與來源查證看 [11.2 — Wiki Reader、搜尋、Reference 與 Chat](https://app.notion.com/p/4252cf37e09d81e8a7c8f8db95568b12)，編寫及審核看 [11.3 — Wiki 設定、編修與審核介面](https://app.notion.com/p/4252cf37e09d81e5ac10cdf07a6369c6)。版本取捨與試點準備度看 [v0.5｜Wiki 可讀與 Agent 取用](https://app.notion.com/p/4252cf37e09d819397a2d5279a56302f)、[v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](https://app.notion.com/p/4252cf37e09d814b8c9cf47e8b0926be)。
+**介面分工。** 來源操作與結果看 [11.1 — Console 導覽與管理體驗](../../11-ui-ux-applications/pages/11.1-console-導覽與管理體驗.md)，讀者與來源查證看 [11.2 — Wiki Reader、搜尋、Reference 與 Chat](../../11-ui-ux-applications/pages/11.2-wiki-reader-搜尋-reference-與-chat.md)，編寫及審核看 [11.3 — Wiki 設定、編修與審核介面](../../11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md)。版本取捨與試點準備度看 [v0.5｜Wiki 可讀與 Agent 取用](../../02-product-definition/pages/v0.5-wiki-可讀與-agent-取用.md)、[v1｜文字＋向量 Hybrid RAG 與可編修 LLM Wiki](../../02-product-definition/pages/v1-文字向量-hybrid-rag-與可編修-llm-wiki.md)。
 
 ## 多來源企業搜尋與授權對照（2026-11-28）
 
