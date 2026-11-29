@@ -1051,6 +1051,16 @@
       "title": "93-writing-guidelines",
       "old": "docs/93-writing-guidelines/project-agent-instructions.md",
       "path": "docs/93-writing-guidelines/project-agent-instructions.md"
+    },
+    "4262cf37e09d81d988c0e07bcad4da82": {
+      "title": "90.1 Research Paper Library",
+      "path": "docs/90-research/papers/README.md",
+      "old": "docs/90-research/papers/README.md"
+    },
+    "4262cf37e09d81b6a354d7f07c77a0d0": {
+      "title": "90.2 Industry & Engineering Intelligence",
+      "path": "docs/90-research/industry/README.md",
+      "old": "docs/90-research/industry/README.md"
     }
   }
 }

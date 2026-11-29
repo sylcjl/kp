@@ -112,7 +112,7 @@
 - **Experimental：** 正在實驗或 PoC 中。
 - **Deprecated：** 已不建議使用，需指向替代方案。
 - 不得將 Proposed、Assumption 或 Experimental 寫成已定案架構。
-- **所有架構變更必須記錄於 ****[91 — Architecture Decisions (ADR)](https://app.notion.com/p/4252cf37e09d81ed8574f4ffbb24df38)****。** 凡變更系統或元件邊界、責任與資料所有權、核心模型、介面契約、部署與儲存選型、權限或可靠性語意，須先建立或更新對應 ADR，再將設計標為已定案或落地。未定案的變更標為 Proposed；替換已接受決策時保留舊紀錄並互相連結。純文字、排版與連結修正，若不改變設計語意，無須新增 ADR。
+- **所有架構變更必須記錄於 ****[91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md)****。** 凡變更系統或元件邊界、責任與資料所有權、核心模型、介面契約、部署與儲存選型、權限或可靠性語意，須先建立或更新對應 ADR，再將設計標為已定案或落地。未定案的變更標為 Proposed；替換已接受決策時保留舊紀錄並互相連結。純文字、排版與連結修正，若不改變設計語意，無須新增 ADR。
 - 若狀態不明，先標記 Open / Needs validation，不推定為 Confirmed。
 
 ## 10. 研究與引用規範
