@@ -13,7 +13,7 @@ Junrui Zhang et al.；arXiv:2611.30494，2026-11-23 首發。來源：[原始論
 
 ## Contribution
 
-比較 GEPA、TF-GRPO、ACE 與 CoT、ICL 等基線。演進對象為外部文字 Context，而非模型權重。相對於既有 [ExpeL: LLM Agents Are Experiential Learners](https://app.notion.com/p/4262cf37e09d8185ac6fc6d094460e61) 經驗萃取方向及 [Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents](https://app.notion.com/p/4262cf37e09d81b5b451da4fea06d9c0) 歷史筆記，新增對改進效果及失敗異質性的實驗限制。
+比較 GEPA、TF-GRPO、ACE 與 CoT、ICL 等基線。演進對象為外部文字 Context，而非模型權重。相對於既有 [ExpeL: LLM Agents Are Experiential Learners](expel-llm-agents-are-experiential-learners.md) 經驗萃取方向及 [Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents](harness-updating-is-not-harness-benefit-disentangling-evolution-capabilities-in-self-evolving-llm-ag.md) 歷史筆記，新增對改進效果及失敗異質性的實驗限制。
 
 ## Evidence & Limitations
 
@@ -25,7 +25,7 @@ Qwen3-8B、Gemma-4-E4B-it、Ministral-3-8B；MiddleMatch、IFBench、MATH500、H
 
 ## KP Impact — 直接／High（Proposed）
 
-[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef) 的 Curator 與 Knowledge Gap Attribution、[07.1 — 評估證據與改善候選](https://app.notion.com/p/4252cf37e09d81ea92bff31211c26a17) 的候選評估、[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) 的 FB-01。先分類知識缺失、過期、矛盾、適用錯誤及非知識故障，再依領域與條件形成候選。不推定產品版次。
+[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md) 的 Curator 與 Knowledge Gap Attribution、[07.1 — 評估證據與改善候選](../../07-knowledge-evolution/pages/07.1-評估證據與改善候選.md) 的候選評估、[02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md) 的 FB-01。先分類知識缺失、過期、矛盾、適用錯誤及非知識故障，再依領域與條件形成候選。不推定產品版次。
 
 ## Recommendation
 
@@ -39,7 +39,7 @@ PoC：比較無更新、全域抽象與依失敗類型／領域分群的候選�
 
 **待驗證假設**：分群與條件化知識是否比全域歸納更能改善下一個獨立任務？固定模型、來源、任務經驗與預算，比較 Baseline（不更新）、Global（全域歸納）、Scoped（條件化歸納）；使用未參與知識生成的 held-out 任務，衡量 pass@1、Regression Rate、Evidence Coverage、引用正確率及含整理成本的 Cost per Success。若無實質增益或出現不可接受的回歸，不晉升候選。
 
-圖表為每日摘要兩張研究建議圖的 HTML/CSS 重製，保留可修訂來源。相關主題：[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef)。不變更正式架構、Feature 或 Release。
+圖表為每日摘要兩張研究建議圖的 HTML/CSS 重製，保留可修訂來源。相關主題：[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md)。不變更正式架構、Feature 或 Release。
 
 ## Related Research
 

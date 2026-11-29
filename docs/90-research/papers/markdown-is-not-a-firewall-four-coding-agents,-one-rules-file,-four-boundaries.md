@@ -13,7 +13,7 @@ Sandeep Dhuri；arXiv:2611.27112，2026-11-20 首發。來源：[原始論文](h
 
 ## Contribution
 
-將相同 278 字規則文件應用於四個 coding agent，觀察政策遵循、隱藏測試及外部執行限制。相較 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef) 的 Data Access Guidance 與治理邊界，提供規則文件不能直接當安全保證的實驗訊號。
+將相同 278 字規則文件應用於四個 coding agent，觀察政策遵循、隱藏測試及外部執行限制。相較 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md) 的 Data Access Guidance 與治理邊界，提供規則文件不能直接當安全保證的實驗訊號。
 
 ## Evidence & Limitations
 
@@ -25,7 +25,7 @@ Sandeep Dhuri；arXiv:2611.27112，2026-11-20 首發。來源：[原始論文](h
 
 ## KP Impact — 直接／High（Proposed）
 
-[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) 的 SEC-01/GOV-02；指引與 Skill 不能授權外部工具，安全執行由外部 Runtime/來源系統按契約負責。
+[02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md) 的 SEC-01/GOV-02；指引與 Skill 不能授權外部工具，安全執行由外部 Runtime/來源系統按契約負責。
 
 ## Recommendation
 

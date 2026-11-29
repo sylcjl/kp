@@ -13,7 +13,7 @@ Abdullah Kaya et al.；arXiv:2611.30483，2026-11-23 首發。來源：[原始�
 
 ## Contribution
 
-比較預先定義的 DB 錯誤情境與 Agent 直接操作的結果，將模型表現和資料層防護分離。與 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef) 的 Data Access Guidance 及來源權責邊界相符。
+比較預先定義的 DB 錯誤情境與 Agent 直接操作的結果，將模型表現和資料層防護分離。與 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md) 的 Data Access Guidance 及來源權責邊界相符。
 
 ## Evidence & Limitations
 
@@ -25,7 +25,7 @@ Abdullah Kaya et al.；arXiv:2611.30483，2026-11-23 首發。來源：[原始�
 
 ## KP Impact — 間接／Medium（Proposed）
 
-來源系統或外部 Agent Platform 負責工具授權及恢復，KP 提供具來源、適用條件的指引，不擴張執行權限；對照 [01 — Platform Strategy & Foundation](https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5)、[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) 的 SEC-01。
+來源系統或外部 Agent Platform 負責工具授權及恢復，KP 提供具來源、適用條件的指引，不擴張執行權限；對照 [01 — Platform Strategy & Foundation](../../01-platform-strategy/README.md)、[02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md) 的 SEC-01。
 
 ## Recommendation
 

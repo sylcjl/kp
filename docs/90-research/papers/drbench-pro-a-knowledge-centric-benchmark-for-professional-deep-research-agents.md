@@ -13,7 +13,7 @@ Han Huang et al.；arXiv:2611.34852，2026-11-25 首發。來源：[原始論文
 
 ## Contribution
 
-從 Wikipedia 局部圖抽取知識子圖，以連邊衍生問題及評分標準，分別衡量主題分支廣度和推理鏈深度。與既有 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef) 的 Evidence Graph 與 OpenWiki 跨文件 QA 比較，新增拓撲導向覆蓋指標，而非只計答對或引用。
+從 Wikipedia 局部圖抽取知識子圖，以連邊衍生問題及評分標準，分別衡量主題分支廣度和推理鏈深度。與既有 [Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md) 的 Evidence Graph 與 OpenWiki 跨文件 QA 比較，新增拓撲導向覆蓋指標，而非只計答對或引用。
 
 ## Evidence & Limitations
 
@@ -25,7 +25,7 @@ Han Huang et al.；arXiv:2611.34852，2026-11-25 首發。來源：[原始論文
 
 ## KP Impact — 直接／High（Proposed）
 
-對照 [02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) 的 QLT-02、[07.1 — 評估證據與改善候選](https://app.notion.com/p/4252cf37e09d81ea92bff31211c26a17) 及知識服務。可在可驗證的內部問題集測 evidence breadth/depth，與事實正確率、lineage、freshness、授權分開；不能替代發布治理。
+對照 [02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md) 的 QLT-02、[07.1 — 評估證據與改善候選](../../07-knowledge-evolution/pages/07.1-評估證據與改善候選.md) 及知識服務。可在可驗證的內部問題集測 evidence breadth/depth，與事實正確率、lineage、freshness、授權分開；不能替代發布治理。
 
 ## Recommendation
 
@@ -33,7 +33,7 @@ Benchmark：人工選定權威資料與必備證據關係，測 coverage、引�
 
 ## Related Research
 
-[Hugging Face](https://huggingface.co/papers/2611.34852)；[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](https://app.notion.com/p/4262cf37e09d8134b7f4c3c513d01aef) 的 Evidence Graph 研究。
+[Hugging Face](https://huggingface.co/papers/2611.34852)；[Knowledge Factory × KP｜企業知識生產、Curator 與演進閉環](../pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md) 的 Evidence Graph 研究。
 
 
 ## Database properties
