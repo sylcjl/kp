@@ -1,0 +1,1056 @@
+{
+  "version": 2,
+  "policy": "Notion authoritative, GitHub navigable mirror",
+  "entries": {
+    "4252cf37e09d815a96a8d60457bf1597": {
+      "title": "02.1 Overall Feature Map 產品能力地圖",
+      "old": "docs/02-product-definition/pages/4252cf37e09d815a96a8d60457bf1597.md",
+      "path": "docs/02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md"
+    },
+    "4252cf37e09d81138f80df295808b3bc": {
+      "title": "02.2 Release Roadmap 版本與交付範圍",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81138f80df295808b3bc.md",
+      "path": "docs/02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md"
+    },
+    "4252cf37e09d819397a2d5279a56302f": {
+      "title": "v0.5 Wiki 可讀與 Agent 取用",
+      "old": "docs/02-product-definition/pages/4252cf37e09d819397a2d5279a56302f.md",
+      "path": "docs/02-product-definition/pages/v0.5-wiki-可讀與-agent-取用.md"
+    },
+    "4252cf37e09d814b8c9cf47e8b0926be": {
+      "title": "v1 文字向量 Hybrid RAG 與可編修 LLM Wiki",
+      "old": "docs/02-product-definition/pages/4252cf37e09d814b8c9cf47e8b0926be.md",
+      "path": "docs/02-product-definition/pages/v1-文字向量-hybrid-rag-與可編修-llm-wiki.md"
+    },
+    "4252cf37e09d81e89971cdbc2274a34e": {
+      "title": "v2 Knowledge Feedback 與 WKID 小循環",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81e89971cdbc2274a34e.md",
+      "path": "docs/02-product-definition/pages/v2-knowledge-feedback-與-wkid-小循環.md"
+    },
+    "4252cf37e09d81c08941f730283fb36d": {
+      "title": "v0.5 WP0 試點與整合",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81c08941f730283fb36d.md",
+      "path": "docs/02-product-definition/pages/v0.5-wp0-試點與整合.md"
+    },
+    "4252cf37e09d81c5b49acab74ee0a305": {
+      "title": "v0.5 WP1 平台骨架 API 上傳與 Canonical",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81c5b49acab74ee0a305.md",
+      "path": "docs/02-product-definition/pages/v0.5-wp1-平台骨架-api-上傳與-canonical.md"
+    },
+    "4252cf37e09d81a5a8f3ccd9b2cdaff9": {
+      "title": "v0.5 WP2 Quality",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81a5a8f3ccd9b2cdaff9.md",
+      "path": "docs/02-product-definition/pages/v0.5-wp2-quality.md"
+    },
+    "4252cf37e09d817191fdefdb2661ad94": {
+      "title": "v0.5 WP3 Wiki Generate 資產與 Reference",
+      "old": "docs/02-product-definition/pages/4252cf37e09d817191fdefdb2661ad94.md",
+      "path": "docs/02-product-definition/pages/v0.5-wp3-wiki-generate-資產與-reference.md"
+    },
+    "4252cf37e09d813dbbdcc47d276e86b7": {
+      "title": "v0.5 WP4 Governance",
+      "old": "docs/02-product-definition/pages/4252cf37e09d813dbbdcc47d276e86b7.md",
+      "path": "docs/02-product-definition/pages/v0.5-wp4-governance.md"
+    },
+    "4252cf37e09d81e39267c0d49735afe6": {
+      "title": "v0.5 WP5 來源授權與撤權",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81e39267c0d49735afe6.md",
+      "path": "docs/02-product-definition/pages/v0.5-wp5-來源授權與撤權.md"
+    },
+    "4252cf37e09d811a84e9ec8133a45048": {
+      "title": "v0.5 WP6 Wiki Read Agent Serving",
+      "old": "docs/02-product-definition/pages/4252cf37e09d811a84e9ec8133a45048.md",
+      "path": "docs/02-product-definition/pages/v0.5-wp6-wiki-read-agent-serving.md"
+    },
+    "4252cf37e09d818a99c0da7379f045fd": {
+      "title": "v1 WP0 整合驗收",
+      "old": "docs/02-product-definition/pages/4252cf37e09d818a99c0da7379f045fd.md",
+      "path": "docs/02-product-definition/pages/v1-wp0-整合驗收.md"
+    },
+    "4252cf37e09d818096abe9c25f2d2f73": {
+      "title": "v1 WP1 文件索引與來源處理",
+      "old": "docs/02-product-definition/pages/4252cf37e09d818096abe9c25f2d2f73.md",
+      "path": "docs/02-product-definition/pages/v1-wp1-文件索引與來源處理.md"
+    },
+    "4252cf37e09d81b7be7ffb578b945671": {
+      "title": "v1 WP2 Wiki 編寫品質與檢索取證",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81b7be7ffb578b945671.md",
+      "path": "docs/02-product-definition/pages/v1-wp2-wiki-編寫品質與檢索取證.md"
+    },
+    "4252cf37e09d81478476c76d6cd78a0a": {
+      "title": "v1 WP3 Wiki 編寫與資產版本",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81478476c76d6cd78a0a.md",
+      "path": "docs/02-product-definition/pages/v1-wp3-wiki-編寫與資產版本.md"
+    },
+    "4252cf37e09d81a6bf48e17a2421ea43": {
+      "title": "v1 WP4 編寫後的審核與發布",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81a6bf48e17a2421ea43.md",
+      "path": "docs/02-product-definition/pages/v1-wp4-編寫後的審核與發布.md"
+    },
+    "4252cf37e09d8108baaed014b6d1700b": {
+      "title": "v1 WP5 RAG ACL 與人員 Agent 編寫授權",
+      "old": "docs/02-product-definition/pages/4252cf37e09d8108baaed014b6d1700b.md",
+      "path": "docs/02-product-definition/pages/v1-wp5-rag-acl-與人員-agent-編寫授權.md"
+    },
+    "4252cf37e09d818eac0ef28ecdafc9ee": {
+      "title": "v1 WP6 檢索 Wiki 取用與 Agent 編寫入口",
+      "old": "docs/02-product-definition/pages/4252cf37e09d818eac0ef28ecdafc9ee.md",
+      "path": "docs/02-product-definition/pages/v1-wp6-檢索-wiki-取用與-agent-編寫入口.md"
+    },
+    "4252cf37e09d811d97c4fe9b19941f10": {
+      "title": "v2 WP0 增量定義",
+      "old": "docs/02-product-definition/pages/4252cf37e09d811d97c4fe9b19941f10.md",
+      "path": "docs/02-product-definition/pages/v2-wp0-增量定義.md"
+    },
+    "4252cf37e09d81a287e2fbee335afd4d": {
+      "title": "v2 WP2 進階品質證據",
+      "old": "docs/02-product-definition/pages/4252cf37e09d81a287e2fbee335afd4d.md",
+      "path": "docs/02-product-definition/pages/v2-wp2-進階品質證據.md"
+    },
+    "4252cf37e09d8183b22afba26b64dc59": {
+      "title": "v2 WP3 進階 Wiki 維護",
+      "old": "docs/02-product-definition/pages/4252cf37e09d8183b22afba26b64dc59.md",
+      "path": "docs/02-product-definition/pages/v2-wp3-進階-wiki-維護.md"
+    },
+    "4252cf37e09d815fb826c10d0ddfe134": {
+      "title": "v2 WP4 人審分流與回復治理",
+      "old": "docs/02-product-definition/pages/4252cf37e09d815fb826c10d0ddfe134.md",
+      "path": "docs/02-product-definition/pages/v2-wp4-人審分流與回復治理.md"
+    },
+    "4252cf37e09d8195a572f9f4fc98bb24": {
+      "title": "v2 WP6 進階 Agent 協作與回饋",
+      "old": "docs/02-product-definition/pages/4252cf37e09d8195a572f9f4fc98bb24.md",
+      "path": "docs/02-product-definition/pages/v2-wp6-進階-agent-協作與回饋.md"
+    },
+    "4252cf37e09d81b9a169ca01c636d46c": {
+      "title": "03.1 知識領域模型與 DIKW",
+      "old": "docs/03-knowledge-architecture/pages/4252cf37e09d81b9a169ca01c636d46c.md",
+      "path": "docs/03-knowledge-architecture/pages/03.1-知識領域模型與-dikw.md"
+    },
+    "4252cf37e09d81cf9013cd05f093cdb2": {
+      "title": "03.2 Workspace 與知識資源綁定",
+      "old": "docs/03-knowledge-architecture/pages/4252cf37e09d81cf9013cd05f093cdb2.md",
+      "path": "docs/03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md"
+    },
+    "4252cf37e09d8125ad9bdb5b7f223fa3": {
+      "title": "03.3 來源 Lineage 版本與 Reference",
+      "old": "docs/03-knowledge-architecture/pages/4252cf37e09d8125ad9bdb5b7f223fa3.md",
+      "path": "docs/03-knowledge-architecture/pages/03.3-來源-lineage-版本與-reference.md"
+    },
+    "4252cf37e09d81c0bba3de87a6d1f882": {
+      "title": "04.1 系統邊界 Control Plane 與 Data Plane",
+      "old": "docs/04-platform-technical-architecture/pages/4252cf37e09d81c0bba3de87a6d1f882.md",
+      "path": "docs/04-platform-technical-architecture/pages/04.1-系統邊界-control-plane-與-data-plane.md"
+    },
+    "4252cf37e09d8157a516fa89640a855b": {
+      "title": "04.2 七步邏輯架構與元件交接",
+      "old": "docs/04-platform-technical-architecture/pages/4252cf37e09d8157a516fa89640a855b.md",
+      "path": "docs/04-platform-technical-architecture/pages/04.2-七步邏輯架構與元件交接.md"
+    },
+    "4252cf37e09d81149339d4d4cf3e2d4c": {
+      "title": "04.3 部署儲存與可靠性",
+      "old": "docs/04-platform-technical-architecture/pages/4252cf37e09d81149339d4d4cf3e2d4c.md",
+      "path": "docs/04-platform-technical-architecture/pages/04.3-部署儲存與可靠性.md"
+    },
+    "4252cf37e09d81399400dac238dffa8e": {
+      "title": "05.1 來源 Connector 匯入與同步",
+      "old": "docs/05-knowledge-processing/pages/4252cf37e09d81399400dac238dffa8e.md",
+      "path": "docs/05-knowledge-processing/pages/05.1-來源-connector-匯入與同步.md"
+    },
+    "4252cf37e09d81adb62fe158e2b93342": {
+      "title": "05.2 Data Pipeline Projection 與重跑",
+      "old": "docs/05-knowledge-processing/pages/4252cf37e09d81adb62fe158e2b93342.md",
+      "path": "docs/05-knowledge-processing/pages/05.2-data-pipeline-projection-與重跑.md"
+    },
+    "4252cf37e09d81daba98deefe0a13091": {
+      "title": "05.3 Canonical 與 Wiki Quality Gate",
+      "old": "docs/05-knowledge-processing/pages/4252cf37e09d81daba98deefe0a13091.md",
+      "path": "docs/05-knowledge-processing/pages/05.3-canonical-與-wiki-quality-gate.md"
+    },
+    "4252cf37e09d81e6914ceca03d2f79a2": {
+      "title": "05.4 LLM Wiki Generate Profile 與重建",
+      "old": "docs/05-knowledge-processing/pages/4252cf37e09d81e6914ceca03d2f79a2.md",
+      "path": "docs/05-knowledge-processing/pages/05.4-llm-wiki-generate-profile-與重建.md"
+    },
+    "4252cf37e09d81e69ed0c1ddd4b05ddf": {
+      "title": "06.1 知識資產與生命週期",
+      "old": "docs/06-knowledge-management/pages/4252cf37e09d81e69ed0c1ddd4b05ddf.md",
+      "path": "docs/06-knowledge-management/pages/06.1-知識資產與生命週期.md"
+    },
+    "4252cf37e09d819d874feb2f3035793c": {
+      "title": "06.2 Wiki 候選發布與回復",
+      "old": "docs/06-knowledge-management/pages/4252cf37e09d819d874feb2f3035793c.md",
+      "path": "docs/06-knowledge-management/pages/06.2-wiki-候選發布與回復.md"
+    },
+    "4252cf37e09d8138b2ecd3853b461a32": {
+      "title": "06.3 Wiki 編修與人員 Agent 協作",
+      "old": "docs/06-knowledge-management/pages/4252cf37e09d8138b2ecd3853b461a32.md",
+      "path": "docs/06-knowledge-management/pages/06.3-wiki-編修與人員-agent-協作.md"
+    },
+    "4252cf37e09d81ea92bff31211c26a17": {
+      "title": "07.1 評估證據與改善候選",
+      "old": "docs/07-knowledge-evolution/pages/4252cf37e09d81ea92bff31211c26a17.md",
+      "path": "docs/07-knowledge-evolution/pages/07.1-評估證據與改善候選.md"
+    },
+    "4252cf37e09d81ddb2dddd7822e1321e": {
+      "title": "07.2 Wiki Human Review 與發布決策",
+      "old": "docs/07-knowledge-evolution/pages/4252cf37e09d81ddb2dddd7822e1321e.md",
+      "path": "docs/07-knowledge-evolution/pages/07.2-wiki-human-review-與發布決策.md"
+    },
+    "4252cf37e09d819ab428eef1d61e464b": {
+      "title": "07.3 Generate Tuning 與候選評估",
+      "old": "docs/07-knowledge-evolution/pages/4252cf37e09d819ab428eef1d61e464b.md",
+      "path": "docs/07-knowledge-evolution/pages/07.3-generate-tuning-與候選評估.md"
+    },
+    "4252cf37e09d8103829df65250fddf18": {
+      "title": "08.1 Knowledge Serving Retrieval 與 Reference",
+      "old": "docs/08-agent-knowledge-services/pages/4252cf37e09d8103829df65250fddf18.md",
+      "path": "docs/08-agent-knowledge-services/pages/08.1-knowledge-serving-retrieval-與-reference.md"
+    },
+    "4252cf37e09d81729aaad895eef4d147": {
+      "title": "08.2 服務介面與呼叫者契約",
+      "old": "docs/08-agent-knowledge-services/pages/4252cf37e09d81729aaad895eef4d147.md",
+      "path": "docs/08-agent-knowledge-services/pages/08.2-服務介面與呼叫者契約.md"
+    },
+    "4252cf37e09d81deb2eacdc1313d0157": {
+      "title": "08.3 Serving Binding 回饋與版本端點",
+      "old": "docs/08-agent-knowledge-services/pages/4252cf37e09d81deb2eacdc1313d0157.md",
+      "path": "docs/08-agent-knowledge-services/pages/08.3-serving-binding-回饋與版本端點.md"
+    },
+    "4252cf37e09d8128911fe7a91b64e801": {
+      "title": "09.1 身分驗證與授權執行",
+      "old": "docs/09-security-governance/pages/4252cf37e09d8128911fe7a91b64e801.md",
+      "path": "docs/09-security-governance/pages/09.1-身分驗證與授權執行.md"
+    },
+    "4252cf37e09d81deaaade7847d2b1f8d": {
+      "title": "09.2 Workspace 隔離資源角色與委派",
+      "old": "docs/09-security-governance/pages/4252cf37e09d81deaaade7847d2b1f8d.md",
+      "path": "docs/09-security-governance/pages/09.2-workspace-隔離資源角色與委派.md"
+    },
+    "4252cf37e09d8116b0f4f14ba0939302": {
+      "title": "09.3 來源 ACL 與衍生資料可見性",
+      "old": "docs/09-security-governance/pages/4252cf37e09d8116b0f4f14ba0939302.md",
+      "path": "docs/09-security-governance/pages/09.3-來源-acl-與衍生資料可見性.md"
+    },
+    "4252cf37e09d81f9a5f3d71d70ad767e": {
+      "title": "09.4 Agent 執行身分與撤權",
+      "old": "docs/09-security-governance/pages/4252cf37e09d81f9a5f3d71d70ad767e.md",
+      "path": "docs/09-security-governance/pages/09.4-agent-執行身分與撤權.md"
+    },
+    "4252cf37e09d8116b2e6e69a72c102b4": {
+      "title": "09.5 治理權限稽核與保留",
+      "old": "docs/09-security-governance/pages/4252cf37e09d8116b2e6e69a72c102b4.md",
+      "path": "docs/09-security-governance/pages/09.5-治理權限稽核與保留.md"
+    },
+    "4252cf37e09d81eb8a64c378e9e16ce6": {
+      "title": "10.1 平台管理工作負載與重試",
+      "old": "docs/10-operations/pages/4252cf37e09d81eb8a64c378e9e16ce6.md",
+      "path": "docs/10-operations/pages/10.1-平台管理工作負載與重試.md"
+    },
+    "4252cf37e09d81ed84c8f893241996ce": {
+      "title": "10.2 觀測告警與事件處理",
+      "old": "docs/10-operations/pages/4252cf37e09d81ed84c8f893241996ce.md",
+      "path": "docs/10-operations/pages/10.2-觀測告警與事件處理.md"
+    },
+    "4252cf37e09d81d5acfdd173b720783c": {
+      "title": "10.3 備份還原與營運責任",
+      "old": "docs/10-operations/pages/4252cf37e09d81d5acfdd173b720783c.md",
+      "path": "docs/10-operations/pages/10.3-備份還原與營運責任.md"
+    },
+    "4252cf37e09d81d2b2d2d6636ebcec31": {
+      "title": "11.1 Console 導覽與管理體驗",
+      "old": "docs/11-ui-ux-applications/pages/4252cf37e09d81d2b2d2d6636ebcec31.md",
+      "path": "docs/11-ui-ux-applications/pages/11.1-console-導覽與管理體驗.md"
+    },
+    "4252cf37e09d81e8a7c8f8db95568b12": {
+      "title": "11.2 Wiki Reader 搜尋 Reference 與 Chat",
+      "old": "docs/11-ui-ux-applications/pages/4252cf37e09d81e8a7c8f8db95568b12.md",
+      "path": "docs/11-ui-ux-applications/pages/11.2-wiki-reader-搜尋-reference-與-chat.md"
+    },
+    "4252cf37e09d81e5ac10cdf07a6369c6": {
+      "title": "11.3 Wiki 設定編修與審核介面",
+      "old": "docs/11-ui-ux-applications/pages/4252cf37e09d81e5ac10cdf07a6369c6.md",
+      "path": "docs/11-ui-ux-applications/pages/11.3-wiki-設定編修與審核介面.md"
+    },
+    "4262cf37e09d81a0bae6fbebdfda43e1": {
+      "title": "11.4 Sitemap 與 Wireframe 平台導覽與畫面原型",
+      "old": "docs/11-ui-ux-applications/pages/4262cf37e09d81a0bae6fbebdfda43e1.md",
+      "path": "docs/11-ui-ux-applications/pages/11.4-sitemap-與-wireframe-平台導覽與畫面原型.md"
+    },
+    "4252cf37e09d815aa78ecaec6a540f70": {
+      "title": "12.1 Repository 模組與工程相依",
+      "old": "docs/12-engineering-implementation/pages/4252cf37e09d815aa78ecaec6a540f70.md",
+      "path": "docs/12-engineering-implementation/pages/12.1-repository-模組與工程相依.md"
+    },
+    "4252cf37e09d815496eaf40028dec7ec": {
+      "title": "12.2 契約測試整合驗證與證據",
+      "old": "docs/12-engineering-implementation/pages/4252cf37e09d815496eaf40028dec7ec.md",
+      "path": "docs/12-engineering-implementation/pages/12.2-契約測試整合驗證與證據.md"
+    },
+    "4252cf37e09d8187b688c4a23da751b2": {
+      "title": "12.3 環境 CI CD 與部署回退",
+      "old": "docs/12-engineering-implementation/pages/4252cf37e09d8187b688c4a23da751b2.md",
+      "path": "docs/12-engineering-implementation/pages/12.3-環境-ci-cd-與部署回退.md"
+    },
+    "4252cf37e09d81b3bee5cc610042e361": {
+      "title": "WeKnora 設計對照 租戶權限 Wiki 版本與知識發布",
+      "old": "docs/90-research/pages/4252cf37e09d81b3bee5cc610042e361.md",
+      "path": "docs/90-research/pages/weknora-設計對照-租戶權限-wiki-版本與知識發布.md"
+    },
+    "4252cf37e09d8140bccdf24a5fd623c6": {
+      "title": "WeKnora Nashsu OpenWiki 與 GitBook 對照",
+      "old": "docs/90-research/pages/4252cf37e09d8140bccdf24a5fd623c6.md",
+      "path": "docs/90-research/pages/weknora-nashsu-openwiki-與-gitbook-對照.md"
+    },
+    "4262cf37e09d81249c38ca8f0ee3a0c8": {
+      "title": "90.3 Research Synthesis 主題研究與綜合分析",
+      "old": "docs/90-research/pages/4262cf37e09d81249c38ca8f0ee3a0c8.md",
+      "path": "docs/90-research/pages/90.3-research-synthesis-主題研究與綜合分析.md"
+    },
+    "4262cf37e09d8134b7f4c3c513d01aef": {
+      "title": "Knowledge Factory KP 企業知識生產 Curator 與演進閉環",
+      "old": "docs/90-research/pages/4262cf37e09d8134b7f4c3c513d01aef.md",
+      "path": "docs/90-research/pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md"
+    },
+    "4252cf37e09d815aba3fd0d64a2dc63f": {
+      "title": "ADR 跨 Workspace 處理結果重用與獨立授權",
+      "old": "docs/91-architecture-decisions/pages/4252cf37e09d815aba3fd0d64a2dc63f.md",
+      "path": "docs/91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md"
+    },
+    "4252cf37e09d81c3b173ca1d4d02ed41": {
+      "title": "ADR Workspace 資源授權與 Application Agent 身分",
+      "old": "docs/91-architecture-decisions/pages/4252cf37e09d81c3b173ca1d4d02ed41.md",
+      "path": "docs/91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md"
+    },
+    "4252cf37e09d81e2bea3e3d0b6d0ca76": {
+      "title": "ADR LLM Wiki 生成設定的作用範圍與版本",
+      "old": "docs/91-architecture-decisions/pages/4252cf37e09d81e2bea3e3d0b6d0ca76.md",
+      "path": "docs/91-architecture-decisions/pages/adr-llm-wiki-生成設定的作用範圍與版本.md"
+    },
+    "4252cf37e09d81a9ab22e3589a6312ae": {
+      "title": "ADR 依風險分流的知識發布 Gating Policy",
+      "old": "docs/91-architecture-decisions/pages/4252cf37e09d81a9ab22e3589a6312ae.md",
+      "path": "docs/91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md"
+    },
+    "4252cf37e09d812abe7be59ba4f62879": {
+      "title": "ADR KM 至知識服務的七步邏輯流程與介面邊界",
+      "old": "docs/91-architecture-decisions/pages/4252cf37e09d812abe7be59ba4f62879.md",
+      "path": "docs/91-architecture-decisions/pages/adr-km-至知識服務的七步邏輯流程與介面邊界.md"
+    },
+    "4252cf37e09d817ab743c84fb7c65522": {
+      "title": "ADR Workspace Application Wiki 的服務綁定與統一回饋",
+      "old": "docs/91-architecture-decisions/pages/4252cf37e09d817ab743c84fb7c65522.md",
+      "path": "docs/91-architecture-decisions/pages/adr-workspace-application-wiki-的服務綁定與統一回饋.md"
+    },
+    "4252cf37e09d811ab591e7d0fdf2ba97": {
+      "title": "ADR v0.5 來源 Canonical Wiki 版本與 Reference 模型",
+      "old": "docs/91-architecture-decisions/pages/4252cf37e09d811ab591e7d0fdf2ba97.md",
+      "path": "docs/91-architecture-decisions/pages/adr-v0.5-來源-canonical-wiki-版本與-reference-模型.md"
+    },
+    "4262cf37e09d81569409f4168eefb8ea": {
+      "title": "ADR Workspace Knowledge Base 歸屬來源綁定與 App 使用範圍",
+      "old": "docs/91-architecture-decisions/pages/4262cf37e09d81569409f4168eefb8ea.md",
+      "path": "docs/91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md"
+    },
+    "4262cf37e09d818d8fd7f0d8b59d5c1f": {
+      "title": "ADR Python 後端 FastAPI 與 Deep Agents",
+      "old": "docs/91-architecture-decisions/pages/4262cf37e09d818d8fd7f0d8b59d5c1f.md",
+      "path": "docs/91-architecture-decisions/pages/adr-python-後端-fastapi-與-deep-agents.md"
+    },
+    "4252cf37e09d81d39d5ac90665eec868": {
+      "title": "Knowledge Platform Architecture Capability Consolidation v0.1",
+      "old": "docs/92-working-notes/pages/4252cf37e09d81d39d5ac90665eec868.md",
+      "path": "docs/92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md"
+    },
+    "4252cf37e09d813bba79dee4434f4edf": {
+      "title": "KP Blueprint Volume Boundary Audit v0.1",
+      "old": "docs/92-working-notes/pages/4252cf37e09d813bba79dee4434f4edf.md",
+      "path": "docs/92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md"
+    },
+    "4252cf37e09d81a19168dfea357d0382": {
+      "title": "應用場景原始記錄 Agent 維護 LLM Wiki 客製與 Gating Policy",
+      "old": "docs/92-working-notes/pages/4252cf37e09d81a19168dfea357d0382.md",
+      "path": "docs/92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md"
+    },
+    "4252cf37e09d8119aaa5fc50b4de27c2": {
+      "title": "Knowledge Platform DIKW Knowledge Compounding",
+      "old": "docs/92-working-notes/pages/4252cf37e09d8119aaa5fc50b4de27c2.md",
+      "path": "docs/92-working-notes/pages/knowledge-platform-dikw-knowledge-compounding.md"
+    },
+    "4252cf37e09d81f1bd6fc1b5113f12d5": {
+      "title": "Platform Foundation v0.1",
+      "old": "docs/92-working-notes/pages/4252cf37e09d81f1bd6fc1b5113f12d5.md",
+      "path": "docs/92-working-notes/pages/platform-foundation-v0.1.md"
+    },
+    "4252cf37e09d81988951fa984730cbac": {
+      "title": "Volume 2 Product Architecture Capability Map v0.1",
+      "old": "docs/92-working-notes/pages/4252cf37e09d81988951fa984730cbac.md",
+      "path": "docs/92-working-notes/pages/volume-2-product-architecture-capability-map-v0.1.md"
+    },
+    "4252cf37e09d81e7864fe5093d69de22": {
+      "title": "v0.5 團隊工作包 User Stories 與交接",
+      "old": "docs/92-working-notes/pages/4252cf37e09d81e7864fe5093d69de22.md",
+      "path": "docs/92-working-notes/pages/v0.5-團隊工作包-user-stories-與交接.md"
+    },
+    "4252cf37e09d81558071fc80224960d1": {
+      "title": "v1 團隊說明 工作包 User Stories 與目標覆蓋",
+      "old": "docs/92-working-notes/pages/4252cf37e09d81558071fc80224960d1.md",
+      "path": "docs/92-working-notes/pages/v1-團隊說明-工作包-user-stories-與目標覆蓋.md"
+    },
+    "4252cf37e09d8170ab32fc2921636cd2": {
+      "title": "v2 規劃草案 候選工作包 User Stories 與目標覆蓋",
+      "old": "docs/92-working-notes/pages/4252cf37e09d8170ab32fc2921636cd2.md",
+      "path": "docs/92-working-notes/pages/v2-規劃草案-候選工作包-user-stories-與目標覆蓋.md"
+    },
+    "4262cf37e09d81b39963ed602b38a67a": {
+      "title": "KP 交付文件審查 v0.5-v2 需求覆蓋授權與驗收",
+      "old": "docs/92-working-notes/pages/4262cf37e09d81b39963ed602b38a67a.md",
+      "path": "docs/92-working-notes/pages/kp-交付文件審查-v0.5-v2-需求覆蓋授權與驗收.md"
+    },
+    "4262cf37e09d81448017d2c617c321f3": {
+      "title": "Knowledge Platform 主管報告 系統規劃與交付路線",
+      "old": "docs/92-working-notes/pages/4262cf37e09d81448017d2c617c321f3.md",
+      "path": "docs/92-working-notes/pages/knowledge-platform-主管報告-系統規劃與交付路線.md"
+    },
+    "4262cf37e09d815a8d4dcfbfe6919b7c": {
+      "title": "企業知識平台 高階主管報告 文字初稿",
+      "old": "docs/92-working-notes/pages/4262cf37e09d815a8d4dcfbfe6919b7c.md",
+      "path": "docs/92-working-notes/pages/企業知識平台-高階主管報告-文字初稿.md"
+    },
+    "4262cf37e09d818d9d12ca5eae70f325": {
+      "title": "企業知識平台 高階主管報告 系統定義版",
+      "old": "docs/92-working-notes/pages/4262cf37e09d818d9d12ca5eae70f325.md",
+      "path": "docs/92-working-notes/pages/企業知識平台-高階主管報告-系統定義版.md"
+    },
+    "4262cf37e09d816d8f86e5bb6d8d2c53": {
+      "title": "Revisiting LLMs as Context Engineers",
+      "old": "docs/90-research/papers/4262cf37e09d816d8f86e5bb6d8d2c53.md",
+      "path": "docs/90-research/papers/revisiting-llms-as-context-engineers.md"
+    },
+    "4262cf37e09d81a591d4d00ef0c02bc6": {
+      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+      "old": "docs/90-research/papers/4262cf37e09d81a591d4d00ef0c02bc6.md",
+      "path": "docs/90-research/papers/when-an-ai-agent-makes-a-mistake-in-a-database,-what-decides-the-damage.md"
+    },
+    "4262cf37e09d81dd81a9deae66e6ec87": {
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "old": "docs/90-research/papers/4262cf37e09d81dd81a9deae66e6ec87.md",
+      "path": "docs/90-research/papers/markdown-is-not-a-firewall-four-coding-agents,-one-rules-file,-four-boundaries.md"
+    },
+    "4262cf37e09d81fc9b7aeb367e59747d": {
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81fc9b7aeb367e59747d.md",
+      "path": "docs/90-research/papers/drbench-pro-a-knowledge-centric-benchmark-for-professional-deep-research-agents.md"
+    },
+    "4262cf37e09d8109a752deb8c9f27711": {
+      "title": "EvoDisco: Strategy Discovery for Evolving Agent Memory",
+      "old": "docs/90-research/papers/4262cf37e09d8109a752deb8c9f27711.md",
+      "path": "docs/90-research/papers/evodisco-strategy-discovery-for-evolving-agent-memory.md"
+    },
+    "4262cf37e09d811a9383d57cea1e68eb": {
+      "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement (SIM)",
+      "old": "docs/90-research/papers/4262cf37e09d811a9383d57cea1e68eb.md",
+      "path": "docs/90-research/papers/self-improvement-memory-enables-continual-recursive-self-improvement-sim.md"
+    },
+    "4262cf37e09d81209836d8a195756a57": {
+      "title": "Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents (GrepMem)",
+      "old": "docs/90-research/papers/4262cf37e09d81209836d8a195756a57.md",
+      "path": "docs/90-research/papers/forget-freely,-grep-later-lossless,-index-free-memory-for-long-horizon-llm-agents-grepmem.md"
+    },
+    "4262cf37e09d812597a5df980bb311bf": {
+      "title": "Skill Adapter: Personalized Modification and Online Routing of General-Purpose Skills",
+      "old": "docs/90-research/papers/4262cf37e09d812597a5df980bb311bf.md",
+      "path": "docs/90-research/papers/skill-adapter-personalized-modification-and-online-routing-of-general-purpose-skills.md"
+    },
+    "4262cf37e09d8143b194e1bb4eea872d": {
+      "title": "Memento-Skills: Let Agents Design Agents",
+      "old": "docs/90-research/papers/4262cf37e09d8143b194e1bb4eea872d.md",
+      "path": "docs/90-research/papers/memento-skills-let-agents-design-agents.md"
+    },
+    "4262cf37e09d815489cadfe7363a4cc3": {
+      "title": "Dual-Layer Memory（歷史摘要別名；待比對）",
+      "old": "docs/90-research/papers/4262cf37e09d815489cadfe7363a4cc3.md",
+      "path": "docs/90-research/papers/dual-layer-memory-歷史摘要別名;待比對.md"
+    },
+    "4262cf37e09d8155bf86c879642908ca": {
+      "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
+      "old": "docs/90-research/papers/4262cf37e09d8155bf86c879642908ca.md",
+      "path": "docs/90-research/papers/evogroup-a-self-evolving-harness-for-group-agents-in-shared-contexts.md"
+    },
+    "4262cf37e09d816d9e07dda97f97fc42": {
+      "title": "Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents (WikiTrace)",
+      "old": "docs/90-research/papers/4262cf37e09d816d9e07dda97f97fc42.md",
+      "path": "docs/90-research/papers/don't-just-trust-your-memory-evidence-linked-memory-reduces-memory-induced-degradation-in-llm-agents.md"
+    },
+    "4262cf37e09d81b6906dc501e1d61a3b": {
+      "title": "Toward Knowledge-Centric AI: Discovering, Internalizing, and Using Explicit Knowledge Across Agents and Generations",
+      "old": "docs/90-research/papers/4262cf37e09d81b6906dc501e1d61a3b.md",
+      "path": "docs/90-research/papers/toward-knowledge-centric-ai-discovering,-internalizing,-and-using-explicit-knowledge-across-agents-a.md"
+    },
+    "4262cf37e09d81b980e2fabf909a41e2": {
+      "title": "Discovering Effective Agent Memory Designs through Program Evolution (MAPE)",
+      "old": "docs/90-research/papers/4262cf37e09d81b980e2fabf909a41e2.md",
+      "path": "docs/90-research/papers/discovering-effective-agent-memory-designs-through-program-evolution-mape.md"
+    },
+    "4262cf37e09d81e7ac02ef73548f8285": {
+      "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81e7ac02ef73548f8285.md",
+      "path": "docs/90-research/papers/tokeneconomizer-experience-driven-black-box-cost-control-for-coding-agents.md"
+    },
+    "4262cf37e09d81e8a829d46f130dc2a3": {
+      "title": "Harness Evolution（歷史摘要別名；待比對）",
+      "old": "docs/90-research/papers/4262cf37e09d81e8a829d46f130dc2a3.md",
+      "path": "docs/90-research/papers/harness-evolution-歷史摘要別名;待比對.md"
+    },
+    "4262cf37e09d81faa6ace8b2246debc4": {
+      "title": "MDSKILL: Learning to Internalize Skill Memory through Multi-View Distillation for Efficient Dynamic Agent Self-Evolution",
+      "old": "docs/90-research/papers/4262cf37e09d81faa6ace8b2246debc4.md",
+      "path": "docs/90-research/papers/mdskill-learning-to-internalize-skill-memory-through-multi-view-distillation-for-efficient-dynamic-a.md"
+    },
+    "4262cf37e09d81079cdcd9d5d37895ce": {
+      "title": "Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki",
+      "old": "docs/90-research/papers/4262cf37e09d81079cdcd9d5d37895ce.md",
+      "path": "docs/90-research/papers/retrieval-as-reasoning-self-evolving-agent-native-retrieval-via-llm-wiki.md"
+    },
+    "4262cf37e09d810dbec6f49d882de103": {
+      "title": "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
+      "old": "docs/90-research/papers/4262cf37e09d810dbec6f49d882de103.md",
+      "path": "docs/90-research/papers/docseam-bidirectional-cross-page-encoding-for-multi-page-document-understanding.md"
+    },
+    "4262cf37e09d810fba7fdf98035b9778": {
+      "title": "A Comprehensive Survey of Self-Evolving AI Agents",
+      "old": "docs/90-research/papers/4262cf37e09d810fba7fdf98035b9778.md",
+      "path": "docs/90-research/papers/a-comprehensive-survey-of-self-evolving-ai-agents.md"
+    },
+    "4262cf37e09d8111a374e99377426f41": {
+      "title": "ASCENT: Online Test-Time Training of Long-Horizon Agents via Self-Distillation of Verified Experience",
+      "old": "docs/90-research/papers/4262cf37e09d8111a374e99377426f41.md",
+      "path": "docs/90-research/papers/ascent-online-test-time-training-of-long-horizon-agents-via-self-distillation-of-verified-experience.md"
+    },
+    "4262cf37e09d811990ced409a4f81b0f": {
+      "title": "Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity",
+      "old": "docs/90-research/papers/4262cf37e09d811990ced409a4f81b0f.md",
+      "path": "docs/90-research/papers/memora-a-harmonic-memory-representation-balancing-abstraction-and-specificity.md"
+    },
+    "4262cf37e09d81199d0df5b17386001c": {
+      "title": "Agent Plasticity: Measuring Self-Improvement Through Experience",
+      "old": "docs/90-research/papers/4262cf37e09d81199d0df5b17386001c.md",
+      "path": "docs/90-research/papers/agent-plasticity-measuring-self-improvement-through-experience.md"
+    },
+    "4262cf37e09d811f8ad3f10f4f10e65a": {
+      "title": "SkillOpt",
+      "old": "docs/90-research/papers/4262cf37e09d811f8ad3f10f4f10e65a.md",
+      "path": "docs/90-research/papers/skillopt.md"
+    },
+    "4262cf37e09d8128ab2cfc729c7d81e6": {
+      "title": "OS-Omni（跨作業系統 Agent Benchmark）",
+      "old": "docs/90-research/papers/4262cf37e09d8128ab2cfc729c7d81e6.md",
+      "path": "docs/90-research/papers/os-omni-跨作業系統-agent-benchmark.md"
+    },
+    "4262cf37e09d8129a004f9339747af7c": {
+      "title": "PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents",
+      "old": "docs/90-research/papers/4262cf37e09d8129a004f9339747af7c.md",
+      "path": "docs/90-research/papers/plugmem-a-task-agnostic-plugin-memory-module-for-llm-agents.md"
+    },
+    "4262cf37e09d812eaa0cc7a8a4e0f9ac": {
+      "title": "AFlow: Automating Agentic Workflow Generation",
+      "old": "docs/90-research/papers/4262cf37e09d812eaa0cc7a8a4e0f9ac.md",
+      "path": "docs/90-research/papers/aflow-automating-agentic-workflow-generation.md"
+    },
+    "4262cf37e09d813ebc9bc1ba14f4bb1f": {
+      "title": "Self-Evolving Coding Agents: A Survey",
+      "old": "docs/90-research/papers/4262cf37e09d813ebc9bc1ba14f4bb1f.md",
+      "path": "docs/90-research/papers/self-evolving-coding-agents-a-survey.md"
+    },
+    "4262cf37e09d814a987fcd801999c1e0": {
+      "title": "A Survey of Self-Evolving Agents: On Path to Artificial Super Intelligence",
+      "old": "docs/90-research/papers/4262cf37e09d814a987fcd801999c1e0.md",
+      "path": "docs/90-research/papers/a-survey-of-self-evolving-agents-on-path-to-artificial-super-intelligence.md"
+    },
+    "4262cf37e09d815e9fc1dd5b40497c1b": {
+      "title": "PrisMem",
+      "old": "docs/90-research/papers/4262cf37e09d815e9fc1dd5b40497c1b.md",
+      "path": "docs/90-research/papers/prismem.md"
+    },
+    "4262cf37e09d81709b21ec830955eb59": {
+      "title": "EvolveR: From Interactions to Principles: Experience-Driven Self-Distillation for Evolving LLM Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81709b21ec830955eb59.md",
+      "path": "docs/90-research/papers/evolver-from-interactions-to-principles-experience-driven-self-distillation-for-evolving-llm-agents.md"
+    },
+    "4262cf37e09d8183bb3fe7029552cee3": {
+      "title": "Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended Task Streams",
+      "old": "docs/90-research/papers/4262cf37e09d8183bb3fe7029552cee3.md",
+      "path": "docs/90-research/papers/adaptive-auto-harness-sustained-self-improvement-for-agentic-system-deployment-on-open-ended-task-st.md"
+    },
+    "4262cf37e09d8199bcadd9fbe4777f4f": {
+      "title": "Harness-Aware Self-Evolving: Co-Evolving Model Weights, Harness, and Task Solutions",
+      "old": "docs/90-research/papers/4262cf37e09d8199bcadd9fbe4777f4f.md",
+      "path": "docs/90-research/papers/harness-aware-self-evolving-co-evolving-model-weights,-harness,-and-task-solutions.md"
+    },
+    "4262cf37e09d819c8503f2c9990b17f3": {
+      "title": "Lazy Agents Answer Against Their Own Beliefs",
+      "old": "docs/90-research/papers/4262cf37e09d819c8503f2c9990b17f3.md",
+      "path": "docs/90-research/papers/lazy-agents-answer-against-their-own-beliefs.md"
+    },
+    "4262cf37e09d819c962dde5bfbc12349": {
+      "title": "Breaking the Environment Wall: Evolving LLM Agent Environments for Recursive Self-Improvement",
+      "old": "docs/90-research/papers/4262cf37e09d819c962dde5bfbc12349.md",
+      "path": "docs/90-research/papers/breaking-the-environment-wall-evolving-llm-agent-environments-for-recursive-self-improvement.md"
+    },
+    "4262cf37e09d81a3b5caf21e826c9017": {
+      "title": "Harness²: Recursive Agent Harnessing for an Open World",
+      "old": "docs/90-research/papers/4262cf37e09d81a3b5caf21e826c9017.md",
+      "path": "docs/90-research/papers/harness2-recursive-agent-harnessing-for-an-open-world.md"
+    },
+    "4262cf37e09d81b283d8c54fed2d9d7f": {
+      "title": "CORPGEN（研究線索）",
+      "old": "docs/90-research/papers/4262cf37e09d81b283d8c54fed2d9d7f.md",
+      "path": "docs/90-research/papers/corpgen-研究線索.md"
+    },
+    "4262cf37e09d81b7a7a9ee107a50e26f": {
+      "title": "Self-Improvements in Modern Agentic Systems: A Survey",
+      "old": "docs/90-research/papers/4262cf37e09d81b7a7a9ee107a50e26f.md",
+      "path": "docs/90-research/papers/self-improvements-in-modern-agentic-systems-a-survey.md"
+    },
+    "4262cf37e09d81c7aad8da33c8b1d967": {
+      "title": "WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution",
+      "old": "docs/90-research/papers/4262cf37e09d81c7aad8da33c8b1d967.md",
+      "path": "docs/90-research/papers/wikiskill-compiling-agent-experience-into-persistent-knowledge-for-skill-evolution.md"
+    },
+    "4262cf37e09d81d0aba7c9870ad6b47e": {
+      "title": "EvoWiki: Evaluating LLMs on Evolving Knowledge",
+      "old": "docs/90-research/papers/4262cf37e09d81d0aba7c9870ad6b47e.md",
+      "path": "docs/90-research/papers/evowiki-evaluating-llms-on-evolving-knowledge.md"
+    },
+    "4262cf37e09d81e3a624d4e7dcaf82e8": {
+      "title": "MemEvolve: Meta-Evolution of Agent Memory Systems",
+      "old": "docs/90-research/papers/4262cf37e09d81e3a624d4e7dcaf82e8.md",
+      "path": "docs/90-research/papers/memevolve-meta-evolution-of-agent-memory-systems.md"
+    },
+    "4262cf37e09d81e69afad6325d4ed265": {
+      "title": "Up To Date: Automatic Updating Knowledge Graphs Using LLMs",
+      "old": "docs/90-research/papers/4262cf37e09d81e69afad6325d4ed265.md",
+      "path": "docs/90-research/papers/up-to-date-automatic-updating-knowledge-graphs-using-llms.md"
+    },
+    "4262cf37e09d81f08156cae7938039a3": {
+      "title": "Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills",
+      "old": "docs/90-research/papers/4262cf37e09d81f08156cae7938039a3.md",
+      "path": "docs/90-research/papers/skill-self-play-pushing-the-frontier-of-llm-capability-with-co-evolving-skills.md"
+    },
+    "4262cf37e09d81f3bd9bda38949e59d8": {
+      "title": "Agentic Evolution（Microsoft Research）",
+      "old": "docs/90-research/papers/4262cf37e09d81f3bd9bda38949e59d8.md",
+      "path": "docs/90-research/papers/agentic-evolution-microsoft-research.md"
+    },
+    "4262cf37e09d81f8b0c5d571fcd70827": {
+      "title": "Language Agents as Optimizable Graphs",
+      "old": "docs/90-research/papers/4262cf37e09d81f8b0c5d571fcd70827.md",
+      "path": "docs/90-research/papers/language-agents-as-optimizable-graphs.md"
+    },
+    "4262cf37e09d81fc98c2d0a9d62fbe99": {
+      "title": "Automated Design of Agentic Systems",
+      "old": "docs/90-research/papers/4262cf37e09d81fc98c2d0a9d62fbe99.md",
+      "path": "docs/90-research/papers/automated-design-of-agentic-systems.md"
+    },
+    "4262cf37e09d81fea2f4f5552288cb1c": {
+      "title": "LEGOMem: Modular Procedural Memory for Multi-Agent LLM Systems for Workflow Automation",
+      "old": "docs/90-research/papers/4262cf37e09d81fea2f4f5552288cb1c.md",
+      "path": "docs/90-research/papers/legomem-modular-procedural-memory-for-multi-agent-llm-systems-for-workflow-automation.md"
+    },
+    "4262cf37e09d8108b419caadf3f3ecde": {
+      "title": "Retrieval-Augmented Multilingual Knowledge Editing (ReMaKE)",
+      "old": "docs/90-research/papers/4262cf37e09d8108b419caadf3f3ecde.md",
+      "path": "docs/90-research/papers/retrieval-augmented-multilingual-knowledge-editing-remake.md"
+    },
+    "4262cf37e09d811dbf3be5e783273176": {
+      "title": "Towards Lifelong Learning of Large Language Models: A Survey",
+      "old": "docs/90-research/papers/4262cf37e09d811dbf3be5e783273176.md",
+      "path": "docs/90-research/papers/towards-lifelong-learning-of-large-language-models-a-survey.md"
+    },
+    "4262cf37e09d8125b0ccc39999f344f1": {
+      "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+      "old": "docs/90-research/papers/4262cf37e09d8125b0ccc39999f344f1.md",
+      "path": "docs/90-research/papers/g-retriever-retrieval-augmented-generation-for-textual-graph-understanding-and-question-answering.md"
+    },
+    "4262cf37e09d81398030d20c2c82f890": {
+      "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+      "old": "docs/90-research/papers/4262cf37e09d81398030d20c2c82f890.md",
+      "path": "docs/90-research/papers/raptor-recursive-abstractive-processing-for-tree-organized-retrieval.md"
+    },
+    "4262cf37e09d814eb063ec8459a894ce": {
+      "title": "EvoPrompt",
+      "old": "docs/90-research/papers/4262cf37e09d814eb063ec8459a894ce.md",
+      "path": "docs/90-research/papers/evoprompt.md"
+    },
+    "4262cf37e09d815aba39c39a229dfcf0": {
+      "title": "SEAL: Self-evolving Agentic Learning for Conversational Question Answering over Knowledge Graphs",
+      "old": "docs/90-research/papers/4262cf37e09d815aba39c39a229dfcf0.md",
+      "path": "docs/90-research/papers/seal-self-evolving-agentic-learning-for-conversational-question-answering-over-knowledge-graphs.md"
+    },
+    "4262cf37e09d8160ad4cfb322bc2bb44": {
+      "title": "Learning to Edit: Aligning LLMs with Knowledge Editing",
+      "old": "docs/90-research/papers/4262cf37e09d8160ad4cfb322bc2bb44.md",
+      "path": "docs/90-research/papers/learning-to-edit-aligning-llms-with-knowledge-editing.md"
+    },
+    "4262cf37e09d8164942cde0356109e29": {
+      "title": "Fast Model Editing at Scale (MEND)",
+      "old": "docs/90-research/papers/4262cf37e09d8164942cde0356109e29.md",
+      "path": "docs/90-research/papers/fast-model-editing-at-scale-mend.md"
+    },
+    "4262cf37e09d816c80cbf6f4f37061ec": {
+      "title": "Lifelong Knowledge Editing for LLMs with Retrieval-Augmented Continuous Prompt Learning (RECIPE)",
+      "old": "docs/90-research/papers/4262cf37e09d816c80cbf6f4f37061ec.md",
+      "path": "docs/90-research/papers/lifelong-knowledge-editing-for-llms-with-retrieval-augmented-continuous-prompt-learning-recipe.md"
+    },
+    "4262cf37e09d816f9f73fa8fe16b3869": {
+      "title": "CoEvoKG: Co-Evolving Knowledge Graphs with Self-Evolving Search Agents",
+      "old": "docs/90-research/papers/4262cf37e09d816f9f73fa8fe16b3869.md",
+      "path": "docs/90-research/papers/coevokg-co-evolving-knowledge-graphs-with-self-evolving-search-agents.md"
+    },
+    "4262cf37e09d81868dd0ed1e54a82920": {
+      "title": "EvoTool: Self-Evolving Tool-Use Policy Optimization in LLM Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81868dd0ed1e54a82920.md",
+      "path": "docs/90-research/papers/evotool-self-evolving-tool-use-policy-optimization-in-llm-agents.md"
+    },
+    "4262cf37e09d8191b27de39e67f10c53": {
+      "title": "Corrective Retrieval Augmented Generation (CRAG)",
+      "old": "docs/90-research/papers/4262cf37e09d8191b27de39e67f10c53.md",
+      "path": "docs/90-research/papers/corrective-retrieval-augmented-generation-crag.md"
+    },
+    "4262cf37e09d8195945df29486a09ca2": {
+      "title": "Recursive Self-Improvement of AI Research Agents",
+      "old": "docs/90-research/papers/4262cf37e09d8195945df29486a09ca2.md",
+      "path": "docs/90-research/papers/recursive-self-improvement-of-ai-research-agents.md"
+    },
+    "4262cf37e09d819fbe6fd0a1193b3e65": {
+      "title": "ALAS: Autonomous Learning Agent for Self-Updating Language Models",
+      "old": "docs/90-research/papers/4262cf37e09d819fbe6fd0a1193b3e65.md",
+      "path": "docs/90-research/papers/alas-autonomous-learning-agent-for-self-updating-language-models.md"
+    },
+    "4262cf37e09d81a88e42f5b4df3de6bf": {
+      "title": "Bring Your Own Knowledge: A Survey of Methods for LLM Knowledge Expansion",
+      "old": "docs/90-research/papers/4262cf37e09d81a88e42f5b4df3de6bf.md",
+      "path": "docs/90-research/papers/bring-your-own-knowledge-a-survey-of-methods-for-llm-knowledge-expansion.md"
+    },
+    "4262cf37e09d81d4a8a1e08e070cbccb": {
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "old": "docs/90-research/papers/4262cf37e09d81d4a8a1e08e070cbccb.md",
+      "path": "docs/90-research/papers/self-rag-learning-to-retrieve,-generate,-and-critique-through-self-reflection.md"
+    },
+    "4262cf37e09d81d5bcffdfda8f11c853": {
+      "title": "Editing the Mind of Giants: An In-Depth Exploration of Pitfalls of Knowledge Editing in Large Language Models",
+      "old": "docs/90-research/papers/4262cf37e09d81d5bcffdfda8f11c853.md",
+      "path": "docs/90-research/papers/editing-the-mind-of-giants-an-in-depth-exploration-of-pitfalls-of-knowledge-editing-in-large-languag.md"
+    },
+    "4262cf37e09d81d8ac56f630e823b0ad": {
+      "title": "Large Language Models as Optimizers (OPRO)",
+      "old": "docs/90-research/papers/4262cf37e09d81d8ac56f630e823b0ad.md",
+      "path": "docs/90-research/papers/large-language-models-as-optimizers-opro.md"
+    },
+    "4262cf37e09d81d8bee2cd2129f5c0e4": {
+      "title": "Knowledge Compounding: An Empirical Economic Analysis of Self-Evolving Knowledge Wikis under the Agentic ROI Framework",
+      "old": "docs/90-research/papers/4262cf37e09d81d8bee2cd2129f5c0e4.md",
+      "path": "docs/90-research/papers/knowledge-compounding-an-empirical-economic-analysis-of-self-evolving-knowledge-wikis-under-the-agen.md"
+    },
+    "4262cf37e09d81da943cfb9cd128e087": {
+      "title": "Locating and Editing Factual Associations in GPT (ROME)",
+      "old": "docs/90-research/papers/4262cf37e09d81da943cfb9cd128e087.md",
+      "path": "docs/90-research/papers/locating-and-editing-factual-associations-in-gpt-rome.md"
+    },
+    "4262cf37e09d81dba3e0eda610732d09": {
+      "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+      "old": "docs/90-research/papers/4262cf37e09d81dba3e0eda610732d09.md",
+      "path": "docs/90-research/papers/self-taught-optimizer-stop-recursively-self-improving-code-generation.md"
+    },
+    "4262cf37e09d81dba6c3e3cc277fbd67": {
+      "title": "Promptbreeder: Self-Referential Self-Improvement via Prompt Evolution",
+      "old": "docs/90-research/papers/4262cf37e09d81dba6c3e3cc277fbd67.md",
+      "path": "docs/90-research/papers/promptbreeder-self-referential-self-improvement-via-prompt-evolution.md"
+    },
+    "4262cf37e09d81eca438dabf9b39cad0": {
+      "title": "A Pragmatic Approach Towards Self Evolving Agent",
+      "old": "docs/90-research/papers/4262cf37e09d81eca438dabf9b39cad0.md",
+      "path": "docs/90-research/papers/a-pragmatic-approach-towards-self-evolving-agent.md"
+    },
+    "4262cf37e09d81f4ad93ddfe4809fba0": {
+      "title": "Mass-Editing Memory in a Transformer (MEMIT)",
+      "old": "docs/90-research/papers/4262cf37e09d81f4ad93ddfe4809fba0.md",
+      "path": "docs/90-research/papers/mass-editing-memory-in-a-transformer-memit.md"
+    },
+    "4262cf37e09d81f9b851de0f0efae911": {
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "old": "docs/90-research/papers/4262cf37e09d81f9b851de0f0efae911.md",
+      "path": "docs/90-research/papers/retrieval-augmented-generation-for-large-language-models-a-survey.md"
+    },
+    "4262cf37e09d81169b26ca08aa338457": {
+      "title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
+      "old": "docs/90-research/papers/4262cf37e09d81169b26ca08aa338457.md",
+      "path": "docs/90-research/papers/a-comprehensive-survey-on-automatic-knowledge-graph-construction.md"
+    },
+    "4262cf37e09d81238735df31d6de87e7": {
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "old": "docs/90-research/papers/4262cf37e09d81238735df31d6de87e7.md",
+      "path": "docs/90-research/papers/voyager-an-open-ended-embodied-agent-with-large-language-models.md"
+    },
+    "4262cf37e09d8130ac50c15e331e2f5c": {
+      "title": "Large Language Models and Knowledge Graphs: Opportunities and Challenges",
+      "old": "docs/90-research/papers/4262cf37e09d8130ac50c15e331e2f5c.md",
+      "path": "docs/90-research/papers/large-language-models-and-knowledge-graphs-opportunities-and-challenges.md"
+    },
+    "4262cf37e09d8143bb3ace705ece9589": {
+      "title": "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms",
+      "old": "docs/90-research/papers/4262cf37e09d8143bb3ace705ece9589.md",
+      "path": "docs/90-research/papers/from-storage-to-experience-a-survey-on-the-evolution-of-llm-agent-memory-mechanisms.md"
+    },
+    "4262cf37e09d8147a927f0be4f357608": {
+      "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+      "old": "docs/90-research/papers/4262cf37e09d8147a927f0be4f357608.md",
+      "path": "docs/90-research/papers/from-local-to-global-a-graph-rag-approach-to-query-focused-summarization.md"
+    },
+    "4262cf37e09d8148bc06e0e323f39502": {
+      "title": "A-MEM: Agentic Memory for LLM Agents",
+      "old": "docs/90-research/papers/4262cf37e09d8148bc06e0e323f39502.md",
+      "path": "docs/90-research/papers/a-mem-agentic-memory-for-llm-agents.md"
+    },
+    "4262cf37e09d815a9699ef0f744a1d45": {
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "old": "docs/90-research/papers/4262cf37e09d815a9699ef0f744a1d45.md",
+      "path": "docs/90-research/papers/generative-agents-interactive-simulacra-of-human-behavior.md"
+    },
+    "4262cf37e09d815aad70e46cbb77835a": {
+      "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+      "old": "docs/90-research/papers/4262cf37e09d815aad70e46cbb77835a.md",
+      "path": "docs/90-research/papers/hipporag-neurobiologically-inspired-long-term-memory-for-large-language-models.md"
+    },
+    "4262cf37e09d815c8137ea71d248f283": {
+      "title": "Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory",
+      "old": "docs/90-research/papers/4262cf37e09d815c8137ea71d248f283.md",
+      "path": "docs/90-research/papers/evo-memory-benchmarking-llm-agent-test-time-learning-with-self-evolving-memory.md"
+    },
+    "4262cf37e09d817090a0c79239da4230": {
+      "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (MemoryAgentBench)",
+      "old": "docs/90-research/papers/4262cf37e09d817090a0c79239da4230.md",
+      "path": "docs/90-research/papers/evaluating-memory-in-llm-agents-via-incremental-multi-turn-interactions-memoryagentbench.md"
+    },
+    "4262cf37e09d8172a799c65451c93366": {
+      "title": "MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Collaborative Learning",
+      "old": "docs/90-research/papers/4262cf37e09d8172a799c65451c93366.md",
+      "path": "docs/90-research/papers/mindforge-empowering-embodied-agents-with-theory-of-mind-for-lifelong-collaborative-learning.md"
+    },
+    "4262cf37e09d817c9d62fa85b8157945": {
+      "title": "Scaling Self-Evolving Agents via Parametric Memory (TMEM)",
+      "old": "docs/90-research/papers/4262cf37e09d817c9d62fa85b8157945.md",
+      "path": "docs/90-research/papers/scaling-self-evolving-agents-via-parametric-memory-tmem.md"
+    },
+    "4262cf37e09d8184b99cc9e8b864601c": {
+      "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models (HippoRAG 2)",
+      "old": "docs/90-research/papers/4262cf37e09d8184b99cc9e8b864601c.md",
+      "path": "docs/90-research/papers/from-rag-to-memory-non-parametric-continual-learning-for-large-language-models-hipporag-2.md"
+    },
+    "4262cf37e09d8185ac6fc6d094460e61": {
+      "title": "ExpeL: LLM Agents Are Experiential Learners",
+      "old": "docs/90-research/papers/4262cf37e09d8185ac6fc6d094460e61.md",
+      "path": "docs/90-research/papers/expel-llm-agents-are-experiential-learners.md"
+    },
+    "4262cf37e09d81878957c913d4e6ab03": {
+      "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+      "old": "docs/90-research/papers/4262cf37e09d81878957c913d4e6ab03.md",
+      "path": "docs/90-research/papers/memorybank-enhancing-large-language-models-with-long-term-memory.md"
+    },
+    "4262cf37e09d819c88dcce210f8f4583": {
+      "title": "A Survey on Knowledge Graph Evolution: Proliferation, Dynamic Embedding, and Versioning",
+      "old": "docs/90-research/papers/4262cf37e09d819c88dcce210f8f4583.md",
+      "path": "docs/90-research/papers/a-survey-on-knowledge-graph-evolution-proliferation,-dynamic-embedding,-and-versioning.md"
+    },
+    "4262cf37e09d81a08069e4c8b1e00901": {
+      "title": "MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81a08069e4c8b1e00901.md",
+      "path": "docs/90-research/papers/membench-towards-more-comprehensive-evaluation-on-the-memory-of-llm-based-agents.md"
+    },
+    "4262cf37e09d81aa88c8f7d16016db4f": {
+      "title": "LLM-empowered Knowledge Graph Construction: A Survey",
+      "old": "docs/90-research/papers/4262cf37e09d81aa88c8f7d16016db4f.md",
+      "path": "docs/90-research/papers/llm-empowered-knowledge-graph-construction-a-survey.md"
+    },
+    "4262cf37e09d81b3b7e5e153e8dbca73": {
+      "title": "Self-Evolving Multi-Agent Systems via Decentralized Memory (DecentMem)",
+      "old": "docs/90-research/papers/4262cf37e09d81b3b7e5e153e8dbca73.md",
+      "path": "docs/90-research/papers/self-evolving-multi-agent-systems-via-decentralized-memory-decentmem.md"
+    },
+    "4262cf37e09d81b5b451da4fea06d9c0": {
+      "title": "Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81b5b451da4fea06d9c0.md",
+      "path": "docs/90-research/papers/harness-updating-is-not-harness-benefit-disentangling-evolution-capabilities-in-self-evolving-llm-ag.md"
+    },
+    "4262cf37e09d81c19f61c057731c7910": {
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "old": "docs/90-research/papers/4262cf37e09d81c19f61c057731c7910.md",
+      "path": "docs/90-research/papers/reflexion-language-agents-with-verbal-reinforcement-learning.md"
+    },
+    "4262cf37e09d81c5956dfd8c75be0705": {
+      "title": "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81c5956dfd8c75be0705.md",
+      "path": "docs/90-research/papers/memskill-learning-and-evolving-memory-skills-for-self-evolving-agents.md"
+    },
+    "4262cf37e09d81e2bf8be7f7051f6482": {
+      "title": "MAGE: Multi-Agent Self-Evolution with Co-Evolutionary Knowledge Graphs",
+      "old": "docs/90-research/papers/4262cf37e09d81e2bf8be7f7051f6482.md",
+      "path": "docs/90-research/papers/mage-multi-agent-self-evolution-with-co-evolutionary-knowledge-graphs.md"
+    },
+    "4262cf37e09d81e8b09ffcecb6233437": {
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "old": "docs/90-research/papers/4262cf37e09d81e8b09ffcecb6233437.md",
+      "path": "docs/90-research/papers/memgpt-towards-llms-as-operating-systems.md"
+    },
+    "4262cf37e09d81fba2a1c001d55c0d0d": {
+      "title": "EvolveMem: Self-Evolving Memory Architecture via AutoResearch for LLM Agents",
+      "old": "docs/90-research/papers/4262cf37e09d81fba2a1c001d55c0d0d.md",
+      "path": "docs/90-research/papers/evolvemem-self-evolving-memory-architecture-via-autoresearch-for-llm-agents.md"
+    },
+    "4262cf37e09d8152998bec6cf00bec58": {
+      "title": "How the Open Knowledge Format can improve data sharing",
+      "old": "docs/90-research/industry/4262cf37e09d8152998bec6cf00bec58.md",
+      "path": "docs/90-research/industry/how-the-open-knowledge-format-can-improve-data-sharing.md"
+    },
+    "4262cf37e09d817488baf9f8417a8267": {
+      "title": "Code-driven AI illustrations",
+      "old": "docs/90-research/industry/4262cf37e09d817488baf9f8417a8267.md",
+      "path": "docs/90-research/industry/code-driven-ai-illustrations.md"
+    },
+    "4262cf37e09d81259abeda24f22ee1bb": {
+      "title": "How to build a knowledge factory",
+      "old": "docs/90-research/industry/4262cf37e09d81259abeda24f22ee1bb.md",
+      "path": "docs/90-research/industry/how-to-build-a-knowledge-factory.md"
+    },
+    "4262cf37e09d8195be45fd3f11c1a06f": {
+      "title": "Introducing LangSmith Context Hub",
+      "old": "docs/90-research/industry/4262cf37e09d8195be45fd3f11c1a06f.md",
+      "path": "docs/90-research/industry/introducing-langsmith-context-hub.md"
+    },
+    "4262cf37e09d819cb534e37004826be4": {
+      "title": "Building Self-Correcting Memory in OpenWiki",
+      "old": "docs/90-research/industry/4262cf37e09d819cb534e37004826be4.md",
+      "path": "docs/90-research/industry/building-self-correcting-memory-in-openwiki.md"
+    },
+    "4262cf37e09d81c6814ae32f697f233b": {
+      "title": "Migrating our Messages API to Rust",
+      "old": "docs/90-research/industry/4262cf37e09d81c6814ae32f697f233b.md",
+      "path": "docs/90-research/industry/migrating-our-messages-api-to-rust.md"
+    },
+    "4262cf37e09d81c8abc1f4c60239e2e0": {
+      "title": "The Agent Lake",
+      "old": "docs/90-research/industry/4262cf37e09d81c8abc1f4c60239e2e0.md",
+      "path": "docs/90-research/industry/the-agent-lake.md"
+    },
+    "4262cf37e09d81d487c0fd185b9cfbbc": {
+      "title": "Wiki Memory",
+      "old": "docs/90-research/industry/4262cf37e09d81d487c0fd185b9cfbbc.md",
+      "path": "docs/90-research/industry/wiki-memory.md"
+    },
+    "4262cf37e09d81d4a303c5974026c8a8": {
+      "title": "Introducing OpenWiki Brains, general-purpose wiki memory for agents",
+      "old": "docs/90-research/industry/4262cf37e09d81d4a303c5974026c8a8.md",
+      "path": "docs/90-research/industry/introducing-openwiki-brains,-general-purpose-wiki-memory-for-agents.md"
+    },
+    "4262cf37e09d81d4a9f0f538fc162755": {
+      "title": "What are you using so you don't re-explain your project to agents every session, and which workaround did you give up on?",
+      "old": "docs/90-research/industry/4262cf37e09d81d4a9f0f538fc162755.md",
+      "path": "docs/90-research/industry/what-are-you-using-so-you-don't-re-explain-your-project-to-agents-every-session,-and-which-workaroun.md"
+    },
+    "4262cf37e09d81fca4dcd5bebe2d9eee": {
+      "title": "Building Evidence-Grounded Agent Memory with OpenWiki and Graphs",
+      "old": "docs/90-research/industry/4262cf37e09d81fca4dcd5bebe2d9eee.md",
+      "path": "docs/90-research/industry/building-evidence-grounded-agent-memory-with-openwiki-and-graphs.md"
+    },
+    "4252cf37e09d8157a41ecf215e60da38": {
+      "title": "docs",
+      "old": "docs/00-kp-index.md",
+      "path": "docs/00-kp-index.md"
+    },
+    "4252cf37e09d81c9821fde2f170548a5": {
+      "title": "01-platform-strategy",
+      "old": "docs/01-platform-strategy/README.md",
+      "path": "docs/01-platform-strategy/README.md"
+    },
+    "4252cf37e09d8163bbf9fc2e737a87ba": {
+      "title": "02-product-definition",
+      "old": "docs/02-product-definition/README.md",
+      "path": "docs/02-product-definition/README.md"
+    },
+    "4252cf37e09d814bbf27fad82e84b3a4": {
+      "title": "03-knowledge-architecture",
+      "old": "docs/03-knowledge-architecture/README.md",
+      "path": "docs/03-knowledge-architecture/README.md"
+    },
+    "4252cf37e09d81f6b788dc164b09e6ed": {
+      "title": "04-platform-technical-architecture",
+      "old": "docs/04-platform-technical-architecture/README.md",
+      "path": "docs/04-platform-technical-architecture/README.md"
+    },
+    "4252cf37e09d81deb467f3c546c84802": {
+      "title": "05-knowledge-processing",
+      "old": "docs/05-knowledge-processing/README.md",
+      "path": "docs/05-knowledge-processing/README.md"
+    },
+    "4252cf37e09d810e9d29ee31e44764b6": {
+      "title": "06-knowledge-management",
+      "old": "docs/06-knowledge-management/README.md",
+      "path": "docs/06-knowledge-management/README.md"
+    },
+    "4252cf37e09d8166b20debf2bad43f72": {
+      "title": "07-knowledge-evolution",
+      "old": "docs/07-knowledge-evolution/README.md",
+      "path": "docs/07-knowledge-evolution/README.md"
+    },
+    "4252cf37e09d81808c70f08f4e2b4b95": {
+      "title": "08-agent-knowledge-services",
+      "old": "docs/08-agent-knowledge-services/README.md",
+      "path": "docs/08-agent-knowledge-services/README.md"
+    },
+    "4252cf37e09d8172849adbc6dc0c520c": {
+      "title": "09-security-governance",
+      "old": "docs/09-security-governance/README.md",
+      "path": "docs/09-security-governance/README.md"
+    },
+    "4252cf37e09d81ebaeeff87ec8dbc339": {
+      "title": "10-operations",
+      "old": "docs/10-operations/README.md",
+      "path": "docs/10-operations/README.md"
+    },
+    "4252cf37e09d81d4b7b3f65165c751f6": {
+      "title": "11-ui-ux-applications",
+      "old": "docs/11-ui-ux-applications/README.md",
+      "path": "docs/11-ui-ux-applications/README.md"
+    },
+    "4252cf37e09d8189bfcdc7f985b2127f": {
+      "title": "12-engineering-implementation",
+      "old": "docs/12-engineering-implementation/README.md",
+      "path": "docs/12-engineering-implementation/README.md"
+    },
+    "4252cf37e09d81dc86dadefe2dfbe2e9": {
+      "title": "90-research",
+      "old": "docs/90-research/README.md",
+      "path": "docs/90-research/README.md"
+    },
+    "4252cf37e09d81ed8574f4ffbb24df38": {
+      "title": "91-architecture-decisions",
+      "old": "docs/91-architecture-decisions/README.md",
+      "path": "docs/91-architecture-decisions/README.md"
+    },
+    "4252cf37e09d813b969bf9112307d9ce": {
+      "title": "92-working-notes",
+      "old": "docs/92-working-notes/README.md",
+      "path": "docs/92-working-notes/README.md"
+    },
+    "4252cf37e09d818db7b4ef50494ad1fc": {
+      "title": "93-writing-guidelines",
+      "old": "docs/93-writing-guidelines/README.md",
+      "path": "docs/93-writing-guidelines/README.md"
+    },
+    "4252cf37e09d8114861dc106043ade88": {
+      "title": "93-writing-guidelines",
+      "old": "docs/93-writing-guidelines/project-agent-instructions.md",
+      "path": "docs/93-writing-guidelines/project-agent-instructions.md"
+    }
+  }
+}
