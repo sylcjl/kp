@@ -3,6 +3,15 @@
 > **Canonical source / 唯一正式來源：** [Knowledge Platform on Notion](https://app.notion.com/p/4252cf37e09d8157a41ecf215e60da38).  
 > **GitHub role:** read-only Markdown mirror for version control, offline review, coding assistants and code review. Do not edit this copy as a source of product decisions.
 
+## 開始閱讀
+
+- [完整 KP 文件索引](docs/00-kp-index.md)
+- [產品與版本規劃](docs/02-product-definition/README.md)
+- [研究論文庫](docs/90-research/papers/README.md)
+- [業界與工程研究](docs/90-research/industry/README.md)
+- [Knowledge Factory 研究](docs/90-research/pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md)
+- [架構決策紀錄（ADR）](docs/91-architecture-decisions/README.md)
+
 ## Documentation
 
 | Volume | Topic |

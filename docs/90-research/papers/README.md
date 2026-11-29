@@ -1,9 +1,9 @@
 # Research Paper Library
 
 > Canonical source: https://app.notion.com/p/4262cf37e09d81d988c0e07bcad4da82
-> Notion database properties mirrored. Individual page body export follows separately.
+> Notion database properties mirrored. Individual research pages and original metadata have been mirrored. Notion remains the authoritative source.
 
-| Title | Notion source |
+| Research title | GitHub document |
 | --- | --- |
 | Revisiting LLMs as Context Engineers | [Open](revisiting-llms-as-context-engineers.md) |
 | When an AI agent makes a mistake in a database, what decides the damage? | [Open](when-an-ai-agent-makes-a-mistake-in-a-database,-what-decides-the-damage.md) |
