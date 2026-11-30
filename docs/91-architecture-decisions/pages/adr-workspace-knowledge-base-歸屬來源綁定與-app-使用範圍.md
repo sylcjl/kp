@@ -3,6 +3,9 @@
 > Source: https://app.notion.com/p/4262cf37e09d81569409f4168eefb8ea  
 > Notion ID: `4262cf37e09d81569409f4168eefb8ea` — Notion is authoritative.
 
+**部分取代（2026-11-30）：** 本頁 Workspace 擁有多個 KB、同區 App 多 KB 選用與查詢能力仍有效。Resource Binding 直接指向 KB 的定義已被 [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](adr-platform-canonical-workspace-source-scope.md) 取代：Workspace 先申請來源範圍，核准後 Binding；KB 僅選用有效 Workspace Source Scope。以下原始段落保留決策歷史，衝突處以新 ADR 為準。
+
+
 
 ## 決策與理由
 
