@@ -1,8 +1,8 @@
 # 05 — Knowledge Processing & Transformation
 
 > Source: https://app.notion.com/p/4252cf37e09d81deb467f3c546c84802  
-> Notion ID: `4252cf37e09d81deb467f3c546c84802` — Notion is authoritative.
-
+> Notion ID: `4252cf37e09d81deb467f3c546c84802` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
 ## 目的
 
@@ -40,7 +40,7 @@
 
 ## 決策與待確認事項
 
-**Open：** Connector 順序、可重用階段、處理狀態儲存與增量重建規則。跨 Workspace 的處理結果重用仍是提案。
+**Open：** Connector 順序、可重用階段、處理狀態儲存與增量重建規則。平台共用 Canonical 已確認，其他跨 Workspace 處理結果重用仍為提案。Wiki 生成優先依相同有效來源 ACL 邊界及相容政策分區，不強制一 Space 一 Wiki；資產與 App 解耦，詳 [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。
 
 相關決策：[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md)。
 
@@ -49,4 +49,3 @@
 應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
 [Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
-
