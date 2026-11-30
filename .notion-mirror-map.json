@@ -1061,6 +1061,10 @@
       "title": "90.2 Industry & Engineering Intelligence",
       "path": "docs/90-research/industry/README.md",
       "old": "docs/90-research/industry/README.md"
+    },
+    "4282cf37e09d810ba866c34deb22b6bc": {
+      "title": "12.4 — Release Planning、Jira 與 Delivery Dashboard",
+      "path": "docs/12-engineering-implementation/pages/12.4-release-planning-jira-delivery-dashboard.md"
     }
   }
 }

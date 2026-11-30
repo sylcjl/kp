@@ -30,6 +30,10 @@
 
 說明開發、測試及部署環境、CI/CD 與回退責任。
 
+- [12.4 — Release Planning、Jira 與 Delivery Dashboard](pages/12.4-release-planning-jira-delivery-dashboard.md)
+
+維護跨版本 Release Planning、Jira 工作分類、Delivery Dashboard 與團隊評審節奏；版本範圍、驗收與工作包仍由各 Release 維護。
+
 ## 跨卷依賴
 
 [02 — Product Definition & Capability Architecture](../02-product-definition/README.md)、[04 — Platform Technical Architecture](../04-platform-technical-architecture/README.md)、[05 — Knowledge Processing & Transformation](../05-knowledge-processing/README.md)、[08 — Agent & Knowledge Services](../08-agent-knowledge-services/README.md)、[09 — Security & Governance](../09-security-governance/README.md)、[10 — Operations & Administration](../10-operations/README.md)。
