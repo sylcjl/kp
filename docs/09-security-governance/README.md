@@ -14,7 +14,7 @@
 
 ## 主題總覽
 
-平台權限按身分、資源、來源資料、執行模式與治理操作拆分。下表是設計範圍導覽，不是已定案的角色矩陣。
+Canonical 為平台共用資產；Workspace 為管理與取用隔離邊界，須經 Source Scope 申請核准後 Resource Binding。KB 只能選取有效 Workspace Source Scope，App 再選用同區 KB。平台權限按身分、資源、來源資料、執行模式與治理操作拆分。下表是設計範圍導覽，不是已定案的角色矩陣。
 
 | 權限範圍 | 需要分開判斷的操作 |
 | --- | --- |
@@ -24,6 +24,12 @@
 | 執行與知識變更 | 背景處理或代人取用、提案、編修草稿、撤權後重驗；需要各自授權。 |
 | 品質及發布治理 | 檢視或處置品質異常、審核、例外、發布／回復、查閱稽核與配置保留政策。 |
 
+## 架構視覺總覽
+
+[三張架構圖與 HTML 合輯](diagrams/README.md) · [最新 ADR](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)
+
+![平台共用資產與 Workspace 隔離](diagrams/01-canonical-workspace-model.svg)
+
 ## 子頁導覽
 
 - [09.1 — 身分驗證與授權執行](pages/09.1-身分驗證與授權執行.md)
@@ -32,7 +38,7 @@
 
 - [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)
 
-說明 Workspace 的隔離邊界、Owner 關係，以及 Principal、Scope、Action 與企業角色的對照。
+定義平台共用 Canonical、Workspace 來源申請與 Binding、KB / App 選用、隔離與授權判定。
 
 - [09.3 — 來源 ACL 與衍生資料可見性](pages/09.3-來源-acl-與衍生資料可見性.md)
 
@@ -52,7 +58,7 @@
 
 ## 決策與待確認事項
 
-**Open：** 公司 PDP／SpiceDB 契約、來源權限傳播、授權狀態一致性及資產分享政策。跨 Workspace 處理結果重用仍是提案。
+**Open：** 公司 PDP／SpiceDB 契約、來源權限傳播、授權狀態一致性及資產分享政策。平台共用 Canonical 已確認；其他跨 Workspace 處理結果重用仍是提案。
 
 相關決策：[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md)。
 
