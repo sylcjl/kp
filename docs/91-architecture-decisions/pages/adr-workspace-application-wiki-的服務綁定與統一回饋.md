@@ -1,11 +1,12 @@
 # ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋
 
 > Source: https://app.notion.com/p/4252cf37e09d817ab743c84fb7c65522  
-> Notion ID: `4252cf37e09d817ab743c84fb7c65522` — Notion is authoritative.
+> Notion ID: `4252cf37e09d817ab743c84fb7c65522` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
+
+**2026-11-30｜部分取代：** [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](adr-wiki-asset-decoupling-source-acl-serving-strategy.md) 確認 Wiki 由 Workspace 獨立管理、不永久隸屬 App；App 經 Serving Binding 選用符合自身 Knowledge Scope 的資產。User-level 預設、Application-level 共同讀權，不新增 Publication Grant。舊有 App 專屬 Wiki／所有權、生成必經 App 等假設不再適用。其餘回饋、版本端點及實體基數仍為原提案。
 
 **2026-11-30｜模型更新：** [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](adr-platform-canonical-workspace-source-scope.md) 取代 Resource Binding 直接指向 KB 的定義，改為 Workspace 申請核准來源範圍後建立 Binding，KB 只能從有效 Workspace Source Scope 選取。Canonical 為平台共用資產。App 仍從同 Workspace KB 選用；Wiki / Serving 配置、版本與回饋提案狀態不變。
-
-
 
 ## 決策更新（Confirmed｜2026-11-28）
 
@@ -35,8 +36,8 @@ Workspace 即 Tenant：單一管理隔離實體，UI 稱 Workspace。每個 Work
 
 **KP 建議採兩類邏輯路由，不複製 Wiki，也不要求每版部署一組 API／Chat：**
 
-- **固定位址的版本端點**，例如 <code>/apps/{app}/serving/versions/17</code>，固定綁定不可變 Serving Release。為被保留且需測試、比較或回溯的版本開通；候選版預設僅授權驗證者可呼叫，不對一般使用者開放。
-- **固定名稱的環境端點**，例如 <code>/apps/{app}/serving/prod</code>、<code>/apps/{app}/serving/staging</code>，可顯式切換目標。Prod 不跟 latest 自動前進；候選先以版本端點或 Staging 驗證，通過評估與核准才調整 Prod。回滾是把 Prod 切回仍符合現行政策的上一版，不回滾來源 ACL；本草案不預設首版 Canary 或加權分流。
+- **固定位址的版本端點**，例如 `/apps/{app}/serving/versions/17`，固定綁定不可變 Serving Release。為被保留且需測試、比較或回溯的版本開通；候選版預設僅授權驗證者可呼叫，不對一般使用者開放。
+- **固定名稱的環境端點**，例如 `/apps/{app}/serving/prod`、`/apps/{app}/serving/staging`，可顯式切換目標。Prod 不跟 latest 自動前進；候選先以版本端點或 Staging 驗證，通過評估與核准才調整 Prod。回滾是把 Prod 切回仍符合現行政策的上一版，不回滾來源 ACL；本草案不預設首版 Canary 或加權分流。
 
 Serving Release 記錄有效的 Agent/Harness 配置版本（模型、Prompt、工具與檢索設定），以及用於回歸比較的 Wiki 與索引版本／快照識別。不要求每次 Wiki 修訂都重建 Runtime、複製資料或永久凍結整庫。**知識發布與 Runtime 發布分開**；線上可解析當前已發布知識，但必須記錄每次實際取用的版本。無法釘住指定測試快照時，不得把比較當成同一語料的可重現評估。
 
@@ -55,4 +56,3 @@ Serving Release 記錄有效的 Agent/Harness 配置版本（模型、Prompt、�
 保留 Workspace → App → Wiki／RAG 的產品導覽與配置關係，但不以此作底層資料複製或強制所有權階層。Workspace 構成管理隔離邊界。App 從所屬 Workspace 的一個或多個 KB 選用來源，形成 App Knowledge Scope。Wiki Generate Profile、Retrieval Profile、Serving Binding 可在其中再限縮。Wiki 是可獨立版本化的資產，RAG Representation 可受控重用，Retrieval Profile 則是應用設定。Binding 不授予來源讀權。Named Scope、跨 App 資產共享及動態個人 Scope 不納入 MVP 承諾。
 
 來源異質性由 Source Resource Descriptor 與 Resource Selection 契約吸收，不強制所有來源映射成 Space 或 Dataset。詳見 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)、[05.1 — 來源 Connector、匯入與同步](../../05-knowledge-processing/pages/05.1-來源-connector-匯入與同步.md)、[11.1 — Console 導覽與管理體驗](../../11-ui-ux-applications/pages/11.1-console-導覽與管理體驗.md)、[09.2 — Workspace 隔離、資源角色與委派](../../09-security-governance/pages/09.2-workspace-隔離資源角色與委派.md)。沿用 SRC-01、SRC-02、PLAT-01、PLAT-02、SEC-01；不改 Release Roadmap。
-
