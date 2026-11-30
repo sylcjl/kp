@@ -1,8 +1,8 @@
 # 08 — Agent & Knowledge Services
 
 > Source: https://app.notion.com/p/4252cf37e09d81808c70f08f4e2b4b95  
-> Notion ID: `4252cf37e09d81808c70f08f4e2b4b95` — Notion is authoritative.
-
+> Notion ID: `4252cf37e09d81808c70f08f4e2b4b95` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
 ## 目的
 
@@ -13,6 +13,8 @@
 本卷維護外部服務契約及知識整合，不定義 Agent Runtime 的執行引擎。04 維護內部元件契約，09 維護授權政策。
 
 ## 主題總覽
+
+Serving Binding 選用 Workspace 內獨立 Wiki 等知識資產；User-level 為預設，Application-level 僅為 App Audience 已具共同 KM Read Permission 的供應策略，不另設 Publication Grant。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。
 
 本卷描述知識如何被取用、由哪些介面提供，以及如何把使用回饋連回當時的知識版本及服務路由。
 
@@ -45,4 +47,3 @@
 應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
 [Volume 2 — Product Architecture & Capability Map v0.1](../92-working-notes/pages/volume-2-product-architecture-capability-map-v0.1.md)、[Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
-
