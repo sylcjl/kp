@@ -23,15 +23,17 @@
 
 ## 決策紀錄
 
+- [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](pages/adr-platform-canonical-workspace-source-scope.md)　Confirmed（2026-11-30）。Canonical 為平台共用資產；Workspace 申請核准來源範圍後 Binding，KB 僅從有效 Workspace Source Scope 選用，App 再從同區 KB 選用。
+
 - [ADR｜Python 後端、FastAPI 與 Deep Agents](pages/adr-python-後端-fastapi-與-deep-agents.md)　Accepted。Python 與 FastAPI 承擔平台後端，KP 自建 Agent 採 Deep Agents，長作業沿用 Temporal。
 - [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](pages/adr-km-至知識服務的七步邏輯流程與介面邊界.md)　Accepted。七步為邏輯架構；v0.5 由 client 上傳，正式 Wiki 供 Reader 與既有唯讀 Agent 取用。
 - [ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋](pages/adr-workspace-application-wiki-的服務綁定與統一回饋.md)　Workspace 隔離已確認。舊版將 App Knowledge Scope 稱為 KB 的定義已被取代。一鍵開通、多版本 Serving 與共用回饋仍為提案。
-- [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)　已確認每個 Workspace 可擁有多個 KB。Resource Binding 將來源納入指定 KB，App 可一次查詢同 Workspace 多個已選 KB。實體識別方式、跨 KB 查詢交付版本與正式驗收時點待定。
+- [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)　已確認每個 Workspace 可擁有多個 KB。App 可一次查詢同 Workspace 多個已選 KB。原 Resource Binding 直接指向 KB 的定義已被 2026-11-30 ADR 取代。實體識別方式、跨 KB 查詢交付版本與正式驗收時點待定。
 - [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](pages/adr-workspace-資源授權與-application-agent-身分.md)　公司 SSO、KP PEP、公司 SpiceDB PDP 的分工及分期已確認。角色、委派與撤權整合契約待評審。
 - [ADR（草案）｜v0.5 來源、Canonical、Wiki 版本與 Reference 模型](pages/adr-v0.5-來源-canonical-wiki-版本與-reference-模型.md)　上傳整批受理、Canonical 回復追加版本與正式 Wiki 共同切版已確認。實體 schema 仍為提案。
 - [ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本](pages/adr-llm-wiki-生成設定的作用範圍與版本.md)　先處理 Generate 設定版本與分階段釋出，具體 Profile 作用範圍及欄位待評審。
 - [ADR（草案）｜依風險分流的知識發布 Gating Policy](pages/adr-依風險分流的知識發布-gating-policy.md)　品質與適用人審為流程要求。自動放行規則、門檻與角色仍為提案。
-- [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](pages/adr-跨-workspace-處理結果重用與獨立授權.md)　跨 Workspace 重用 Artifact 為後續提案。v0.5 各 Workspace 獨立保存版本、授權與處理參照。
+- [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](pages/adr-跨-workspace-處理結果重用與獨立授權.md)　其他 Artifact 跨 Workspace 重用仍是後續提案；Canonical 平台共用已由 2026-11-30 ADR 確認，Workspace 授權獨立。
 
 - [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](pages/adr-跨-workspace-處理結果重用與獨立授權.md)
 
