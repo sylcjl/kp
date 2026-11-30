@@ -1,8 +1,8 @@
 # 06 — Knowledge Management
 
 > Source: https://app.notion.com/p/4252cf37e09d810e9d29ee31e44764b6  
-> Notion ID: `4252cf37e09d810e9d29ee31e44764b6` — Notion is authoritative.
-
+> Notion ID: `4252cf37e09d810e9d29ee31e44764b6` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
 ## 目的
 
@@ -10,7 +10,7 @@
 
 ## 範圍與責任邊界
 
-本卷維護資產盤點、編修、生命週期、版本及影響處理。每個 Workspace 可有多個 KB。各 KB 納管自己的來源，App Knowledge Scope 涵蓋該 App 從同 Workspace 各 KB 選用的來源。03 維護 Schema，09 定義保留與授權政策，11 定義 UI。
+本卷維護資產盤點、編修、生命週期、版本及影響處理。每個 Workspace 可有多個 KB。KB 從核准 Workspace Source Scope 選用來源；Wiki 為 Workspace 獨立資產，App 經 Serving Binding 選用符合 App Knowledge Scope 的 Wiki。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。03 維護 Schema，09 定義保留與授權政策，11 定義 UI。
 
 ## 主題總覽
 
@@ -45,4 +45,3 @@
 應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
 [Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
-
