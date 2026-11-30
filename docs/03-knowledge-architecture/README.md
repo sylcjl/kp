@@ -14,7 +14,7 @@
 
 ## 主題總覽
 
-本卷回答知識如何被辨識、表示與追溯。Canonical 是上游共用契約；RAG、LLM Wiki 與 KG 是衍生表示。顯示給讀者的 Reference 和用於授權的完整來源依賴分開。
+本卷回答知識如何被辨識、表示與追溯。Canonical 是平台共用、可版本化的正規化資產及上游共用契約；RAG、LLM Wiki 與 KG 是衍生表示。顯示給讀者的 Reference 和用於授權的完整來源依賴分開。
 
 ## 子頁導覽
 
@@ -24,7 +24,7 @@
 
 - [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)
 
-說明 Workspace 如何透過資源綁定納管 KB 來源、App 如何選用其中的來源，以及來源版本與 Wiki 資產的關係。
+說明平台共用 Canonical、Workspace 來源申請核准後的 Resource Binding、KB / App 選用與資料沿革。
 
 - [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)
 
@@ -36,9 +36,9 @@
 
 ## 決策與待確認事項
 
-**Confirmed。** Workspace 是平台管理及隔離單位。每個 Workspace 可擁有多個 Knowledge Base（KB）。來源綁定至指定 KB，App 可從同一 Workspace 的多個 KB 選用來源，並在一次查詢中取用各 KB 的授權內容。Canonical 獨立版控，回復會追加版本。[ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。**Open。** 外部組織／來源對映、Wiki 與服務綁定基數、精確實體欄位、索引及跨庫一致性待評審。現行模型見 [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)，引用與回復見 [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)。
+**Confirmed。** Workspace 是平台管理及隔離單位。Canonical 為平台共用資產。Workspace 建立時須申請來源範圍，核准後 Resource Binding，形成有效 Workspace Source Scope。KB 只可從該 Scope 選用來源，App 可從同區多 KB 選用。[最新 ADR](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。Canonical 獨立版控，回復會追加版本。[ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。**Open。** 外部組織／來源對映、Wiki 與服務綁定基數、精確實體欄位、索引及跨庫一致性待評審。現行模型見 [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)，引用與回復見 [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)。
 
-來源跨 Workspace 共用處理結果僅屬後續候選設計，見 [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)。決策狀態由 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md) 維護。
+Canonical 已確認為平台共用資產；其他處理結果的跨 Workspace 共用仍屬後續候選設計，見 [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)。決策狀態由 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md) 維護。
 
 ## 參考資料
 
