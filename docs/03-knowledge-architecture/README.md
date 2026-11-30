@@ -1,8 +1,8 @@
 # 03 — Knowledge Architecture
 
 > Source: https://app.notion.com/p/4252cf37e09d814bbf27fad82e84b3a4  
-> Notion ID: `4252cf37e09d814bbf27fad82e84b3a4` — Read-only mirror; Notion is canonical.
-
+> Notion ID: `4252cf37e09d814bbf27fad82e84b3a4` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
 ## 目的
 
@@ -24,7 +24,7 @@
 
 - [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)
 
-說明平台共用 Canonical、Workspace 來源申請核准後的 Resource Binding、KB / App 選用與資料沿革。
+說明 Workspace Source Scope 申請與 Binding、KB 來源選用、Workspace 獨立 Wiki、App 與 Serving Binding 的關係。
 
 - [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)
 
@@ -36,13 +36,12 @@
 
 ## 決策與待確認事項
 
-**Confirmed。** Workspace 是平台管理及隔離單位。Canonical 為平台共用資產。Workspace 建立時須申請來源範圍，核准後 Resource Binding，形成有效 Workspace Source Scope。KB 只可從該 Scope 選用來源，App 可從同區多 KB 選用。[最新 ADR](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。Canonical 獨立版控，回復會追加版本。[ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。**Open。** 外部組織／來源對映、Wiki 與服務綁定基數、精確實體欄位、索引及跨庫一致性待評審。現行模型見 [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)，引用與回復見 [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)。
+**Confirmed。** Workspace 是平台管理及隔離單位。Canonical 為平台共用資產；Workspace 建立時須申請來源範圍，核准後 Resource Binding，形成有效 Workspace Source Scope。每個 Workspace 可擁有多個 KB，KB 只可從該 Scope 選用來源；App 可從同區多 KB 選用來源，並在一次查詢中取用授權內容。[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。Canonical 獨立版控，回復會追加版本。Wiki 為 Workspace 獨立知識資產，App 透過 Serving Binding 選用；生成優先依相同有效 ACL 邊界分區。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。[ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。**Open。** 外部組織／來源對映、Wiki 與服務綁定基數、精確實體欄位、索引及跨庫一致性待評審。現行模型見 [03.2 — Workspace 與知識資源綁定](pages/03.2-workspace-與知識資源綁定.md)，引用與回復見 [03.3 — 來源 Lineage、版本與 Reference](pages/03.3-來源-lineage-版本與-reference.md)。
 
-Canonical 已確認為平台共用資產；其他處理結果的跨 Workspace 共用仍屬後續候選設計，見 [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)。決策狀態由 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md) 維護。
+除已確認平台共用 Canonical 外，其他跨 Workspace 共用處理結果仍屬後續候選設計，見 [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)。決策狀態由 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md) 維護。
 
 ## 參考資料
 
 應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
 [Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
-
