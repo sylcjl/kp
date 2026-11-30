@@ -3,6 +3,9 @@
 > Source: https://app.notion.com/p/4252cf37e09d817ab743c84fb7c65522  
 > Notion ID: `4252cf37e09d817ab743c84fb7c65522` — Notion is authoritative.
 
+**2026-11-30｜模型更新：** [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](adr-platform-canonical-workspace-source-scope.md) 取代 Resource Binding 直接指向 KB 的定義，改為 Workspace 申請核准來源範圍後建立 Binding，KB 只能從有效 Workspace Source Scope 選取。Canonical 為平台共用資產。App 仍從同 Workspace KB 選用；Wiki / Serving 配置、版本與回饋提案狀態不變。
+
+
 
 ## 決策更新（Confirmed｜2026-11-28）
 
