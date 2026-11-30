@@ -1,12 +1,12 @@
 # 09 — Security & Governance
 
 > Source: https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c  
-> Notion ID: `4252cf37e09d8172849adbc6dc0c520c` — Notion is authoritative.
-
+> Notion ID: `4252cf37e09d8172849adbc6dc0c520c` — Notion is authoritative.  
+> Synced: 2026-11-30 (Chapter 09 consistency review).
 
 ## 目的
 
-定義平台安全、身分、授權與資產治理政策。
+定義平台安全、身分、授權與資產治理政策。建立「平台共用資料資產、Workspace 獨立來源授權、逐層限縮配置、依當前主體執行授權、獨立治理決策」的一致安全模型。
 
 ## 範圍與責任邊界
 
@@ -14,43 +14,50 @@
 
 ## 主題總覽
 
-Canonical 為平台共用資產；Workspace 為管理與取用隔離邊界，須經 Source Scope 申請核准後 Resource Binding。KB 只能選取有效 Workspace Source Scope，App 再選用同區 KB。平台權限按身分、資源、來源資料、執行模式與治理操作拆分。下表是設計範圍導覽，不是已定案的角色矩陣。
+本卷區分平台資產與 Workspace 的取用授權。Canonical 為平台共用資產；Workspace 是管理、配置與資料取用隔離邊界，建立時須申請 Source Scope，核准後 Resource Binding。KB 只能從 Workspace Source Scope 選取來源，App 再選用同區 KB。Authorization 依有效 Binding、目標資源、操作、主體、當前來源讀權、政策與委派判定。共用不代表公開。[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。完整定義、關係圖、隔離及操作案例見 [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)，衍生資料 ACL 見 09.3。下表為本卷設計責任導覽，不是已定案的角色矩陣。
 
 | 權限範圍 | 需要分開判斷的操作 |
 | --- | --- |
-| 身分與入口 | 驗證人員或服務身分、呼叫 Agent／API；身分驗證成功不等於可用資源。 |
-| Workspace 管理 | 管理 Workspace 內可配置的資源，設定 App 來源範圍，依公司政策分派角色或委派服務。 |
-| 來源提交與知識讀取 | 驗證 v0.5 上傳呼叫者可提交的範圍。另依當前讀權取用已接收來源、查詢、讀 Wiki 或索引及解析 Reference；若已整合外部系統，保留其來源限制。 |
-| 執行與知識變更 | 背景處理或代人取用、提案、編修草稿、撤權後重驗；需要各自授權。 |
-| 品質及發布治理 | 檢視或處置品質異常、審核、例外、發布／回復、查閱稽核與配置保留政策。 |
+| 09.1 身分驗證與授權執行 | 企業 SSO、公司 PDP、KP PEP、可信 Authorization Context、平台／Workspace／App 三類操作。 |
+| 09.2 Workspace 隔離與資源配置 | 共用 Canonical、Workspace Source Scope 申請核准及 Binding、KB／App 選用、操作矩陣與隔離方式。 |
+| 09.3 來源 ACL 與衍生資產可見性 | 逐來源與 Lineage 驗證、Wiki 頁面、RAG、Reference、跨入口一致性。 |
+| 09.4 Agent 執行與撤權 | 平台同步、背景生成、直接操作及代人執行；撤權影響、Temporal 重驗與失效處置。 |
+| 09.5 資產治理與稽核 | Canonical 平台治理、Workspace Wiki 治理、Quality Gate、Human Review、發布、分類、稽核及保留。 |
 
-## 架構視覺總覽
+## 跨章節安全原則與分期
 
-[三張架構圖與 HTML 合輯](diagrams/README.md) · [最新 ADR](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)
+- **資料所有權不等於資料使用權。** Canonical 平台共用；每個 Workspace 各自申請、核准、Binding；Workspace 管理權不授予平台資產修改權。
+- **配置上限不等於內容讀權。** KB、App 只能限縮來源。當前來源 ACL、適用委派、資料政策及完整 Lineage 仍須驗證。
+- **授權與治理不相互取代。** 同步、配置、讀取、編修、品質處置、審核及發布皆有獨立 Action；品質及人審不能覆蓋硬性限制。
+- **撤權不等待內容重建。** 對受影響的主體及來源先阻斷取用，依政策另行清理；不同 Workspace 的有效獨立授權不因單一 Binding 撤銷而失效。
 
-![平台共用資產與 Workspace 隔離](diagrams/01-canonical-workspace-model.svg)
+v0.5 以預先核准固定 Source Scope、API 上傳、單一共同讀權群組及既有唯讀 Agent 驗收；v1 驗證同一既有 KM 多 Space 配置、逐人逐文件 ACL、背景委派與個別撤權，並承接 Wiki 編修／治理。Workspace 自助申請審批、完整跨 Workspace Canonical 共用驗收、其他 Provider、實體 Schema 及角色關係待另排；詳 [02.2 — Release Roadmap｜版本與交付範圍](../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md)。本卷不新增 Release 承諾。
+
+## 架構視覺圖集
+
+[第九章七張 SVG 視覺圖](diagrams/README.md)
 
 ## 子頁導覽
 
 - [09.1 — 身分驗證與授權執行](pages/09.1-身分驗證與授權執行.md)
 
-說明企業 SSO、公司 PDP、平台 PEP 與 API 憑證。
+說明 SSO、PDP、PEP、平台級／Workspace 級／App 級 Action、可信 Context 及決策失效。
 
 - [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)
 
-定義平台共用 Canonical、Workspace 來源申請與 Binding、KB / App 選用、隔離與授權判定。
+定義 Workspace、KB、Application、Workspace Resource、Resource Binding 與 Canonical；說明資源關係、資料隔離、操作授權判定及設備維護／客服案例。
 
 - [09.3 — 來源 ACL 與衍生資料可見性](pages/09.3-來源-acl-與衍生資料可見性.md)
 
-說明上傳與讀取的獨立授權、App 來源範圍及後續多來源可見性。
+說明來源 ACL、Canonical 及 Wiki／RAG 衍生資產的可見性、逐頁依賴判斷、上傳與讀取分權，並以請假指南案例說明。
 
 - [09.4 — Agent 執行身分與撤權](pages/09.4-agent-執行身分與撤權.md)
 
-區分背景與代人執行，定義撤權與失效的責任。
+區分平台同步、Workspace 背景、直接與代人執行；說明撤權矩陣、拒絕屏障、在途作業及 Temporal 重驗。
 
 - [09.5 — 治理權限、稽核與保留](pages/09.5-治理權限稽核與保留.md)
 
-界定品質處置、人審、發布、例外及稽核的權限。
+區分平台共用 Canonical 與 Workspace 衍生資產治理，定義品質處置、發布、人審、分類、稽核、保留與刪除。
 
 ## 跨卷依賴
 
@@ -58,13 +65,12 @@ Canonical 為平台共用資產；Workspace 為管理與取用隔離邊界，須
 
 ## 決策與待確認事項
 
-**Open：** 公司 PDP／SpiceDB 契約、來源權限傳播、授權狀態一致性及資產分享政策。平台共用 Canonical 已確認；其他跨 Workspace 處理結果重用仍是提案。
+**Open：** 公司 PDP／SpiceDB 契約、來源申請審批權威及狀態、來源 ACL 傳播及撤權一致性、Canonical 與其他 Artifact 物理歸屬、分類與保留政策、治理角色及風險分流。平台共用 Canonical 已確認；其他跨 Workspace 處理結果重用仍是提案。
 
-相關決策：[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md)。
+相關決策：[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)（Confirmed）、[ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](../91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md)（分工已確認、整合契約 Proposed / Open）、[ADR（草案）｜依風險分流的知識發布 Gating Policy](../91-architecture-decisions/pages/adr-依風險分流的知識發布-gating-policy.md)（Proposed）；[ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](../91-architecture-decisions/pages/adr-跨-workspace-處理結果重用與獨立授權.md)（Proposed）；正式變更記錄於 [91 — Architecture Decisions (ADR)](../91-architecture-decisions/README.md)。
 
 ## 參考資料
 
 應用場景來源：[應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
 [Knowledge Platform — Architecture & Capability Consolidation v0.1](../92-working-notes/pages/knowledge-platform-architecture-capability-consolidation-v0.1.md)、[KP Blueprint — Volume Boundary Audit v0.1](../92-working-notes/pages/kp-blueprint-volume-boundary-audit-v0.1.md)。
-
