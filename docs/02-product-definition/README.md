@@ -1,8 +1,8 @@
 # 02 — Product Definition & Capability Architecture
 
 > Source: https://app.notion.com/p/4252cf37e09d8163bbf9fc2e737a87ba  
-> Notion ID: `4252cf37e09d8163bbf9fc2e737a87ba` — Read-only mirror; Notion is canonical.
-
+> Notion ID: `4252cf37e09d8163bbf9fc2e737a87ba` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
 ## 目的
 
@@ -61,11 +61,11 @@
 
 **外部 KM 使用情境。** 企業需要把既有 KM 中的資料轉成可用的 LLM Wiki。單一 Application 可從 Workspace KB 選用同一 KM 的多個 Space。受 Application 委派的 Agent 要能在已配置且授權的完整範圍內彙整、查詢及協助維護 Wiki；人員能直接在介面瀏覽、搜尋、編輯自己有權的 Wiki，也能請 Agent 代查或修改。上述編輯的對象是 KP Wiki；回寫原 KM 是獨立的後續場景。各項能力的釋出順序見 Release Roadmap。
 
-**來源與服務授權。** 背景作業的處理範圍取 App 從 Workspace KB 選用的來源與執行身分獲委派範圍的交集。對人供應的內容還須落在該使用者當前的有效來源讀權內。直接上傳資料依可信的授權依據判定，KM 來源須遵守其有效 ACL。Wiki 提案、編修及發布另按目標資源、操作權與治理政策判定。
+**來源與服務授權。** 背景作業的處理範圍取有效 Workspace Source Scope、Wiki 或 App 已選 KB 來源與執行身分的委派交集；由 App 發起時再受其選用範圍限制。對人供應的內容還須落在該使用者當前的有效來源讀權內。直接上傳資料依可信的授權依據判定，KM 來源須遵守其有效 ACL。Wiki 提案、編修及發布另按目標資源、操作權與治理政策判定。
 
 **撤權與衍生內容。** 撤權獨立於內容重跑。Reader、Agent、Reference 與已開放的檢索入口都須依當前權限供應。混合頁須涵蓋完整來源依賴，無法安全分離時拒絕整頁。共同群組及逐人撤權的處理情境、版本與通過條件見 [02.2 — Release Roadmap｜版本與交付範圍](pages/02.2-release-roadmap-版本與交付範圍.md)。
 
-Workspace 是資產的管理與隔離邊界。平台可有多個 Workspace，每個 Workspace 可擁有多個知識庫（Knowledge Base，KB），每個 KB 歸屬一個 Workspace。維護者透過 Resource Binding 將來源納入指定 KB。App 可從所屬 Workspace 的一個或多個 KB 選用來源，形成 App Knowledge Scope，並在一次查詢中使用多個已選 KB 內獲授權的內容。調整單一 App 的選用範圍只改變該 App 的設定。背景處理與實際讀取分別核對委派和來源授權。歸屬決策見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。App、Wiki 與服務綁定的數量關係待確認。領域模型見 [03.2 — Workspace 與知識資源綁定](../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。相關授權與生成設定見 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](../91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md)、[ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本](../91-architecture-decisions/pages/adr-llm-wiki-生成設定的作用範圍與版本.md)；原文見 [應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
+Workspace 是資產的管理與隔離邊界。平台可有多個 Workspace，每個 Workspace 可擁有多個知識庫（Knowledge Base，KB），每個 KB 歸屬一個 Workspace。Canonical 為平台共用資產；Workspace 先申請核准 Source Scope 後 Resource Binding，KB 只能從核准 Scope 選用來源。App 可從所屬 Workspace 的一個或多個 KB 選用來源，形成 App Knowledge Scope，並在一次查詢中使用多個已選 KB 內獲授權的內容。調整單一 App 的選用範圍只改變該 App 的設定。背景處理與實際讀取分別核對委派和來源授權。歸屬決策見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。Wiki 為 Workspace 獨立資產，App 經 Serving Binding 選用；具體實體基數及交付待確認。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。領域模型見 [03.2 — Workspace 與知識資源綁定](../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。相關授權與生成設定見 [ADR（草案）｜Workspace 資源授權與 Application／Agent 身分](../91-architecture-decisions/pages/adr-workspace-資源授權與-application-agent-身分.md)、[ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本](../91-architecture-decisions/pages/adr-llm-wiki-生成設定的作用範圍與版本.md)；原文見 [應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
 
 ### 對外介面與 Console 邊界
 
@@ -77,7 +77,7 @@ GUI Chat、Agent 與 Knowledge API 是知識服務入口；人亦可直接瀏覽
 
 ### App、Wiki 與服務入口的產品假設
 
-**Proposed：** 1 Workspace : N Applications、1 Application : N Wikis。App 可選 Workspace 上限內的資料並管理自身配置；「Wiki 開通預設 Agent、API 與 Chat」先當產品便利性，不把服務基數定成硬性 1:1。正式回饋建議統一收件，按回答或 Wiki 版本定位，而非依入口分三套。參見 [ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋](../91-architecture-decisions/pages/adr-workspace-application-wiki-的服務綁定與統一回饋.md)、[WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](../90-research/pages/weknora-nashsu-openwiki-與-gitbook-對照.md)。
+**Confirmed：** Workspace 管理獨立 KB、Wiki 與 Applications；App 可選有效來源及符合自身 Scope 的 Wiki 版本，透過 Serving Binding 配置服務。預設 User-level，Application-level 僅可在受眾共同具備 KM Read Permission 時啟用，不另設 Publication Grant。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。**Proposed：** 「Wiki 開通預設 Agent、API 與 Chat」先當產品便利性，不把服務基數定成硬性 1:1。正式回饋建議統一收件，按回答或 Wiki 版本定位，而非依入口分三套。參見 [ADR（草案）｜Workspace／Application／Wiki 的服務綁定與統一回饋](../91-architecture-decisions/pages/adr-workspace-application-wiki-的服務綁定與統一回饋.md)、[WeKnora、Nashsu、OpenWiki 與 GitBook 對照｜Wiki 維護、檢索與編修](../90-research/pages/weknora-nashsu-openwiki-與-gitbook-對照.md)。
 
 ### Wiki 生成與編修分工
 
@@ -89,7 +89,7 @@ Wiki Generate 能獨立於編修流程演進；生成版本切換不能跳過品
 
 ## 決策與待確認事項
 
-App／Wiki 的數量關係及 Serving Binding 基數仍待確認；版本特定的使用者、Connector、檢索配置與驗收門檻在 [02.2 — Release Roadmap｜版本與交付範圍](pages/02.2-release-roadmap-版本與交付範圍.md) 的對應版本頁維護，不在此頁另列一份。
+Wiki 的 Workspace 獨立歸屬及 Serving Binding 解耦已確認，實體基數、跨 App 共用與策略 UI 的交付仍待確認；版本特定的使用者、Connector、檢索配置與驗收門檻在 [02.2 — Release Roadmap｜版本與交付範圍](pages/02.2-release-roadmap-版本與交付範圍.md) 的對應版本頁維護，不在此頁另列一份。
 
 ## 參考資料
 
@@ -100,4 +100,3 @@ App／Wiki 的數量關係及 Serving Binding 基數仍待確認；版本特定�
 - [02.1 — Overall Feature Map｜產品能力地圖](pages/02.1-overall-feature-map-產品能力地圖.md)
 
 - [02.2 — Release Roadmap｜版本與交付範圍](pages/02.2-release-roadmap-版本與交付範圍.md)
-
