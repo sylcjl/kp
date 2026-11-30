@@ -2,7 +2,9 @@
 
 > Source: https://app.notion.com/p/4282cf37e09d818abd7fc8e0fd94a329  
 > Notion ID: `4282cf37e09d818abd7fc8e0fd94a329` — Notion is authoritative.  
-> Synced: 2026-11-30 (Canonical / Workspace Source Scope revision).
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
+
+**補充決策（2026-11-30）：** [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](adr-wiki-asset-decoupling-source-acl-serving-strategy.md) 確認 Workspace Source Scope、Resource Binding 與 KB 選用原則不變；Wiki 為 Workspace 獨立資產，App 以 Serving Binding 選用。來源 ACL 為唯一來源讀權權威，User-level 預設、Application-level 共同讀權；不另設 Publication Grant。
 
 ## 決策（Confirmed｜2026-11-30）
 
