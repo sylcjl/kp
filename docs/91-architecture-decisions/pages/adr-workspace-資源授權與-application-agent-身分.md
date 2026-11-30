@@ -1,11 +1,12 @@
 # ADR（草案）｜Workspace 資源授權與 Application／Agent 身分
 
 > Source: https://app.notion.com/p/4252cf37e09d81c3b173ca1d4d02ed41  
-> Notion ID: `4252cf37e09d81c3b173ca1d4d02ed41` — Notion is authoritative.
+> Notion ID: `4252cf37e09d81c3b173ca1d4d02ed41` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
+
+**2026-11-30｜Serving Strategy 已確認：** [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](adr-wiki-asset-decoupling-source-acl-serving-strategy.md) 確認 KM Source Read ACL 為資料讀權權威；User-level 為預設，Application-level 只能在 App Audience 全員具服務選用來源的共同讀權時啟用。公司 PDP 仍主責 KP 資源操作，PEP 執行 Scope、來源 ACL、委派及強制政策。不另設 Publication Grant；配置與查詢最佳化不能替代來源授權，失效先阻斷。具體群組證明、新鮮度及策略 UI 未定。
 
 **2026-11-30｜模型更新：** 依 [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](adr-platform-canonical-workspace-source-scope.md)，Canonical 為平台共用資產。Workspace 建立時申請 Source Scope，核准後 Resource Binding，KB 僅從該 Scope 選用；App 選用同區 KB。先前把 Resource Binding 定義為 KB 配置或 Canonical 歸屬 Workspace 的前提已取代。公司 PDP、來源 ACL、委派及撤權語意不變；執行時必須額外檢查有效 Workspace Binding。
-
-
 
 ## 領域決策更新（Confirmed）
 
@@ -79,7 +80,7 @@ Workspace 管理 KB 內的來源，App 在 KB 中選用來源，Wiki／Serving �
 
 ## 已確認的交付分期｜單一群組唯讀 MVP 與 v1 細粒度授權
 
-**Confirmed｜產品負責人已接受此分期。決策日期為 ****<date start="2026-11-28" />****。** v0.5 從獲授權呼叫者經 KP API 上傳的固定資料範圍開始，涵蓋一個共同群組、一份發布版 Wiki 與一個既有唯讀 Agent。每份上傳資料與附件須有允許平台處理、群組取用衍生內容的依據。來源接入決策見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](adr-km-至知識服務的七步邏輯流程與介面邊界.md)。
+**Confirmed｜產品負責人已接受此分期。決策日期為 ****2026-11-28****。** v0.5 從獲授權呼叫者經 KP API 上傳的固定資料範圍開始，涵蓋一個共同群組、一份發布版 Wiki 與一個既有唯讀 Agent。每份上傳資料與附件須有允許平台處理、群組取用衍生內容的依據。來源接入決策見 [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](adr-km-至知識服務的七步邏輯流程與介面邊界.md)。
 
 - **v0.5 處理與讀取。** 確認上傳者身分、允許提交的來源範圍與平台的背景處理範圍，以一個不獲准提交的反例驗證拒絕。用群組內外帳號分別走 Reader、代查 Agent、Reference、舊連結與實際開放的會話。上傳權與背景處理權僅限制提交及處理範圍，提供衍生內容時仍須執行讀者的授權。
 - **v0.5 失權。** 優先沿用與來源一致的既有控制，讓失權者下次取用即被阻擋，無須重新生成。若只能可靠得知變更並停供整份試點 Wiki，已同意暫停所有成員的取用。停供須涵蓋已發布的舊版及所有實際入口，重新確認共同讀權後才恢復。若兩條路徑皆無法驗證，僅以明確核准全群可持有及閱讀衍生內容的資料作工程驗證。對依賴即時外部 ACL 且無可信異動途徑的資料，延後納入。
@@ -111,4 +112,3 @@ Platform 與 Data Plane 視為同一邏輯信任域；入口 PEP 建立可信且
 ## 具體實作方向（Proposed）
 
 採來源無關的 Resource Authorization Contract，參考 [WeKnora 設計對照｜租戶權限、Wiki 版本與知識發布](../../90-research/pages/weknora-設計對照-租戶權限-wiki-版本與知識發布.md)。KP 領域分為 Source、Knowledge、Authorization、Serving；不要求各自獨立服務。Workspace 是資產的管理隔離邊界；配額、生命週期與成本如何對應該邊界仍待評審。角色權威仍為公司 PDP。來源權限同步與內容生成分離；固定 App／未來動態個人 Scope 共用檢索。詳細契約見 [09.1 — 身分驗證與授權執行](../../09-security-governance/pages/09.1-身分驗證與授權執行.md)、[09.3 — 來源 ACL 與衍生資料可見性](../../09-security-governance/pages/09.3-來源-acl-與衍生資料可見性.md)、[03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。不增加版本承諾。
-
