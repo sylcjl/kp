@@ -3,6 +3,9 @@
 > Source: https://app.notion.com/p/4252cf37e09d815aba3fd0d64a2dc63f  
 > Notion ID: `4252cf37e09d815aba3fd0d64a2dc63f` — Notion is authoritative.
 
+**部分取代（2026-11-30）：** [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](adr-platform-canonical-workspace-source-scope.md) 確認 Canonical 為平台共用資產，不再以各 Workspace 獨立持有 Canonical 或跨區 Canonical 共用僅是遠期提案為前提。Workspace 各自申請核准 Source Scope、獨立授權與撤權；本頁其餘處理 Artifact 的共享政策、政策相容性與回收條件仍是待評審提案。Source Version / Raw Storage 實體模型另議。原 v0.5 不跨區重用處理結果是版本歷史，不否定目標 Canonical 共用模型；具體共用驗收版本待排。
+
+
 
 ## 名詞與分期修正
 
