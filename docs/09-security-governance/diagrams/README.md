@@ -41,4 +41,16 @@
 
 [第 09.5 章](../pages/09.5-治理權限稽核與保留.md)
 
+## 08 — Source ACL 與兩種 Serving Strategy
+
+![Source ACL 與兩種 Serving Strategy](08-source-acl-serving-strategy.svg)
+
+[第 09.3 章](../pages/09.3-來源-acl-與衍生資料可見性.md)
+
+## 09 — Wiki 資產與 Application 解耦
+
+![Wiki 資產與 Application 解耦](09-wiki-asset-serving-decoupling.svg)
+
+[第 08.3 章](../../08-agent-knowledge-services/pages/08.3-serving-binding-回饋與版本端點.md) · [新 ADR](../../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)
+
 [返回第 09 章](../README.md)
