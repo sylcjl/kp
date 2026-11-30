@@ -2,7 +2,7 @@
 
 > Source: https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c  
 > Notion ID: `4252cf37e09d8172849adbc6dc0c520c` — Notion is authoritative.  
-> Synced: 2026-11-30 (Chapter 09 consistency review).
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
 ## 目的
 
@@ -14,7 +14,7 @@
 
 ## 主題總覽
 
-本卷區分平台資產與 Workspace 的取用授權。Canonical 為平台共用資產；Workspace 是管理、配置與資料取用隔離邊界，建立時須申請 Source Scope，核准後 Resource Binding。KB 只能從 Workspace Source Scope 選取來源，App 再選用同區 KB。Authorization 依有效 Binding、目標資源、操作、主體、當前來源讀權、政策與委派判定。共用不代表公開。[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。完整定義、關係圖、隔離及操作案例見 [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)，衍生資料 ACL 見 09.3。下表為本卷設計責任導覽，不是已定案的角色矩陣。
+本卷區分平台資產與 Workspace 的取用授權。Canonical 為平台共用資產；Workspace 是管理、配置與資料取用隔離邊界，建立時須申請 Source Scope，核准後 Resource Binding。KB 只能從 Workspace Source Scope 選取來源，App 再選用同區 KB。Authorization 依有效 Binding、目標資源、操作、主體、當前來源讀權、政策與委派判定。共用不代表公開。Wiki 為 Workspace 下的獨立知識資產；App 經 Serving Binding 選用。來源內容讀權以 KM Source ACL 為權威，預設 User-level 動態驗權；Application-level 僅為已驗證 App 受眾共同讀權的供應策略，不另設 Publication Grant。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。完整定義、關係圖、隔離及操作案例見 [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)，衍生資料 ACL 見 09.3。下表為本卷設計責任導覽，不是已定案的角色矩陣。
 
 | 權限範圍 | 需要分開判斷的操作 |
 | --- | --- |
@@ -35,7 +35,7 @@ v0.5 以預先核准固定 Source Scope、API 上傳、單一共同讀權群組�
 
 ## 架構視覺圖集
 
-[第九章七張 SVG 視覺圖](diagrams/README.md)
+[第九章與 Serving Strategy 視覺圖](diagrams/README.md)
 
 ## 子頁導覽
 
