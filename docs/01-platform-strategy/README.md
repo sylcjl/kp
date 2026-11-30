@@ -1,8 +1,8 @@
 # 01 — Platform Strategy & Foundation
 
 > Source: https://app.notion.com/p/4252cf37e09d81c9821fde2f170548a5  
-> Notion ID: `4252cf37e09d81c9821fde2f170548a5` — Read-only mirror; Notion is canonical.
-
+> Notion ID: `4252cf37e09d81c9821fde2f170548a5` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
 ## 目的
 
@@ -52,7 +52,7 @@ PaaS 提供處理、資產和治理基礎；AaaS 提供 Agent／應用可使用�
 
 ### 術語
 
-Workspace 是 KP 的管理與資料隔離單位，也是平台所稱的租戶（Tenant）邊界。每個 Workspace 可擁有多個知識庫（Knowledge Base，KB），每個 KB 歸屬於一個 Workspace。Resource Binding 是將來源資源納入指定 KB 的動作。應用程式可選用所屬 Workspace 的一個或多個 KB，並限定各 KB 的來源範圍，合稱 App Knowledge Scope。使用者可透過該 App 在一次查詢中取用多個已選 KB 的內容。實際讀取仍須通過來源授權。決策見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。實體關係見 [03.2 — Workspace 與知識資源綁定](../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
+Canonical 是經獲准同步與正規化後的平台共用資產。Workspace 是 KP 的管理、配置與資料取用隔離單位，也是租戶（Tenant）邊界。建立 Workspace 時須申請來源使用範圍（Source Scope），核准後才可 Resource Binding，形成 Workspace Source Scope。每個 Workspace 可擁有多個知識庫（Knowledge Base，KB），每個 KB 歸屬一個 Workspace，且只能從該區有效 Source Scope 選用來源。[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。應用程式可選用所屬 Workspace 的一個或多個 KB，並限定各 KB 的來源範圍，合稱 App Knowledge Scope。使用者可透過該 App 在一次查詢中取用多個已選 KB 的內容。Wiki 是 Workspace 下的獨立資產，App 經 Serving Binding 選用；預設 User-level 依當前來源 ACL 限縮，Application-level 僅為共同讀權策略。實際讀取仍須通過來源授權，KP 不另設 Publication Grant。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。決策見 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](../91-architecture-decisions/pages/adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md)。實體關係見 [03.2 — Workspace 與知識資源綁定](../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
 
 Knowledge Asset 是受治理的知識資產；Representation 是資料或知識的表示；Projection 是由來源或 Canonical 產出的用途特定表示。DIKW 是概念模型，正式實體與版本在 03 定義。Wiki 索引／連結遍歷與獨立實體關係 KG 不同，後者交付另看 Roadmap。
 
@@ -67,4 +67,3 @@ Knowledge Asset 是受治理的知識資產；Representation 是資料或知識�
 ## 參考資料
 
 原稿保留供追溯：[Knowledge Platform — DIKW & Knowledge Compounding](../92-working-notes/pages/knowledge-platform-dikw-knowledge-compounding.md)、[Platform Foundation v0.1](../92-working-notes/pages/platform-foundation-v0.1.md)；文件正文以本卷為準。
-
