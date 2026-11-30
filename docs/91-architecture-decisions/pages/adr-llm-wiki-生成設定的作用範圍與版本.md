@@ -1,8 +1,10 @@
 # ADR（草案）｜LLM Wiki 生成設定的作用範圍與版本
 
 > Source: https://app.notion.com/p/4252cf37e09d81e2bea3e3d0b6d0ca76  
-> Notion ID: `4252cf37e09d81e2bea3e3d0b6d0ca76` — Notion is authoritative.
+> Notion ID: `4252cf37e09d81e2bea3e3d0b6d0ca76` — Notion is authoritative.  
+> Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
+**2026-11-30｜生成模型更新：** [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](adr-wiki-asset-decoupling-source-acl-serving-strategy.md) 確認 Wiki 為 Workspace 獨立資產，依 Source Scope、Generate Profile / Schema、治理政策生成；優先依相同有效 ACL 與相容資料政策分區，非固定一 Space 一 Wiki。生成限有效 Workspace Scope、所選 KB 來源及服務委派；由 App 發起時再驗 App Scope，非所有 Wiki 永久歸 App 所有。來源 ACL 與完整 Lineage 保留，跨 App 重用及分區實作交付另排。既有 v1 Schema 客製化與版控提案狀態不變。
 
 **狀態｜v1 Wiki 內容 Schema 客製化已確認；完整 Generate Profile 的實作與漸進釋出設計待評審。**  
 **編號與負責人：待指派**
@@ -47,4 +49,3 @@ Workspace 內統一設定最簡單，但應用間互相影響；每個 App 各�
 ## 來源
 
 [應用場景原始記錄｜Agent 維護、LLM Wiki 客製與 Gating Policy](../../92-working-notes/pages/應用場景原始記錄-agent-維護-llm-wiki-客製與-gating-policy.md)。
-
