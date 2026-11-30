@@ -1,7 +1,7 @@
-# Canonical 與 Workspace Source Scope — 架構視覺總覽
+# Security & Governance — 架構視覺圖集
 
-> 來源：[Notion 09.2](https://app.notion.com/p/4252cf37e09d81deaaade7847d2b1f8d) · [2026-11-30 ADR](https://app.notion.com/p/4282cf37e09d818abd7fc8e0fd94a329)  
-> Notion 是決策權威；此處為 SVG/HTML 視覺鏡像。示例僅為邏輯模型，審批流程及實體 schema 尚待工程評審。
+> 來源：[Notion 第 09 章](https://app.notion.com/p/4252cf37e09d8172849adbc6dc0c520c) · [2026-11-30 ADR](https://app.notion.com/p/4282cf37e09d818abd7fc8e0fd94a329)  
+> Notion 是決策權威；此目錄為 SVG 視覺鏡像。示例為邏輯模型及候選執行設計；角色、審批、資料庫與撤權契約依正文決策狀態判定。
 
 ## 01 — 平台共用資產與 Workspace 隔離
 
@@ -15,4 +15,30 @@
 
 ![權限範圍逐層收斂](03-effective-authorization-scope.svg)
 
-[HTML 合輯](kp-canonical-workspace-scope-diagrams.html) · [第 09.2 章正式說明](../pages/09.2-workspace-隔離資源角色與委派.md)
+[第 09.2 章](../pages/09.2-workspace-隔離資源角色與委派.md) · [前三張圖的 HTML 合輯](kp-canonical-workspace-scope-diagrams.html)
+
+## 04 — 身分驗證與授權執行
+
+![身分驗證與授權執行](04-identity-authorization-execution.svg)
+
+[第 09.1 章](../pages/09.1-身分驗證與授權執行.md)
+
+## 05 — Canonical、Wiki Lineage 與可見性
+
+![Canonical、Wiki Lineage 與可見性](05-canonical-lineage-visibility.svg)
+
+[第 09.3 章](../pages/09.3-來源-acl-與衍生資料可見性.md)
+
+## 06 — Agent 執行與撤權生命週期
+
+![Agent 執行與撤權生命週期](06-agent-revocation-lifecycle.svg)
+
+[第 09.4 章](../pages/09.4-agent-執行身分與撤權.md)
+
+## 07 — 共用 Canonical 與 Workspace Wiki 的治理
+
+![共用 Canonical 與 Workspace Wiki 的治理](07-canonical-wiki-governance.svg)
+
+[第 09.5 章](../pages/09.5-治理權限稽核與保留.md)
+
+[返回第 09 章](../README.md)
