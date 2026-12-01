@@ -12,6 +12,15 @@
 - [Knowledge Factory 研究](docs/90-research/pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md)
 - [架構決策紀錄（ADR）](docs/91-architecture-decisions/README.md)
 
+## RAG 選型研究（Proposed）
+
+- [Executive Summary](docs/90-research/pages/rag-storage-retrieval-candidates.md#executive-summary)
+- [完整候選報告與 Mermaid 圖](docs/90-research/pages/rag-storage-retrieval-candidates.md)
+- [12 種候選架構圖集](docs/90-research/assets/rag-architecture-atlas.svg)
+- [Proposed ADR](docs/91-architecture-decisions/pages/adr-rag-source-aware-partitioning.md)
+
+> 本次公開 repo 同步由維護者明確授權；不修改下方一般同步政策。
+
 ## Documentation
 
 | Volume | Topic |

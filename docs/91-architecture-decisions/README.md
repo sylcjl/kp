@@ -21,6 +21,8 @@
 - 影響、驗證方式、遷移與回復安排（如適用）。
 - 受影響的 Volume、前置或被取代的 ADR。
 
+**2026-12-01 新增待評審：** [ADR（草案）｜RAG Source-aware Partitioning 與 Retrieval Backend 選型](pages/adr-rag-source-aware-partitioning.md)。來源共用 RAG 與 Workload-aware Placement、Backend 選型均維持 Proposed；詳細比較見 [RAG Storage & Retrieval｜Source-aware Partitioning 與資料庫選型](../90-research/pages/rag-storage-retrieval-candidates.md)。
+
 ## 決策紀錄
 
 - [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)　Confirmed（2026-11-30）。KM Source ACL 為來源讀權權威，User-level 預設，Application-level 只支援共同讀權，不另設 Publication Grant。Wiki 為 Workspace 獨立資產，App 經 Serving Binding 選用，生成優先依 ACL 邊界分區；具體實體與交付另排。

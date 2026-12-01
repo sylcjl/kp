@@ -67,3 +67,8 @@ AWS 將不可變版本與具名端點分離；DEFAULT 自動跟隨最新版本�
 
 - [90.3 — Research Synthesis｜主題研究與綜合分析](pages/90.3-research-synthesis-主題研究與綜合分析.md)
 
+### RAG Storage & Retrieval（Proposed）
+
+- [完整候選與 Executive Summary](pages/rag-storage-retrieval-candidates.md)
+- [候選架構圖集](assets/rag-architecture-atlas.svg)
+- [Proposed ADR](../91-architecture-decisions/pages/adr-rag-source-aware-partitioning.md)
