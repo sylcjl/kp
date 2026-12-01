@@ -27,6 +27,8 @@ KP v1 需要同時滿足來源權限、跨 Space Hybrid Retrieval、來源資產
 
 ## 架構圖集
 
+**圖示版本（2026-12-01）：** 各方案與共通流程採逐案卡片式 Presentation Diagram，後附 Mermaid Source；總圖集只作快速總覽。
+
 ![十二種 RAG 儲存與搜尋候選架構](../assets/rag-architecture-atlas.svg)
 
 以下各方案另有完整 Mermaid 圖。Notion 原頁另保留 HTML 圖集與 Markdown 附件。
@@ -34,6 +36,10 @@ KP v1 需要同時滿足來源權限、跨 Space Hybrid Retrieval、來源資產
 ## 1. Purpose / Scope / 既有決策
 
 目的：比較 RAG 實體儲存、全文與向量索引分區、來源授權檢索、擴容及遷移策略。排除 Wiki 生成策略、LLM 回答品質本身及尚未排期的多 Provider。依 2026-11-30 的正式 ADR：Workspace 先申請並獲准 Source Scope；KB 取用核准來源；App 選用 KB／來源與 Serving Scope。舊版「Resource Binding 直接指向 KB」已被取代。Canonical 平台共用已 Confirmed，Wiki 為 Workspace 資產；其他 Artifact 是否跨 Workspace 共用仍 Proposed。Source Space 是主要來源權限邊界，若原生 Document/Attachment 有更細 ACL 必須依原粒度判定。User-level 預設；Application-level 需可信共同讀權證明，不另設 Publication Grant。
+
+![resource-model — Card-style architecture](../assets/rag-diagrams/resource-model.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart TD
@@ -91,6 +97,10 @@ Shared / Dedicated Collection 只是資料配置模式，不是 MongoDB 特殊�
 
 共用一個 Collection，Chunk、Embedding、Metadata 同 Document；Space ID 與必要的文件 ACL 欄位同時進入全文及向量過濾。HNSW 為基準；小有效範圍另測 ENN／Flat。
 
+![m1 — Card-style architecture](../assets/rag-diagrams/m1.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["PEP: authorized sources A D G"]
@@ -112,6 +122,10 @@ flowchart TD
 ### M2｜MongoDB — Collection per Source Space
 
 每個來源一個 Collection 及各自搜尋索引；只查授權的 Collections，必要時使用 \$unionWith；同模型下向量分數可比較，但全文分數統計與候選截斷仍需處理。
+
+![m2 — Card-style architecture](../assets/rag-diagrams/m2.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart TD
@@ -141,6 +155,10 @@ flowchart TD
 
 以 Source Partition Registry 將經常共同查詢、相近且符合容量/政策的來源放入同一 Collection；大型或高負載來源獨立。
 
+![m3 — Card-style architecture](../assets/rag-diagrams/m3.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["PEP: authorized sources A D G"]
@@ -168,6 +186,10 @@ flowchart TD
 ### M4｜MongoDB — Shared Collection + Indexed Views
 
 底層 Documents 共用；mongot 在初始建索引及持續 Change Stream 同步時套用 View Definition。M4a 固定 Space 清單，移動時 collMod；M4b 固定 partition\_id 條件，透過 Document Metadata 改變 membership。
+
+![m4 — Card-style architecture](../assets/rag-diagrams/m4.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart TD
@@ -199,6 +221,10 @@ flowchart TD
 
 單一 Index 含多個 Primary Shards。測試一般分布及 source\_resource\_id custom routing 兩變體；永遠附權限 Filter。
 
+![e1 — Card-style architecture](../assets/rag-diagrams/e1.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["PEP: authorized sources A D G"]
@@ -226,6 +252,10 @@ flowchart TD
 ### E2｜Elasticsearch — Index per Source Space
 
 一個 Space 對一個 Index；搜尋時傳授權 Index 清單及 Filter，Coordinator 統一查詢。
+
+![e2 — Card-style architecture](../assets/rag-diagrams/e2.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart TD
@@ -255,6 +285,10 @@ flowchart TD
 
 來源按 Affinity、容量和負載分組；Shared Index 內可用 Source Routing，超大來源獨立 Index。實際 routing 可能碰撞；跨不同 index 的 routing keys 用聯集時可能多查 Shards，仍必須 filter。
 
+![e3 — Card-style architecture](../assets/rag-diagrams/e3.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["PEP: authorized sources A D G"]
@@ -283,6 +317,10 @@ flowchart TD
 
 共享 Table；RLS 依可信授權上下文限制 Rows，配合明確 WHERE 條件。使用 tsvector/GIN 及 ts\_rank 類排序（非原生 BM25），或另評擴充。
 
+![p1 — Card-style architecture](../assets/rag-diagrams/p1.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["PEP: authorized sources A D G"]
@@ -304,6 +342,10 @@ flowchart TD
 ### P2｜PostgreSQL — Source-aware Table Partitioning + pgvector
 
 依 Space 或 Pool LIST/HASH 分區，每個實體 Partition 有獨立索引。Query 提供適用 partition key 條件以觸發 pruning；確認跨分區 ANN 計畫。
+
+![p2 — Card-style architecture](../assets/rag-diagrams/p2.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart TD
@@ -335,6 +377,10 @@ flowchart TD
 
 同 Table 上建立不同 predicate 的 Partial HNSW；也可疊加 P2，像 CORTO 的 Hash 分區 + per-firm partial HNSW。SQL 條件須能讓 Planner 推論 partial predicate；參數化 generic plan 與跨多池 query 須 EXPLAIN 驗證。
 
+![p3 — Card-style architecture](../assets/rag-diagrams/p3.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["PEP: authorized sources A D G"]
@@ -365,6 +411,10 @@ flowchart TD
 
 Source-owned RAG Master 只生成一次，依 Binding 發布到每 Workspace 搜尋容器；B 會有兩份 projection。
 
+![w1 — Card-style architecture](../assets/rag-diagrams/w1.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["Source master: A B C"]
@@ -390,6 +440,10 @@ flowchart TD
 
 PG Control Plane；MongoDB 管 Canonical 與 Workspace Wiki；ES 或 pgvector 專門管理可重建 RAG Search Projection。Chunk/Embedding 可直接存在 Retrieval Backend，若重建 SLA 需要則額外保留版本化 Build Artifact，而非永久雙份查詢資料。
 
+![d1 — Card-style architecture](../assets/rag-diagrams/d1.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart TD
  R["PG Control Plane + Resource Binding"]
@@ -413,6 +467,10 @@ flowchart TD
 | 候選定位 | P0 composition if needed |
 
 ## 4. Permission-aware Retrieval 與資料契約
+
+![permission-flow — Card-style architecture](../assets/rag-diagrams/permission-flow.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart TD
@@ -450,6 +508,10 @@ flowchart TD
 
 初始 pair score（假設、待調校）：Affinity(i,j) = 0.6Q + 0.3B + 0.1S，分數皆正規化 0–1。共查比例高但只有 1 次請求不可與高頻熱群組同等看待；需最小樣本門檻或 Bayesian smoothing／流量加權。大量廣域查詢會形成高階共存關係，可後續採 weighted hypergraph 而非 pair graph。對授權範圍不等於實際 fan-out 的場景，記錄實際 dispatch 的來源集合與 partition 集合，避免由現有 layout 的偏誤自我強化；Query scope telemetry 僅內部彙總，不存未授權內容，限制存取與保留時間。
 
+![affinity — Card-style architecture](../assets/rag-diagrams/affinity.svg)
+
+**Mermaid Source（可維護原稿）**
+
 ```mermaid
 flowchart LR
  subgraph G1["High co-access: maintenance"]
@@ -472,6 +534,10 @@ flowchart LR
 圖：A/B/C、D/E/F 依共同搜尋群組分池；G 即使與其他來源相關，仍可能因容量或熱點限制獨立。參考 [Schism: Workload-Driven Database Replication and Partitioning](https://dspace.mit.edu/entities/publication/69e184d2-4369-4362-84a9-d5ba0d0263a3)；原研究是交易型 DB，不是 RAG，因此 KP 的採用屬借鑑。
 
 優化目標：min Σq f(q)·(number\_of\_partitions(q) − 1) + λ·latency/imbalance penalty + μ·migration cost。固定允許的容量、安全與可用性上限；不能為降低 fan-out 讓所有來源落在一個過大的分區。以實際 Trace replay 評估 weighted fan-out、p99、負載與遷移成本，非只按相似度聚類。初期可 greedy bin-packing：先獨立放置受政策限制或超大來源；依查詢頻率排序，將新 Space 放入可行且 incremental cross-partition cost 最低的 Pool。若無可行 Pool 建新 Pool。共同搜尋可納入後續 graph/hypergraph partitioner（不是 v1 必做）。
+
+![planner — Card-style architecture](../assets/rag-diagrams/planner.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart TD
@@ -500,6 +566,10 @@ flowchart TD
 | source\_version / publication watermark | 追蹤版本完整性與更新同步 |
 
 Cold Start：依 Binding/Metadata 初始化；Stable：查詢日誌、資源趨勢；Promotion：超大/高流量/隔離來源；Consolidation：小來源合併；Rebalance：持續超門檻且 replay 顯示改善、migration budget 可接受。建議 hysteresis、cooldown、一次遷移上限及人工核准，具體數字待 POC；不因短期流量波動頻繁調整。
+
+![migration — Card-style architecture](../assets/rag-diagrams/migration.svg)
+
+**Mermaid Source（可維護原稿）**
 
 ```mermaid
 flowchart LR
