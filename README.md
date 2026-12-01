@@ -21,6 +21,11 @@
 
 > 本次公開 repo 同步由維護者明確授權；不修改下方一般同步政策。
 
+## 成熟平台架構哲學研究（Proposed）
+
+- [Executive Summary](docs/90-research/pages/platform-design-philosophies-splunk-palantir.md#executive-summary)
+- [Splunk、Palantir Foundry 與其他系統完整報告](docs/90-research/pages/platform-design-philosophies-splunk-palantir.md)
+
 ## Documentation
 
 | Volume | Topic |

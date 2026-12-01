@@ -72,3 +72,7 @@ AWS 將不可變版本與具名端點分離；DEFAULT 自動跟隨最新版本�
 - [完整候選與 Executive Summary](pages/rag-storage-retrieval-candidates.md)
 - [候選架構圖集](assets/rag-architecture-atlas.svg)
 - [Proposed ADR](../91-architecture-decisions/pages/adr-rag-source-aware-partitioning.md)
+
+### 成熟平台架構哲學（Proposed）
+
+- [Splunk、Palantir Foundry 與其他系統｜Executive Summary、架構圖及研究](pages/platform-design-philosophies-splunk-palantir.md)
