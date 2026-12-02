@@ -79,6 +79,8 @@ Splunk 可透過角色的 srchIndexesAllowed、srchIndexesDefault、srchIndexesD
 3. Source-aware Placement 不只 affinity grouping，還可日後研究 hot set、cache、prewarming。向量索引對 RAM、冷啟動、遠端取回的效能需另測。
 4. Splunk 的 time buckets、事件 schema、SPL 與 KP 文檔向量檢索不同；不能照搬時間分割或宣稱 KP Recall / latency 受其 production 證明。
 
+**2026-12-02 延伸設計（Proposed）。** Splunk Logical Index／Bucket 與 ES Alias 啟發 KP Source Placement Registry：穩定來源 ID 對應實體搜尋位置與發布 generation，而非讓 Workspace Binding 直接指向資料庫容器。Splunk 的 cluster generation 只描述叢集副本配置，並非 KP 的內容版本。對照圖、Registry/Planner 職責及最小實作詳見 [RAG Storage & Retrieval｜Source-aware Partitioning 與資料庫選型](rag-storage-retrieval-candidates.md) 第 5.3 節。既有選型、ADR 狀態及 Release 承諾不變。
+
 ## 3. Palantir Foundry — Ontology-centric Operational Platform
 
 ### 3.1 Ontology 是什麼？

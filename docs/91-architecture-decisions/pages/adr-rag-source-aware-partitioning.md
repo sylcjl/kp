@@ -33,6 +33,8 @@ flowchart TD
  P --> G
 ```
 
+**2026-12-02 補充（Proposed）。** Source Placement Registry 與原 Source Partition Registry 為同一概念；Resource Binding 管使用範圍，Registry 管實體搜尋位置及 active generation，Planner 管配置建議。ES Alias 可作原生 target 抽象，但不能取代 ACL，也不應與 Registry 形成兩套獨立的 active pointer。詳細契約、遷移及驗收見 [RAG Storage & Retrieval｜Source-aware Partitioning 與資料庫選型](../../90-research/pages/rag-storage-retrieval-candidates.md) 第 5.3 節。既有選型、ADR 狀態及 Release 承諾不變。
+
 ## Impact / Validation / Recovery
 
 比較相同授權資料、Embedding、Recall 目標與成本條件：過濾 Recall、Hybrid nDCG、P95/P99、QPS、中文全文、Fan-out、遷移、更新可見性、撤權、Noisy Neighbor、RPO/RTO、TCO。先確認部署版本／授權與必要的 Search 託管能力。Hard Gate 為無未授權內容、完整 Lineage 與符合資料政策；未通過不得以效能分數抵銷。Temporal 管理 build/catch-up/validate/cutover/cleanup；保留舊 generation 供回復，所有讀取依現行 ACL。
