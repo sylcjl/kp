@@ -4,11 +4,13 @@
 > Notion ID: `4252cf37e09d814b8c9cf47e8b0926be` — Notion is authoritative.
 
 
+**2026-12-02 架構對齊｜Confirmed。** [ADR｜Serving-first 資源綁定與 Derived App Knowledge Scope](../../91-architecture-decisions/pages/adr-serving-first-derived-app-knowledge-scope.md)：v1 既有交付與驗收 ID 不變。1-G 的同 KM 多 Space 增刪／讀回落在目標 App 的 RAG Binding／明確來源選用與核准 ceiling；背景攝入／索引依合法配置和服務委派，若 App 發起 Wiki 生成則獨立驗合法 KB 生成選用與委派。Wiki-only App 透過 Wiki Binding 選正式版本，不需要直接綁 KB。1-H、1-I 依各服務當前有效授權及完整 Lineage 取證，Derived App Scope 僅盤點、不可擴權。1-G 不新增跨 KB、完整 typed Binding 管理、跨服務聯合檢索等交付承諾；既有圖表及「App 選用來源」語意按本 ADR 解讀。操作細節待工程評審。 
+
 ## 交付目標｜Confirmed
 
 v0.5 以 API 上傳的共同可讀資料驗證唯讀 Wiki。v1 承接 Wiki 基本搜尋（FIND-01）與維護 App 固定選用範圍的獨立設定畫面（PLAT-02），並沿用上傳、讀取及引用的基線。v1 須以具差異讀權的真實 KM 資料，為逐人逐文件授權與撤權另行取證。可使用受控 API 上傳資料，透過可信來源／公司授權契約驗明現行權限。v1 承接已發布 Wiki 的讀取、來源核對、品質與治理，新增文件 Hybrid RAG、有權人員及 Agent 的 Wiki 編寫，並交付單一既有 KM 的多 Space 自助配置，以及各 Wiki 可選擇與客製的內容 Schema。以同一 KM 內不同 Space 或文件驗收背景委派、逐人逐文件的有效讀權與個別撤權。KM 案例依其原有 ACL 判斷。
 
-- **KM 多 Space 自助配置（PLAT-02、SEC-01）。** 有權管理者可在 App 設定畫面，從 Workspace KB 已收錄的同一 KM 來源中選用多個 Space，並可移除該 App 的選用項目、儲存設定。重開畫面可確認設定，實際作業依 App 選用範圍與背景委派取交集，驗收見 1-G。1-G～1-I 以同一 KM 的多個 Space 驗證配置與授權。產品另已確認同一 Workspace 的 App 可在一次查詢中使用多個 KB，此能力的交付與驗收版本待排。
+- **KM 多 Space 自助配置（PLAT-02、SEC-01）。** 有權管理者可在 App 設定畫面的 RAG Binding 配置中，從 Workspace Virtual KB 已收錄的同一 KM 來源中明確選用多個 Space，並可移除該 App 的選用項目、儲存設定。重開畫面可確認設定，實際作業依 App 選用範圍與背景委派取交集，驗收見 1-G。1-G～1-I 以同一 KM 的多個 Space 驗證配置與授權。產品另已確認同一 Workspace 的 App 可在一次查詢中使用多個 KB，此能力的交付與驗收版本待排。
 - **Wiki 內容 Schema 客製（WIKI-01／WIKI-02）。** 有權維護者能為指定 Wiki 選擇不同的內容結構，自訂並保存其一，供後續生成及重新生成套用，驗收見 1-N。
 - **文件 RAG（RAG-01、HYB-01）：** 同一文件檢索能力結合文字（全文／關鍵字）與向量檢索，並可核對來源 Reference。
 - **LLM Wiki（WIKI-01）：** 可讀、可查證的已發布 Wiki，保留 Wiki 索引與頁間連結遍歷。沿用既有來源授權、品質與發布邊界；有權人員及經明確授權的 Agent 可以編寫 KP Wiki（ASSET-02）；Agent 必須能產出並寫入實際 Wiki 變更，而非只回傳改寫建議。讀取、編寫與發布分開授權。
