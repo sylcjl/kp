@@ -15,6 +15,116 @@ Knowledge Factory 不應被當作一個與 KP 完全同層的獨立 SKU，也不
 
 建議先驗證兩件事：以 v2 現有任務內 WKID 目標完成一次可重試的回饋閉環；另設不影響 Release 承諾的研究試點，檢驗 Curator 是否能把跨任務訊號產出可信的候選，通過既有品質與發布治理後改善未見過的後續任務。
 
+## 最新研究框架｜Knowledge & Agent Evolution（2026-12-02）
+
+**Executive Summary（Proposed / Open）。** 以 Harness² 的 Improve → Human Gating → Memorize → Collect 為外部 Agent Evolution lifecycle，結合 Checkpoint-guided Failure Attribution、Experience Compiler／Evidence-aware Curator、Dual-Gate 獨立驗收，以及 KP 的受治理知識資產供應。任務執行中的 WKID 回饋與跨任務 DIKW 發布分開；Knowledge、Skill、Routing、Harness、Model 可各自演進，不能將所有失敗都歸為知識缺口。此圖為 2026-12-02 討論的整合研究框架，非外部論文原圖、已上線架構或新交付承諾。
+
+![Knowledge & Agent Evolution Framework](../assets/knowledge-evolution/knowledge-agent-evolution-framework-2026-12-02.svg)
+
+**Mermaid Source（可維護原稿）**
+
+```mermaid
+flowchart TD
+ subgraph RT["External Agent Platform / Runtime — WKID"]
+  A["Task goal / capability need"] --> B["On-demand knowledge / skill discovery"]
+  B --> C["Execute: model / tools / workflow"]
+  C --> D["Checkpoint verification"]
+  D --> E["Outcome / feedback"]
+  E -. "same-task K/W adjustment; D/I read-only" .-> A
+ end
+ E --> COL["Collect: Agent Lake / authorized evidence reference"]
+ COL --> F["Failure Attribution / Experience Compiler"]
+ subgraph KP["Knowledge Platform — DIKW cross-task"]
+  S["Authoritative D / I: source / Canonical / Wiki / RAG"] --> K["Delegated Curator: Knowledge / procedural Skill candidate"]
+  K --> G1["Gate 1: development and candidate search"]
+  G1 --> G2["Gate 2: held-out independent acceptance / regression / ACL"]
+  G2 --> HR["Applicable Human Review / governance"]
+  HR --> PUB["Versioned K/W asset publication / rollback"]
+ end
+ subgraph EX["External Agent Evolution — Harness²"]
+  IMP["Improve: propose / probe / compose"] --> EV["Independent candidate evaluation"]
+  EV --> HG["Human Gating"]
+  HG --> MEM["Memorize: Asset Registry / Improvement Memory"]
+  MEM --> DEP["Deploy through Agent Platform"]
+ end
+ F -->|knowledge-related| K
+ F -->|runtime routing / harness / tool / model| IMP
+ PUB --> L["Independent subsequent task evaluation"]
+ DEP --> L
+ L -. "new task feedback / Collect" .-> A
+ L --> COL
+ PUB -. "authorized L4 serving" .-> B
+ classDef runtime fill:#e7f0fa,stroke:#99b5d1,color:#1c344c
+ classDef knowledge fill:#e5f3e9,stroke:#91c0a3,color:#1c344c
+ classDef evolve fill:#ede8f8,stroke:#b8a6d8,color:#1c344c
+ classDef gate fill:#fff0da,stroke:#dfb17a,color:#1c344c
+ class A,B,C,D,E,COL,F,L runtime
+ class S,K,G1,G2,PUB knowledge
+ class IMP,EV,MEM,DEP evolve
+ class HR,HG gate
+```
+
+### 四個演進循環：責任與驗證邊界
+
+| Loop | 核心責任 | 驗證與限制 |
+| --- | --- | --- |
+| WKID｜任務內 | Goal／Task State → 需求與按需取用 → Checkpoint → Feedback；同任務調整 K／W 並重試。 | v2 已確認方向；Data、Information（含 Canonical、Wiki、RAG）任務內唯讀；不得直接覆寫正式資產。 |
+| DIKW｜跨任務知識 | 受授權來源與實際經驗經 Evidence-aware Curator 歸因、分群、抽象為 K／W 候選；Gate 1 → Gate 2 → 適用人審與版本化發布。 | Knowledge Factory 為已確認長程方向；完整自動化、Skill 資產擴充及發布細節 Proposed。後續獨立任務證明複利，非同任務重試即算成功。 |
+| Harnessing｜外部 Agent Evolution | Harness² Improve（Propose／Probe／Compose）、獨立候選評估、Human Gating、Memorize（版本與改善記憶）、Collect（實際執行證據）。 | 外部 Agent Platform 擁有執行、部署、Trace；獨立 Evolution Engine 與 runtime assets 為候選設計。固定外層安全與治理，內層策略可受控調整。 |
+| Meta-Evolution｜外部研究 | 對改善程序、候選生成策略及評估器本身比較、驗證、迭代。 | 不以同一開發集自我驗收；獨立任務、回歸、安全及成本約束，沒有核准不得自動改正式政策。 |
+
+### 五類演進對象與 Experience Compiler
+
+![Five Evolution Targets · Evidence & Ownership](../assets/knowledge-evolution/five-evolution-targets-2026-12-02.svg)
+
+**Mermaid Source（可維護原稿）**
+
+```mermaid
+flowchart TD
+ EM["Episodic Memory / task context"] --> EC["Experience Compiler / Curator"]
+ ES["Experience Store: observed evidence"] --> EC
+ REF["Authorized evidence / source / asset version"] --> EC
+ FA["Failure Attribution: verify hypothesis"] --> EC
+ EC --> K["Knowledge: KP governed rules / Wiki / SOP"]
+ EC --> S["Skill: KP procedural knowledge or external execution asset"]
+ EC --> R["Routing: KP retrieval or external runtime routing"]
+ EC --> H["Harness: external prompt / memory / tool / workflow"]
+ EC --> M["Model: external owner / internalization"]
+ K --> G["Owner-specific candidate evaluation"]
+ S --> G
+ R --> G
+ H --> G
+ M --> G
+ G --> G1["Gate 1: development"]
+ G1 --> G2["Gate 2: independent acceptance"]
+ G2 --> HR["Applicable human approval / policy"]
+ HR --> V["Versioned asset / rollback"]
+ V --> N["Independent next-task evaluation"]
+ N -. "new evidence" .-> EC
+```
+
+| Target | 可調整對象 | 責任邊界 |
+| --- | --- | --- |
+| Knowledge | 領域事實、Wiki、SOP、Playbook、Data Access Guidance | KP 受委派維護；保留來源權威、Lineage、ACL、版本及發布治理。 |
+| Skill | 程序性知識、SKILL.md、工作流程或情境策略 | KP 可研究供應有治理的知識／程序資產；實際 Skill 選擇、執行及 runtime 專屬 skill 由 Agent Platform 負責。找到 Skill 不等於取得工具權限。 |
+| Routing | Knowledge／Skill discovery、檢索或工具／任務選擇 | KP 只負責知識檢索契約及有權資產供應；外部 Runtime 決定何時取用、工具及工作流程路由。 |
+| Harness | Prompt、Memory Policy、Tool Policy、Workflow、外層 harness 配置 | 外部 Agent Evolution；版本化、獨立驗收及適用核准。不允許 KP 任意修改 runtime。 |
+| Model | 策略內化、訓練／蒸餾、模型行為 | 外部 Model／Agent Evolution 研究；獨立成本、授權、測試，非 KP 訓練能力承諾。 |
+
+Experience Compiler 是架構研究候選，並非要求新微服務。Episodic Memory（任務狀態）與 Experience Store／Agent Lake（執行證據）由外部 Runtime／Telemetry 系統管理；KP 只接收必要且有授權的 Evidence Reference 與知識相關 Feedback。經過歸因、分群、去重及來源核實後，可形成 Knowledge Wiki／Domain Knowledge、Skill Library 與 Improvement Memory 的候選，分別交由實際擁有者審查、版控與發布。觀察到的 action／outcome 與合成 explanation 分開，checkpoint 僅是歸因線索，不是因果證明。
+
+### 評估與 PoC 順序（研究提案）
+
+| 優先順序 | PoC | 對照及核心指標 |
+| --- | --- | --- |
+| 1 | B — Checkpoint Evidence | final-only vs checkpoint-based：歸因準確率、獨立任務 pass@1、回歸、授權及成本。 |
+| 2 | A — Skill Discovery | 初始檢索 vs 按需 vs utility-aware：實際採用效用、Recall@K、search calls、成功率與成本。 |
+| 3 | C — Model Internalization | 外部 Playbook vs 外部模型訓練：未見任務、回歸及完整訓練成本；不歸入 KP 交付。 |
+
+Harness² 外部研究另以 baseline、等預算 retry-control、Harness² optimizer 做比較；不與上表 A/B/C 研究編號混淆。Gate 1 可用 development tasks 與候選搜尋；Gate 2 必須隔離未見驗收、檢查舊任務回歸、事實與證據、權限、適用性及每成功任務總成本。通過評估不等於自動獲准發布，失敗須保留可回復的版本。
+
+正式對照：[07.1 — 評估證據與改善候選](https://app.notion.com/p/4252cf37e09d81ea92bff31211c26a17)、[v2｜Knowledge Feedback 與 WKID 小循環](https://app.notion.com/p/4252cf37e09d81e89971cdbc2274a34e)、[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597)、[02.1.A — L1–L5 功能堆疊圖｜Business View](https://app.notion.com/p/42a2cf37e09d81ee92e5c3ee647aa495)。L1–L5 Product Capability Map 仍為既有功能分類，這兩張圖是跨 KP 與外部 Agent Platform 的研究視圖；不新增 L6、Feature ID、ADR 或 Release 承諾。下方 11-30、12-01、12-02 的研究增量及原圖保留為歷史；本節是截至 12-02 的主要閱讀入口。
+
 ### 產品目標與追蹤決策（2026-11-29）
 
 **Confirmed（方向）：** 使用者確認 Knowledge Factory 的發現具有產品價值，納入 KP 後續產品目標及持續研究追蹤。其核心是落實 DIKW 大循環的跨任務知識複利；[02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md) 維護正式產品目標及未指定版本的邊界。下列架構、Curator 具體實作、證據契約、實驗及優先級仍屬 Proposed / Open，不能把方向確認當成方案定案。
@@ -208,3 +318,129 @@ KP DIKW 已能表達此概念；建議驗證 Wiki Schema 或具版本的 Knowled
 
 對照 [07.1 — 評估證據與改善候選](../../07-knowledge-evolution/pages/07.1-評估證據與改善候選.md)、[02.1 — Overall Feature Map｜產品能力地圖](../../02-product-definition/pages/02.1-overall-feature-map-產品能力地圖.md)、[02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md)。以上只調整研究假設與實驗設計，所有實作選型、核准門檻及版次仍待評審。
 
+## 研究結論增量｜2026-11-30
+
+狀態：Proposed / Open。原結論維持先歸因、依條件分群、獨立任務驗證及既有治理，新增表示結構候選與雙層評估假設。
+
+### A. 知識演進不只改內容，也可研究表示結構
+
+[Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering](https://app.notion.com/p/4282cf37e09d81dfa3c9e2de4a6ee43d)：作者實驗中 schema 與 cards 在生成題皆改善，但 cards 在人類題下降 2.89 F1 points；schema 只增加 1.10。人類題的 passage baseline 仍優於兩種更新後表示。題目及參考答案來源皆不同。這補強前日 [Revisiting LLMs as Context Engineers](https://app.notion.com/p/4262cf37e09d816d8f86e5bb6d8d2c53) 的適用性限制：不能將合成問題增益當成企業任務驗收。增列 Wiki schema / link / card organization 作為研究候選，並保留原始 passage baseline；不是改動正式 Canonical Schema。
+
+### B. 評估可省成本，但候選搜尋與發布驗收必須分離
+
+[HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](https://app.notion.com/p/4282cf37e09d81a8ac58fb90ad05d477) 以 session snapshot、trace 歸因、適應性抽樣及等價建構重用提升 ReMe 測試表現、降低 query tokens；仍有類別回歸及跨 benchmark 轉移損失。研究假設：Gate 1 可優先測失敗、同時保留正常案例覆蓋，依共同題目作配對比較；只有建構指紋、來源版本、權限 scope 等價才重用快照。Gate 2 使用固定未見人員題目及舊任務 regression、來源及授權檢查。不得用正式測試集選候選；適用人審與治理後才發布。
+
+### C. 知識複利的價值不只 accuracy
+
+[What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context](https://app.notion.com/p/4282cf37e09d81569b33cf7a58cb529a) 的等長控制實驗支持正確理論能節省推理，誘導理論則可能缺少必要條件而失效。補強既有每成功任務總成本指標；應計入整理、評估、重建與人工成本，以及 token、延遲與錯誤適用率。[REE: A Scientific Research Entrance Exam for AI Agents](https://app.notion.com/p/4282cf37e09d8178b351f9c1e7fb27a8) 的長流程研究評估僅支持任務內改進的驗證方法，不能視為跨任務知識複利的證據。
+
+### Proposed Design & Visual Research Assets
+
+![Dual-Gate Curator · 2026-11-30](../assets/knowledge-evolution/curator-dual-gate-2026-11-30.svg)
+
+*Historical snapshot: SVG 重繪依 Notion 當日研究內容；原始 HTML 保存在 Notion，非逐像素相同。*
+
+**Mermaid Source（依歷史設計重建）**
+
+```mermaid
+flowchart LR
+ E["Authorized evidence / versions"] --> C["Curator: content or structure candidate"]
+ C --> G1["Gate 1: development probes"]
+ G1 --> G2["Gate 2: independent acceptance and regression"]
+ G2 --> H["Applicable review"]
+ H --> P["Versioned publication / rollback"]
+ P --> N["Future task observation"]
+```
+
+圖：Curator 雙層驗證；綜合本日三篇研究及前日研究，並非作者原圖。可修訂 HTML/CSS。內容與表示結構候選進入受委派維護流程；通用 Harness／Model／Tool 問題分流至外部責任系統。拒絕、核准、後續成效監測分開。實驗比較原始 passage、content-only、結構修訂；固定來源、檢索、模型、預算，開發集與人工盲測／未見任務隔離。指標：F1/pass@1、evidence coverage、引用及權限、舊題回歸、重建及每成功任務總成本。可另外對開發階段全量與自適應抽樣做配對比較。適用門檻待評審，不預設 schema 或 graph storage 選型。
+
+正式對照：[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) 的 FB-01／QLT-02／GOV-02 與 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)；v2 仍為任務內 WKID，跨任務研究不等於交付承諾。沒有變更 Canonical Volumes、ADR 或 Feature。
+
+## 研究結論增量｜2026-12-01
+
+狀態：Proposed / Open。保留 11-30 Dual-Gate Curator、既有治理與責任邊界；新增三項評估及證據品質假設，不修改正式 Feature 或 Release。
+
+### A. Gate 1：增加評估呼叫不必然增加價值
+
+原結論：使用適應性抽樣及等價快照降低候選搜尋成本。新增 [A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation](https://app.notion.com/p/4292cf37e09d81a98576fd47491567dd) 的固定候選池實驗；在英語短答設定中，單次 relevance 評估大致取得收益，重複判斷沒有可靠增益。研究候選：先比較無評估與一次評估，再按實測增益決定是否追加；固定模型、top-k、資料版本、授權 scope，衡量 answer correctness、evidence recall、p95 latency、tokens 與 cost per success。不將短答結果外推至長文研究或多 Agent 迭代檢索。
+
+### B. Gate 2：驗收資料集獨立不代表評估器可靠
+
+原結論：固定人工題與未見題、舊任務 regression、來源與授權檢查。新增 [Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries](https://app.notion.com/p/4292cf37e09d814ab701c89b2deaa2db)，Equal + reflection 在八種配置下降低順序不一致 44–65%，但無人工標註。研究候選：控制候選篇幅及證據，AB/BA 盲測、允許 Equal，與人工／確定性 rubric 校準；記錄 swap-flip rate、tie rate、winner coverage、human agreement、成本。不一致或證據不足送審；不能以一致性取代事實、引用、ACL 和適用人審。
+
+### C. Evidence Lineage：合成理由不是觀察證據
+
+原結論：只收受授權的 task/run/asset version 與 evidence reference。新增 [CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories](https://app.notion.com/p/4292cf37e09d810585d1ef6e9a70fa45) 的 action-conditioned reasoning synthesis，提供 action-only trace 重用的方法，但其模型訓練結果不證明理由為當時真實推理。研究候選：分開 observed action/outcome 與 synthesized explanation，記錄產生器版本及驗證狀態，後者僅作故障歸因假設，經實際來源驗證才可產生知識候選。模型訓練與完整 trace 仍屬外部 Agent Platform。
+
+### Proposed Design & Visual Research Assets
+
+![Evidence-aware Curator · 2026-12-01](../assets/knowledge-evolution/evidence-aware-curator-2026-12-01.svg)
+
+*Historical snapshot: SVG 重繪依 Notion 當日研究內容；原始 HTML 保存在 Notion，非逐像素相同。*
+
+**Mermaid Source（依歷史設計重建）**
+
+```mermaid
+flowchart LR
+ O["Observed evidence"] --> C["Evidence-aware Curator"]
+ I["Synthesized explanation: hypothesis only"] -. verify .-> C
+ C --> G1["Gate 1: effective candidate assessment"]
+ G1 --> G2["Gate 2: independent / calibrated rubric"]
+ G2 --> H["Evidence / ACL / human review"]
+ H --> P["Versioned publication and monitoring"]
+```
+
+圖：Evidence-aware Curator，跨三篇來源的 Proposed 綜合設計，非論文原圖。以現有 07.1、QLT-02、GOV-02、RAG-01／HYB-01 作研究對照；不新增版本承諾。個別實驗方案保存於上述三筆 90.1 記錄。
+
+## 研究結論增量｜2026-12-02
+
+狀態：Proposed / Open。保留 11-30 Dual-Gate Curator、12-01 Evidence-aware Curator、候選權限及獨立驗收。新增任務內能力需求與 checkpoint 的研究，不修改 Feature Map、Canonical Volumes 或 Release。
+
+### A. Skill Compounding 不只生產，也要驗證取用效用
+
+原結論：核准知識及 Skill 經服務取用，由外部 Agent Runtime 組裝 Context。新增 [Skill-Venus: Towards Agent-Oriented Skill Search](https://app.notion.com/p/4292cf37e09d81708600e641ff459d13)：依執行中需求與實際效用訓練 Skill 檢索模型，報告平均任務分數相對 +6.3%、search calls -26.4%。實驗含已知 gold skills，不代表跨企業任務或 ACL 驗證。修訂假設：固定庫及資產版本比較初始需求檢索、按需檢索、utility-aware 按需檢索；將實際採用、相關性、下游效用分開紀錄。KP 只供應有權且符合發布治理的內容與版本；外部 Runtime 負責何時取得與執行。不能因 Skill 被找到而取得額外工具授權。
+
+### B. Failure Attribution 增加 checkpoint 級可觀察證據
+
+原結論：從任務結果及具來源的 Trace 歸因，依類型與適用條件形成候選。新增 [Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding](https://app.notion.com/p/4292cf37e09d81f5a55efa38471b1cb4) 的功能／視覺 step-level checks，以及 [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](https://app.notion.com/p/4292cf37e09d81a8bfdfcef87bb83288) 的局部自蒸餾實驗。前者累積配置由 65.8→78.2 overall，後者以小型模型及可模擬環境驗證 policy 改善；不能將效益全歸因於 checkpoint 或外推企業知識。研究假設：先定位最早可驗證的關鍵失敗 checkpoint，再經來源、反事實重試或人工確認是否屬知識故障；熵、合成理由及最早錯誤不是因果證據。保持昨日觀察證據與衍生推論分離。通用 Harness／Model／Tool 問題交由外部責任方。
+
+### Proposed Design & Visual Research Assets
+
+**Checkpoint-guided Knowledge & Skill Evolution**：跨三篇研究的 Proposed 綜合設計，非原始論文架構。保留任務內 K/W 調整與跨任務發布邊界；D/I 任務內唯讀。以下主圖與 Mermaid Source 表達相同責任及資料流。
+
+![Checkpoint-guided Evolution · 2026-12-02](../assets/knowledge-evolution/checkpoint-guided-evolution-2026-12-02.svg)
+
+*Historical snapshot: SVG 重繪依 Notion 當日研究內容；原始 HTML 保存在 Notion，非逐像素相同。*
+
+Mermaid Source
+
+```mermaid
+flowchart TD
+ subgraph R[外部 Agent Runtime — 任務內]
+  A[Task state / Capability need] --> B[On-demand Skill Search / 授權與版本]
+  B --> C[Checkpoint Verification / 進展與回歸]
+  C -->|未完成且預算允許| A
+ end
+ C --> D[Failure Attribution / Evidence Reference]
+ subgraph K[KP — 受委派知識維護]
+  E[知識或程序候選 / 來源版本與ACL] --> F[Gate 1 / Development]
+  F --> G[Gate 2 / Independent Acceptance]
+  G --> H[適用人審與版本發布]
+ end
+ subgraph X[外部 Agent Evolution]
+  I[Harness / Model / Tool 故障分流] --> J[獨立候選評估]
+ end
+ D -->|知識相關| E
+ D -->|非知識故障| I
+ H --> L[後續獨立任務驗證]
+ J --> L
+ L -->|新增授權回饋| D
+```
+
+| PoC | 對照 | 指標與限制 |
+| --- | --- | --- |
+| A. Skill Discovery | 初始檢索／按需／utility-aware | pass@1、Recall@K、實際採用效用、search calls、總成本、未授權取得率 |
+| B. Checkpoint Evidence | final-only／checkpoint-based | 歸因準確率、獨立任務成功率、回歸、成本；A/B 固定模型、來源、版本、ACL、預算 |
+| C. 外部模型內化 | 外部 Playbook／模型訓練 | 獨立任務表現及完整訓練成本；僅外部研究，先隔離外部策略效果 |
+
+正式文件對照：[07.1 — 評估證據與改善候選](https://app.notion.com/p/4252cf37e09d81ea92bff31211c26a17)、[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) 的 FB-01、SRV-01、QLT-02、GOV-02、SEC-01，以及 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)。研究候選不擴張 v2 任務內 WKID 承諾；未指定 Feature、實作或交付版次。
