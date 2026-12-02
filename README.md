@@ -7,6 +7,7 @@
 
 - [完整 KP 文件索引](docs/00-kp-index.md)
 - [產品與版本規劃](docs/02-product-definition/README.md)
+- [L1–L5 Capability Architecture｜主管報告主視覺](docs/02-product-definition/pages/02.1.a-l1-l5-functional-capability-stack-business-view.md#0-executive-capability-architecture主管報告主視覺2026-12-02)
 - [研究論文庫](docs/90-research/papers/README.md)
 - [業界與工程研究](docs/90-research/industry/README.md)
 - [Knowledge Factory 研究](docs/90-research/pages/knowledge-factory-kp-企業知識生產-curator-與演進閉環.md)
