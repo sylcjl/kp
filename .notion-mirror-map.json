@@ -1065,6 +1065,10 @@
     "4282cf37e09d810ba866c34deb22b6bc": {
       "title": "12.4 — Release Planning、Jira 與 Delivery Dashboard",
       "path": "docs/12-engineering-implementation/pages/12.4-release-planning-jira-delivery-dashboard.md"
+    },
+    "42a2cf37e09d81ee92e5c3ee647aa495": {
+      "title": "02.1.A — L1–L5 功能堆疊圖｜Business View",
+      "path": "docs/02-product-definition/pages/02.1.a-l1-l5-functional-capability-stack-business-view.md"
     }
   }
 }

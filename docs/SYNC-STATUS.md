@@ -3,7 +3,7 @@
 **來源**：[Knowledge Platform on Notion](https://app.notion.com/p/4252cf37e09d8157a41ecf215e60da38)（唯一正式來源）  
 **目標**：`sylcjl/kp`，`main`（目前 Public；原則仍依文件發布授權）  
 **初次同步日期**：2026-11-29
-**增量同步日期**：2026-12-01
+**增量同步日期**：2026-12-02
 
 ## 本次已建立
 
@@ -30,3 +30,9 @@
 - 同步三張 SVG 示意圖至 `12-engineering-implementation/diagrams/`，以相對路徑嵌入 Markdown。
 - 更新 Volume 12 索引、v0.5 Release 交叉連結與 Notion ID 對照；未重新同步其他頁面的內容與歷史附件。
 - 使用者已明確核准此批文件同步至目前 Public repository；未變更 repository visibility。Dashboard 數字均為示意，未連接 Jira 即時資料。
+
+## 2026-12-02 增量同步｜L1–L5 Business View
+
+- 新增 [02.1.A — L1–L5 功能堆疊圖｜Business View](02-product-definition/pages/02.1.a-l1-l5-functional-capability-stack-business-view.md)，保存三張 SVG 與三份 Mermaid 原始碼、Executive Summary 及讀圖說明。
+- 新增獨立具名圖檔至 `02-product-definition/diagrams/`，保留既有架構圖和技術文件。
+- 更新 02.1 Feature Map、02.2 Release Roadmap 的導覽與 Notion ID 對照。使用者明確要求本視圖同步至現有 Public repo；未變更 visibility、Feature ID、Release 範圍或 ADR。
