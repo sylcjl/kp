@@ -597,6 +597,140 @@ M4a 不應假定修改 View 只改 metadata 且零成本；M4b 不應假定增�
 
 MongoDB Sharding 主要分散資料/寫入，可新增 Shard、Balancer 遷移 range、Resharding 改 key；Search 的 Scatter-Gather 與索引重建/可見性須另測，不能將一般 CRUD targeted routing 當成搜尋 routing。ES Rebalance 搬整個 Shard，Primary Shard 數不自動變更；Split/Shrink 需符合條件並通常停來源寫入，Reindex 需 catch-up。PG Partitioning 不等於分散式 Sharding，RLS 不等於實體分區。
 
+### 5.3 Source Placement Registry：ES Alias、Splunk Bucket 與 KP 平台抽象（Proposed｜2026-12-02）
+
+**Executive Summary**
+
+本補充延續 5.1 的 Source Partition Registry，採更清楚的名稱 Source Placement Registry（同一概念，不新增第二套 Registry）。它不是另一個資料庫或搜尋引擎，而是 Control Plane 中的來源搜尋資產位置與版本指標：Workspace/KB/App 保持引用穩定的 Source Resource ID，Retrieval Service 在解析有效授權後才找實際 Collection、View、Index、Alias 或 Table Partition。Planner 可依共同搜尋、容量與負載提出調整方案；遷移與發布由 Temporal 負責，底層 Shard、Replica、Node 仍交資料庫管理。v1 先評估 Registry + 手動配置 + Query Telemetry，不把自動 Rebalance 或跨 Backend 遷移列為正式交付承諾。
+
+#### 5.3.1 與 Elasticsearch、Splunk 的設計對照
+
+![Logical Identity vs Physical Search Target](../assets/rag-diagrams/placement-alias-splunk-comparison.svg)
+
+**Mermaid Source（可維護原稿）**
+
+```mermaid
+flowchart LR
+ subgraph ES["Elasticsearch"]
+  direction TB
+  A["Alias A / B"] --> AF["Index reference + filter / routing"]
+  AF --> I["Shared index: Space A / B / C"]
+ end
+ subgraph SP["Splunk cluster"]
+  direction TB
+  LI["Logical index / time buckets"] --> CM["Manager: generation + primary copies"]
+  CM --> I1["Peer 1: bucket 1"]
+  CM --> I2["Peer 2: bucket 2"]
+  CM --> I3["Peer 3: bucket 3"]
+ end
+ subgraph KP["KP — Proposed"]
+  direction TB
+  S["Stable source A / B / C"] --> R["Placement Registry"]
+  R --> P1["Shared pool: A + B"]
+  R --> P2["Dedicated pool: C"]
+ end
+```
+
+
+| 機制 | 原生責任與限制 | KP 的借鑑 |
+| --- | --- | --- |
+| Elasticsearch Index Alias | 邏輯名稱指向一個或多個 Index；可定義 Query DSL filter、routing、write index，支援原子別名操作。Alias 本身不搬資料、不建立獨立 HNSW，也不保證來源授權。以 document ID 直接 GET 不套用 alias filter。 | 讓來源的穩定邏輯引用與實體 Index、索引版本分離；若採 ES，優先使用原生 Alias，而非重新實作相同能力。 |
+| Splunk Logical Index / Bucket | Index 是邏輯事件域；Bucket 包含時間範圍的事件及相關索引。Cluster Manager 管理 bucket copies 及 primacy，Search Head 取得 Generation ID 與 peer list，peer 依 generation 選擇 primary bucket copy，避免同一 bucket 的副本重複搜尋。 | 借鑑邏輯資源、實體配置與查詢協調的分離，以及可版本化的搜尋目標。Splunk Generation 是叢集 primary bucket 副本配置，不等於 KP 的內容版本、Build ID 或索引發布 generation，也不是原生 KM Space mapping。 |
+| KP Source Placement Registry | Source + Representation/Profile + policy domain → active search target set / generation。可對應不同 Backend 的搜尋容器及 filter/routing 契約。 | 將 ES Alias 的 logical indirection 提升到平台層；將 Splunk 的實體搜尋單元管理思想轉化為 source-aware placement，不複製其底層時間分桶或叢集管理。 |
+
+官方依據：[Elastic — Aliases](https://www.elastic.co/docs/manage-data/data-store/aliases)、[Splunk — Buckets and indexer clusters](https://help.splunk.com/en/splunk-enterprise/administer/manage-indexers-and-indexer-clusters/10.6/how-indexer-clusters-work/buckets-and-indexer-clusters)、[Splunk — How search works in an indexer cluster](https://help.splunk.com/en/splunk-enterprise/administer/manage-indexers-and-indexer-clusters/10.6/how-indexer-clusters-work/how-search-works-in-an-indexer-cluster)。此處為架構借鑑，不宣稱三者具相同效能、資料模型或安全語意。
+
+#### 5.3.2 三項職責與 Retrieval Path
+
+![KP Source Placement — Responsibility Boundaries](../assets/rag-diagrams/placement-registry-responsibilities.svg)
+
+**Mermaid Source（可維護原稿）**
+
+```mermaid
+flowchart TD
+ W["Workspace / KB / App"] --> B["Approved Resource Binding / selection"]
+ B --> A["Effective Scope: current source ACL + PEP"]
+ A --> Q["Retrieval Service / Router"]
+ Q --> R["Placement Registry: active target + generation"]
+ T["Query telemetry / metrics"] --> P["Placement Planner"]
+ P --> H["Approved placement plan"]
+ H --> M["Temporal migration"]
+ M --> R
+ Q --> F["Backend adapter + source filter"]
+ R --> F
+ F --> MO["MongoDB collection / view"]
+ F --> ES["Elasticsearch index / alias / routing"]
+ F --> PG["PostgreSQL table / partition / partial index"]
+```
+
+
+| Component | 問題 | 責任與不負責事項 |
+| --- | --- | --- |
+| Resource Binding | 可以使用哪些來源？ | Workspace 已核准 Source Scope → KB 成員 → App Knowledge Scope；只是使用範圍上限，不賦予原生讀權、不記錄實體容器。 |
+| Source Placement Registry | 來源的搜尋資產現在在哪？ | 維護來源、表示、profile、政策邊界、實體 target set、active generation 與狀態；不決定讀權、不自行搬資料。 |
+| Source Placement Planner | 來源應該放在哪？ | 依 Query Affinity、Binding Affinity、Semantic Affinity、容量、熱點及安全政策產生配置或遷移提案；初期手動，後續再評估自動化。 |
+| Retrieval Service / Router | 本次查詢實際去哪查？ | PEP 解析當前主體有效來源及文件範圍；查 Registry，按 target、profile、必要的 ACL filter/routing 分組；執行候選檢索、驗權、融合及引用。 |
+| Temporal Migration Workflow | 如何安全完成配置變更？ | Build / catch-up / validate / cutover / cleanup / rollback；冪等操作、更新與刪除傳播、錯誤恢復。 |
+
+Runtime 順序為 Scope Resolution → current Source ACL / PEP → Placement Resolution → Backend Search → Candidate validation → Global Fusion / Reference。Registry 所列 target 是候選搜尋位置，不是授權結果。查詢時同一實體容器所涵蓋的已授權來源可以合併成一次查詢，但保留精確的 source/document ACL 與 active generation 條件；任何未知權限或未知 target 都不允許擴大搜尋範圍。對未授權資料的標題、摘要、分數、引用及外部重排輸入也須防止洩漏。
+
+#### 5.3.3 最小 Registry Contract（候選）
+
+初始可使用 Control Plane 的 Mapping Table（PostgreSQL 為現行候選，不是本節定案），避免另建分散式 placement service。下列為一個 RAG profile、相容政策及同一 MongoDB backend 的示意，非正式 DDL。
+
+| Source Resource | Profile / Policy Domain | Active Target | Filter | Generation |
+| --- | --- | --- | --- | --- |
+| Space A | p1 / domain-1 | rag_pool_01 | A | 7 |
+| Space B | p1 / domain-1 | rag_pool_01 | B | 3 |
+| Space C | p1 / domain-1 | rag_pool_01 | C | 2 |
+| Space D | p1 / domain-1 | rag_space_d | D | 5 |
+
+長期候選欄位：source_resource_id、representation_type、processing_profile_id、policy_domain、placement_id、backend_type、physical_target、backend-specific filter/routing、active_generation、status、publication_watermark。Source 可以對多個 target（例如超大型來源分段）；多個相容 Source 可以對同一 pool。Generation 指向已驗證的搜尋資產配置，須與 canonical_version/build manifest、embedding model、chunk schema 及可見版本契約相容，不能把每個來源的 generation 當成全域共用單一數字。相同內容 hash 不等於相同來源授權；跨 Workspace 共享 RAG 仍為 Proposed，只有同來源、版本、profile 與政策相容時才評估共享。
+
+v1 可先一個來源一個 active target set，資料模型預留一對多；不需要把實際節點 IP、Shard ID、replica、磁碟路徑寫進 Registry。選用 Single Shared Collection/Index 時，Registry 仍可簡化成共用 target + source predicate，不強制預先拆 Pool。
+
+#### 5.3.4 ES Alias 的使用邊界
+
+若使用 Elasticsearch，Backend Adapter 可將 registry target 實作為 ES index/alias，例如 alias_space_a 指向 rag_pool_01 並配置 source_resource_id = A 的 filter；若寫入依 Source ID routing，查詢必須採相容 routing。遷移後 alias_space_a 改指向 rag_space_a；多 index alias 或 atomic alias swap 可利用原生功能。Alias Filter 不是 ACL，且不適用 GET by ID；index routing 不是資料隔離。索引新增或搬移、補追變更、版本檢查、刪除、readiness 與權限驗證仍由 KP workflow 管理。
+
+若使用 MongoDB，target 可為 Collection／Indexed View + source predicate；PostgreSQL 可為 table／partition／partial-index predicate，實際 plan 須驗證。不要假定 View、Partial Index 等同 ES Alias。使用 ES alias 時應先決定 active generation 的唯一權威：Registry 保存 generation-specific target（可為不變的 versioned alias），或讓 Alias 成為 ES 實體切換權威並由 Registry 維護可驗證的映射及狀態。避免 mutable alias 和 Registry 各自獨立切換造成讀路徑漂移。跨資料庫 metadata 與 ES alias 操作不是同一筆原子交易；需要冪等步驟、版本比對與 reconciliation，失配時 fail closed。
+
+#### 5.3.5 Space A 從 Shared Pool 升級為 Dedicated Target
+
+![Source A — Promotion Without Binding Changes](../assets/rag-diagrams/placement-registry-migration-cutover.svg)
+
+**Mermaid Source（可維護原稿）**
+
+```mermaid
+flowchart LR
+ B["Workspace / KB / App: Source A (unchanged)"]
+ B --> R7["Registry g7: A → rag_pool_01"]
+ R7 --> OLD["Old pool: A / B / C"]
+ OLD --> BUILD["Build target rag_space_a"]
+ BUILD --> C["Catch-up updates + deletes"]
+ C --> V["Validate completeness / search visibility / ACL"]
+ V -->|pass| CUT["Atomic registry pointer switch: g8"]
+ CUT --> NEW["Active: A → rag_space_a; B/C remain in pool"]
+ NEW --> CLEAN["Retire old A after rollback window"]
+ V -->|fail| OLD
+```
+
+
+在示意中 A、B、C 位於 rag_pool_01，A 的 chunk 數或讀寫負載持續超過容量門檻，Planner 建議獨立配置。Temporal 建立 rag_space_a（或對應新 View / index），重用相容的現有 Embeddings、補追新增／更新／刪除並確認可搜尋性；用 Registry generation 或選定的原生 Alias 權威切換新 target。切換期間須控制併發更新、去重、回復及歷史 target 退役；失敗保留舊 active 路徑，撤權依最新權限處理，不等待索引遷移。A 移出後 B、C 仍在舊 pool，Workspace、KB、App 與 Source A 的 Binding 全程不變。
+
+#### 5.3.6 驗收與決策狀態
+
+| 驗證 | 預期行為 |
+| --- | --- |
+| Binding stability | Source A 遷移前後 logical source ID、Workspace/KB/App 選用配置不變。 |
+| Authorization | 跨 pool、direct lookup、Reference、候選、快取與重排皆按 current ACL；零未授權曝光。 |
+| Publication consistency | 新 target 未完整可搜尋前不切換；更新/刪除不遺失；Registry/alias 失配可偵測、回復。 |
+| Query fan-out | 按 authorized source set 分組 target，量測共置前後 P95/P99、Recall、QPS、fan-out 與 TCO。 |
+| Migration overhead | 量測資料與索引重建成本、暫態副本、availability、Noisy Neighbor；不能只比較修改 mapping 的成本。 |
+
+本節為對既有 Proposed ADR 的補充，不新增第二份 ADR、不改動 Feature ID 或 Release。未決項包含最終 Backend、資料共用政策、target granularity、唯一 active pointer 權威、Registry schema、Planner 門檻、遷移驗收與 rollout 範圍。建議初期只實作必要的 mapping/resolve 與手動配置，根據真實 workload 再擴充自動 Planner。
+
+
 ## 6. 跨 Backend 能力與 Trade-offs
 
 | 項目 | MongoDB | Elasticsearch | PostgreSQL/pgvector |
