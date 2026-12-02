@@ -12,9 +12,11 @@
 
 本卷維護隔離、授權、來源權限、稽核、資料分類與保留政策。03 定義領域關聯；05、06、08 與 10 消費或執行政策，不自行定義另一套。
 
+**2026-12-02｜Serving-first（Confirmed）。** [ADR｜Serving-first 資源綁定與 Derived App Knowledge Scope](../91-architecture-decisions/pages/adr-serving-first-derived-app-knowledge-scope.md) 更新 App 資源關係：Application 透過分型 Serving Binding 使用知識服務，Wiki-only 直接選擇同 Workspace 的發布 Wiki 與核准來源 ceiling，不需要 App→KB；RAG Binding 才選同 Workspace Virtual KB／明確來源。KB 仍是 Wiki 生成與 RAG 檢索的邏輯來源範圍。Derived App Knowledge Scope 是各 Binding ceiling 的治理摘要，不授予查詢權；每個 Binding 按有效 Workspace approval、自身 ceiling、合法 target 來源、當前 Source ACL、委派、政策及實際完整 Lineage 驗權。原有資料歸屬、來源核准、Wiki 獨立資產、撤權及 v0.5／v1／v2 交付邊界維持。舊文中「App 選 KB」須依 RAG／生成配置解讀，非 Wiki-only 通用前置。最新完整圖與契約見 [03.2 — Workspace 與知識資源綁定](../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
+
 ## 主題總覽
 
-本卷區分平台資產與 Workspace 的取用授權。Canonical 為平台共用資產；Workspace 是管理、配置與資料取用隔離邊界，建立時須申請 Source Scope，核准後 Resource Binding。KB 只能從 Workspace Source Scope 選取來源，App 再選用同區 KB。Authorization 依有效 Binding、目標資源、操作、主體、當前來源讀權、政策與委派判定。共用不代表公開。Wiki 為 Workspace 下的獨立知識資產；App 經 Serving Binding 選用。來源內容讀權以 KM Source ACL 為權威，預設 User-level 動態驗權；Application-level 僅為已驗證 App 受眾共同讀權的供應策略，不另設 Publication Grant。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。完整定義、關係圖、隔離及操作案例見 [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)，衍生資料 ACL 見 09.3。下表為本卷設計責任導覽，不是已定案的角色矩陣。
+本卷區分平台資產與 Workspace 的取用授權。Canonical 為平台共用資產；Workspace 是管理、配置與資料取用隔離邊界，建立時須申請 Source Scope，核准後 Resource Binding。Virtual KB 只能從 Workspace Source Scope 選取來源；Wiki 從合法來源生成，Wiki-only App 經 Wiki Binding 取發布資產，RAG Binding 才選同區 KB／明確來源。Derived App Scope 不作運行授權。Authorization 依有效 Binding、目標資源、操作、主體、當前來源讀權、政策與委派判定。共用不代表公開。Wiki 為 Workspace 下的獨立知識資產；App 經 Serving Binding 選用。來源內容讀權以 KM Source ACL 為權威，預設 User-level 動態驗權；Application-level 僅為已驗證 App 受眾共同讀權的供應策略，不另設 Publication Grant。[ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](../91-architecture-decisions/pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)。[ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](../91-architecture-decisions/pages/adr-platform-canonical-workspace-source-scope.md)。完整定義、關係圖、隔離及操作案例見 [09.2 — Workspace 隔離、資源角色與委派](pages/09.2-workspace-隔離資源角色與委派.md)，衍生資料 ACL 見 09.3。下表為本卷設計責任導覽，不是已定案的角色矩陣。
 
 | 權限範圍 | 需要分開判斷的操作 |
 | --- | --- |
