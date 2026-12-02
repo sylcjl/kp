@@ -4,6 +4,8 @@
 > Notion ID: `4282cf37e09d81c9a1f5cb72fba7c451` — Notion is authoritative.  
 > Synced: 2026-11-30 (Wiki asset decoupling / Source ACL strategy).
 
+**2026-12-02 後續決策（部分取代）。** [ADR｜Serving-first 資源綁定與 Derived App Knowledge Scope](adr-serving-first-derived-app-knowledge-scope.md) 確認 Wiki-only App 不需 App→KB 直接選用路徑。Wiki 仍從合法 KB／Source Selection、Profile 與版本快照生成，App 以 Wiki Serving Binding 選 release 與核准來源 ceiling；RAG Serving Binding 才選 KB／來源。Derived App Scope 是盤點用聯集，不得擴張任一服務。下方原先必須有 App 選用 KB／Source 路徑的條件已被取代；同 Workspace、有效來源核准、實際完整 Lineage、current source ACL、委派及政策仍必須驗證。新版增加來源不得自動擴張 ceiling；KB 移除後重新確認合法生成依據，未知即停止受影響供應。User-level／Application-level 與不設 Publication Grant 不變。
+
 ## 決策（Confirmed｜2026-11-30）
 
 採單一來源資料授權模型。就既有 KM 而言，KM Space 的 Read Permission 是來源內容讀權的權威，Edit Permission 是獨立的來源修改權；公司 PDP 仍主責 KP 資源及操作授權，KP PEP 執行兩者、有效 Scope、委派與強制資料政策。KP 不另設 Publication Grant，不得以 App 使用權、Wiki 發布、人審或服務帳號擴張來源讀權。

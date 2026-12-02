@@ -10,6 +10,8 @@
 
 保留已確認的 Workspace Source Scope、KB／App 選用與 Source ACL；Canonical 平台共用，Workspace Wiki 獨立。建議評估來源擁有的 RAG 資產與工作負載感知分區，讓相容且經常共同搜尋的 Space 共置，不因 Binding 複製資料。主要候選 M3/M4（MongoDB）、E3（Elasticsearch）、P2/P3（PostgreSQL/pgvector）。正式選型以實測、公司可部署能力及安全 Hard Gate 為準，並不在本 ADR 接受任何 Backend。完整報告、圖示、案例與 POC 評估在 [RAG Storage & Retrieval｜Source-aware Partitioning 與資料庫選型](../../90-research/pages/rag-storage-retrieval-candidates.md)。
 
+**2026-12-02 Serving-first 對齊（邏輯原則 Confirmed，實體仍 Proposed）。** [ADR｜Serving-first 資源綁定與 Derived App Knowledge Scope](adr-serving-first-derived-app-knowledge-scope.md) 確認 Placement 的 runtime 入口為選定的 RAG Serving Binding → 有效 KB／明確來源與 ceiling → current ACL／PEP → Registry。Wiki-only App 無須依賴 RAG 或 App→KB 路徑；Derived App Scope 聯集不作查詢範圍。原 Registry、Planner、遷移及 Backend 選型狀態不變，詳 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
+
 ## Context / Existing decision
 
 依 [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](https://app.notion.com/p/4282cf37e09d818abd7fc8e0fd94a329) 與 [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](https://app.notion.com/p/4282cf37e09d81c9a1f5cb72fba7c451)，來源共用不能放寬原生 ACL。既有 04.3 保留 MongoDB Search 優先候選及 PG/ES 對照；本草案補足可比較的分區配置，不推翻既有已接受決策。v0.5 完成 v1 檢索選型評估；正式 Hybrid RAG 在 v1，無新增交付承諾。

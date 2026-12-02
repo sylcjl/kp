@@ -6,6 +6,8 @@
 
 **補充決策（2026-11-30）：** [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](adr-wiki-asset-decoupling-source-acl-serving-strategy.md) 確認 Workspace Source Scope、Resource Binding 與 KB 選用原則不變；Wiki 為 Workspace 獨立資產，App 以 Serving Binding 選用。來源 ACL 為唯一來源讀權權威，User-level 預設、Application-level 共同讀權；不另設 Publication Grant。
 
+**2026-12-02 後續決策（部分取代）。** [ADR｜Serving-first 資源綁定與 Derived App Knowledge Scope](adr-serving-first-derived-app-knowledge-scope.md) 已取代本頁中「App 必須先選 KB、App Scope 等於其 KB 選用來源」的語意。Virtual KB 只作生成與 RAG 檢索範圍；Wiki-only App 直接綁已發布 Wiki／核准來源 ceiling，RAG Binding 才選 KB／來源。Derived App Scope 為各 Binding ceiling 聯集（治理用），不是 runtime 授權。Workspace 來源核准、獨立 Binding、Canonical 共用、當前 ACL 與資料所有權原則仍有效。下方原決策、表格與圖保留作歷史脈絡，涉及 App→KB 的敘述依新 ADR 解讀。
+
 ## 決策（Confirmed｜2026-11-30）
 
 Canonical 是來源資料同步、解析及正規化後由 KP 平台管理的共用資產，不屬於個別 Workspace、KB 或 Application。Workspace 建立時須申請來源使用範圍；完成核准後方可進行 Resource Binding，形成 Workspace Source Scope。後續建立的 KB 只能從該 Workspace 已核准且有效的 Source Scope 選用來源。Application 仍只能選用自身 Workspace 的 KB 及其中來源；App Scope 不得超過 KB 成員與 Workspace Source Scope。

@@ -25,6 +25,8 @@
 
 ## 決策紀錄
 
+- [ADR｜Serving-first 資源綁定與 Derived App Knowledge Scope](pages/adr-serving-first-derived-app-knowledge-scope.md)　Confirmed（2026-12-02）。App 經 typed Wiki／RAG Serving Binding 消費知識；Wiki-only 不必綁 KB，Derived App Scope 只用於治理；保留 Workspace 核准與 Source ACL。取代早期強制 App→KB 的部分，不修改實體選型或交付版次。
+
 - [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)　Confirmed（2026-11-30）。KM Source ACL 為來源讀權權威，User-level 預設，Application-level 只支援共同讀權，不另設 Publication Grant。Wiki 為 Workspace 獨立資產，App 經 Serving Binding 選用，生成優先依 ACL 邊界分區；具體實體與交付另排。
 - [ADR｜Python 後端、FastAPI 與 Deep Agents](pages/adr-python-後端-fastapi-與-deep-agents.md)　Accepted。Python 與 FastAPI 承擔平台後端，KP 自建 Agent 採 Deep Agents，長作業沿用 Temporal。
 - [ADR｜KM 至知識服務的七步邏輯流程與介面邊界](pages/adr-km-至知識服務的七步邏輯流程與介面邊界.md)　Accepted。七步為邏輯架構；v0.5 由 client 上傳，正式 Wiki 供 Reader 與既有唯讀 Agent 取用。
