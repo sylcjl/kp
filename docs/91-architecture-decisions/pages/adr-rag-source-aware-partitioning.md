@@ -35,6 +35,8 @@ flowchart TD
 
 **2026-12-02 補充（Proposed）。** Source Placement Registry 與原 Source Partition Registry 為同一概念；Resource Binding 管使用範圍，Registry 管實體搜尋位置及 active generation，Planner 管配置建議。ES Alias 可作原生 target 抽象，但不能取代 ACL，也不應與 Registry 形成兩套獨立的 active pointer。詳細契約、遷移及驗收見 [RAG Storage & Retrieval｜Source-aware Partitioning 與資料庫選型](../../90-research/pages/rag-storage-retrieval-candidates.md) 第 5.3 節。既有選型、ADR 狀態及 Release 承諾不變。
 
+**2026-12-02 資源模型對齊（Proposed implementation）。** Virtual KB 與 App Scope 均使用穩定來源識別，不依實體 search target；Workspace-owned Wiki 獨立生成及供應。Source Placement Registry／Planner 的抽象須支援此不變式：切換搜尋容器不得修改 Resource Binding／KB／App／Wiki 的邏輯配置。Registry 最小映射可供 v1 Backend 評審，正式實作範圍、遷移自動化、共享 RAG 與自動 Placement 均須依既有選型及 [02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md) Backlog 評估。完整資源模型與圖示由 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md) 維護；本 ADR 仍 Proposed。
+
 ## Impact / Validation / Recovery
 
 比較相同授權資料、Embedding、Recall 目標與成本條件：過濾 Recall、Hybrid nDCG、P95/P99、QPS、中文全文、Fan-out、遷移、更新可見性、撤權、Noisy Neighbor、RPO/RTO、TCO。先確認部署版本／授權與必要的 Search 託管能力。Hard Gate 為無未授權內容、完整 Lineage 與符合資料政策；未通過不得以效能分數抵銷。Temporal 管理 build/catch-up/validate/cutover/cleanup；保留舊 generation 供回復，所有讀取依現行 ACL。

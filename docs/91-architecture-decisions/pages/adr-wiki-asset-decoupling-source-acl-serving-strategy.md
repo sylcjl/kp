@@ -12,6 +12,14 @@ Canonical 繼續作為平台共用資產，Workspace 須先申請並核准 Sourc
 
 本決策延續 [ADR｜平台共用 Canonical 與 Workspace Source Scope 授權](adr-platform-canonical-workspace-source-scope.md)，取代以 App 為 Wiki 永久所有權或另建 App 資料授權權威的假設。先前討論的獨立 Publication Grant 不採用（Rejected）；不取消 Wiki Quality Gate、Human Review、發布資格、App 使用權或公司資料政策。
 
+### 2026-12-02 決策補充｜Virtual KB、Generation 與 Serving（Confirmed 原則）
+
+KB 是 Workspace 的可重用邏輯資料範圍，不是 Wiki 或 RAG 的實體儲存容器。Wiki 仍屬 Workspace，基於合法 KB／Source Selection、Generate Profile 與實際來源版本派生，不永久隸屬 KB 或 Application。Application 可發起生成，但不因發起取得資產所有權；App 經 Serving Binding 選用相容 Wiki 與版本，且必須核對合法 KB／App／Serving 範圍及實際完整 Lineage。
+
+每次生成保存明確的來源選用快照、Canonical Version、Schema／Profile 版本與授權參照。KB 新增來源不得自動擴大已發布 Wiki 或 App；移除／撤權則先核對合法路徑，阻斷受影響內容，不等待重建。不同用途可由同一來源組合生成不同 Wiki；相同 Wiki 可由同區符合 Scope 與 ACL 的 App 取用。刪除 App 不等同刪除 Wiki／KB。
+
+Generation Binding 是此生成關係的候選名稱，是否需要獨立實體、跨 KB 生成流程、同區跨 App 共用的正式交付、跨 Workspace KB／Wiki 分享與重建策略均待評審，列入 [02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md) Backlog。既有 User-level／Application-level 共同讀權策略及不採 Publication Grant 的決策不變。整合資源關係見 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
+
 ## 兩種 Serving Strategy（Confirmed）
 
 | 設計 | User-level（預設） | Application-level（共同讀權） |

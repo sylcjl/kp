@@ -12,6 +12,14 @@ Canonical 是來源資料同步、解析及正規化後由 KP 平台管理的共
 
 本決策取代 [ADR｜Workspace Knowledge Base 歸屬、來源綁定與 App 使用範圍](adr-workspace-knowledge-base-歸屬來源綁定與-app-使用範圍.md) 中 Resource Binding 直接指向 KB 的定義，以及 [ADR（草案）｜跨 Workspace 處理結果重用與獨立授權](adr-跨-workspace-處理結果重用與獨立授權.md) 中 Canonical 必須各 Workspace 獨立持有、跨區 Canonical 重用僅是後續提案的前提。Workspace 仍是管理、配置及資料取用隔離邊界；KB 與 App 歸屬不變。其他 Workspace 的私有 Wiki、設定、Job 等不因 Canonical 共用而互通。
 
+### 2026-12-02 決策補充｜Workspace 與 Virtual KB（Confirmed）
+
+Workspace 保留為委派管理、協作、業務用途、配置與取用隔離邊界（Delegated Administration Boundary），而非每區複製資料的容器。Workspace 擁有 Application、Virtual KB、獨立 Wiki、設定與作業；KB 是可由同一 Workspace 的多 App 選用的邏輯 Source Selection，不擁有 Canonical 或因 KB 建立而複製 Chunk／Embedding。Source-owned Layer 表示按來源身分組織、由 KP 平台管理的資料資產；不是 KP 取得原始 KM 資料所有權。Canonical 平台共用已確認，Raw／Source Version 實體歸屬及跨 Workspace RAG 重用仍待評審。
+
+Workspace 建立或擴充未核准 Space 前，必須取得可驗證的來源使用核准；核准結果對應目標 Workspace、來源範圍、用途及適用處理條件。只有有效核准才可建立或擴充 Resource Binding。已核准範圍內的 KB／App 選用不重複走來源審批，但仍驗操作、委派、用途及當前來源 ACL；用途或政策範圍改變依政策重驗／重新申請。Pending／Rejected 不擴大原 Scope。審批可引用公司既有核准流程；政策式自動核准、人審角色、期限、狀態機與自助 UI 是待評審落地方案，不新增另一套個人資料 ACL。
+
+資源模型、使用範圍及全流程視圖統一見 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。Placement 與 Binding 的分離為設計原則；Registry／Planner 的選型、實體契約及跨 Workspace RAG 共用維持 [ADR（草案）｜RAG Source-aware Partitioning 與 Retrieval Backend 選型](adr-rag-source-aware-partitioning.md) 的 Proposed。落地分期由 [02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md) 管理。
+
 ## 資源模型與授權上限
 
 | 層級 | 責任 |
@@ -39,7 +47,7 @@ flowchart TD
 
 ## 設計推論（Proposed）
 
-- Workspace 建立或擴充來源時提出申請；建議以申請中的來源識別、用途、申請者、目標 Workspace、審批結果、授權狀態及版本追溯。只有有效核准範圍可 Binding。具體審批者、申請生命週期、是否可在核准前建立空 Workspace、授權粒度及是否允許動態子資源展開待評審。
+- 依 2026-12-02 確認原則，Workspace 建立與新增未核准來源均須取得有效核准。申請者、核准者、申請生命週期、是否可在核准前建立空 Workspace、授權粒度及是否允許動態子資源展開，以及既有公司審批流程整合，仍為落地候選。
 - Platform ingestion / sync 服務必須獲准處理來源，不借用 Workspace 或讀者權限。Workspace Owner 不因管理權或核准 Binding 自動取得 Canonical 正文讀權。平台級 Canonical 更新、回復、刪除等管理操作應獨立授權，不由 Workspace 管理權隱式繼承。
 - Workspace Scope 撤權時先阻斷該區受影響的 KB / App / Wiki / Reference / Agent 取用；其他仍具獨立有效授權的 Workspace 不受影響。撤除 Binding 不直接刪除平台 Canonical；來源全域撤銷或刪除義務則按來源政策處理所有受影響範圍。實際一致性與撤權時效待評審。
 - Workspace 私有投影、含私有資料的處理結果以及其他 Artifact 的共用仍需另案政策與評審；平台共用 Canonical 不意味所有索引、原始檔、Wiki、Embedding 或跨組織資料都可自由重用。
