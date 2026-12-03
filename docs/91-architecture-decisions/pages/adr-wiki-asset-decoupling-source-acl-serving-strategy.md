@@ -22,6 +22,8 @@ KB 是 Workspace 的可重用邏輯資料範圍，不是 Wiki 或 RAG 的實體�
 
 Generation Binding 是此生成關係的候選名稱，是否需要獨立實體、跨 KB 生成流程、同區跨 App 共用的正式交付、跨 Workspace KB／Wiki 分享與重建策略均待評審，列入 [02.2 — Release Roadmap｜版本與交付範圍](../../02-product-definition/pages/02.2-release-roadmap-版本與交付範圍.md) Backlog。既有 User-level／Application-level 共同讀權策略及不採 Publication Grant 的決策不變。整合資源關係見 [03.2 — Workspace 與知識資源綁定](../../03-knowledge-architecture/pages/03.2-workspace-與知識資源綁定.md)。
 
+**2026-12-03 後續提案（尚未取代本決策）。** [ADR（草案）｜雙授權模式、Serving Grant 與 Owner 治理視圖](adr-dual-authorization-serving-grant-owner-governance.md) 評估在 Serving Binding 新增 Application-authorized mode，須公司及來源權責方明確核准獨立 Knowledge Serving Grant；原 Application-level 共同讀權可候選改稱 Common Audience Optimization。正式評審前，本 ADR 的個人來源 ACL／共同讀權與不新增 Publication Grant 規則仍為現行權威。
+
 ## 兩種 Serving Strategy（Confirmed）
 
 | 設計 | User-level（預設） | Application-level（共同讀權） |

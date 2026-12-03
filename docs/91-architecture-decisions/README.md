@@ -25,6 +25,8 @@
 
 ## 決策紀錄
 
+- [ADR（草案）｜雙授權模式、Serving Grant 與 Owner 治理視圖](pages/adr-dual-authorization-serving-grant-owner-governance.md)　Proposed（2026-12-03）。保留現行 User-level／共同讀權，評估具有獨立來源供應核准的 Application-authorized 模式；授權策略位於 Serving Binding，Create 選擇、Activate 重驗、Runtime 執行。Source Space Owner／Workspace Owner 需有使用現況、曝光與回收視圖。未取代現行不新增 Publication Grant 的 Confirmed ADR，交付未排。
+
 - [ADR｜Serving-first 資源綁定與 Derived App Knowledge Scope](pages/adr-serving-first-derived-app-knowledge-scope.md)　Confirmed（2026-12-02）。App 經 typed Wiki／RAG Serving Binding 消費知識；Wiki-only 不必綁 KB，Derived App Scope 只用於治理；保留 Workspace 核准與 Source ACL。取代早期強制 App→KB 的部分，不修改實體選型或交付版次。
 
 - [ADR｜Wiki 資產解耦與 Source ACL Serving Strategy](pages/adr-wiki-asset-decoupling-source-acl-serving-strategy.md)　Confirmed（2026-11-30）。KM Source ACL 為來源讀權權威，User-level 預設，Application-level 只支援共同讀權，不另設 Publication Grant。Wiki 為 Workspace 獨立資產，App 經 Serving Binding 選用，生成優先依 ACL 邊界分區；具體實體與交付另排。

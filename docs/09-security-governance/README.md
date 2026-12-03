@@ -26,6 +26,8 @@
 | 09.4 Agent 執行與撤權 | 平台同步、背景生成、直接操作及代人執行；撤權影響、Temporal 重驗與失效處置。 |
 | 09.5 資產治理與稽核 | Canonical 平台治理、Workspace Wiki 治理、Quality Gate、Human Review、發布、分類、稽核及保留。 |
 
+**2026-12-03 治理擴充提案（Proposed）。** [ADR（草案）｜雙授權模式、Serving Grant 與 Owner 治理視圖](../91-architecture-decisions/pages/adr-dual-authorization-serving-grant-owner-governance.md) 記錄候選 Application-authorized mode 與 Serving Grant、Binding-level 模式選擇及啟用；Source Space Owner 需能治理本來源的跨 Workspace 下游使用、供應受眾及回收，Workspace Owner 則治理本區來源、KB、Wiki、App、Serving Binding 與稽核。詳細四張卡片圖及契約由 [09.5 — 治理權限、稽核與保留](pages/09.5-治理權限稽核與保留.md) §6.1 維護。新模式需公司正式確認，在此之前沿用既有來源 ACL 及不新增 Publication Grant 的規則。
+
 ## 跨章節安全原則與分期
 
 - **資料所有權不等於資料使用權。** Canonical 平台共用；每個 Workspace 各自申請、核准、Binding；Workspace 管理權不授予平台資產修改權。
