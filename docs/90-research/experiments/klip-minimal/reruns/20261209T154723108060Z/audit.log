@@ -1,0 +1,26 @@
+test_boolean_number_identity_is_distinct_at_storage_boundary (__main__.PersistenceAudit.test_boolean_number_identity_is_distinct_at_storage_boundary) ... ok
+test_cached_delivery_rechecks_current_count_and_byte_caps (__main__.PersistenceAudit.test_cached_delivery_rechecks_current_count_and_byte_caps) ... ok
+test_declared_applicability_negatives_clear_prior_context (__main__.PersistenceAudit.test_declared_applicability_negatives_clear_prior_context) ... ok
+test_evaluator_really_executes_negative_checks_and_evidence_is_current (__main__.PersistenceAudit.test_evaluator_really_executes_negative_checks_and_evidence_is_current) ... ok
+test_evidence_identity_rejects_changed_content_and_sql_update (__main__.PersistenceAudit.test_evidence_identity_rejects_changed_content_and_sql_update) ... ok
+test_f1_adopt_rolls_back_assessment_evidence_pointer_and_replay_receipt (__main__.PersistenceAudit.test_f1_adopt_rolls_back_assessment_evidence_pointer_and_replay_receipt) ... ok
+test_f1_ingest_before_commit_rolls_back_revision_and_receipt (__main__.PersistenceAudit.test_f1_ingest_before_commit_rolls_back_revision_and_receipt) ... ok
+test_f2_adopt_reply_loss_replays_same_decision_in_new_process (__main__.PersistenceAudit.test_f2_adopt_reply_loss_replays_same_decision_in_new_process) ... ok
+test_f2_ingest_commit_reply_loss_replays_in_new_process_without_duplicates (__main__.PersistenceAudit.test_f2_ingest_commit_reply_loss_replays_in_new_process_without_duplicates) ... ok
+test_f3_cleared_slot_stays_empty_after_lookup_failure_and_restart (__main__.PersistenceAudit.test_f3_cleared_slot_stays_empty_after_lookup_failure_and_restart) ... ok
+test_injection_receipt_database_error_does_not_restore_old_slot_or_emit_exposure (__main__.PersistenceAudit.test_injection_receipt_database_error_does_not_restore_old_slot_or_emit_exposure) ... ok
+test_new_process_preserves_identity_adoption_receipt_and_source_withdrawal (__main__.PersistenceAudit.test_new_process_preserves_identity_adoption_receipt_and_source_withdrawal) ... ok
+test_same_instance_runtime_boundary_prevents_refresh_between_clear_and_tool (__main__.PersistenceAudit.test_same_instance_runtime_boundary_prevents_refresh_between_clear_and_tool) ... ok
+test_same_profile_lineages_coexist_and_revising_one_preserves_the_other (__main__.PersistenceAudit.test_same_profile_lineages_coexist_and_revising_one_preserves_the_other) ... ok
+test_scoped_reviewer_cannot_retract_other_target_or_global_source (__main__.PersistenceAudit.test_scoped_reviewer_cannot_retract_other_target_or_global_source) ... ok
+test_two_independent_sqlite_connections_have_one_cas_winner (__main__.PersistenceAudit.test_two_independent_sqlite_connections_have_one_cas_winner) ... ok
+test_unauthorized_runtime_cannot_clear_another_owners_context (__main__.PersistenceAudit.test_unauthorized_runtime_cannot_clear_another_owners_context) ... ok
+test_unsupported_artifacts_required_extensions_and_modes_are_not_stripped (__main__.PersistenceAudit.test_unsupported_artifacts_required_extensions_and_modes_are_not_stripped) ... ok
+test_whole_lesson_fixed_count_and_utf8_byte_caps (__main__.PersistenceAudit.test_whole_lesson_fixed_count_and_utf8_byte_caps) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.706s
+
+OK
+
+{"tests_run": 19, "successful": true, "stable_snapshot_during_run": true}

@@ -1,0 +1,33 @@
+digraph LessonsFlow {
+  graph [rankdir=TB, bgcolor="#F6F8FC", pad=0.42, nodesep=0.40, ranksep=0.62, splines=polyline, fontname="Noto Sans CJK TC", labelloc=t, label="Lessons 產生到消費：完整交接與當前權威\n本地資料鏈已串接；真實模型、Agent 框架、PDP 與持久 DB 待整合", fontsize=20, fontcolor="#17304F"];
+  node [shape=box, style="rounded,filled", color="#CBD5E1", fillcolor="white", fontname="Noto Sans CJK TC", fontsize=14, fontcolor="#17304F", margin="0.22,0.15"];
+  edge [color="#7F94AC", arrowsize=0.7, fontname="Noto Sans CJK TC", fontsize=10, fontcolor="#4A617D"];
+  capture [group=a, label="1 來源快照\n固定 run／evidence／讀取範圍", fillcolor="#E5EEFC"];
+  producer [group=b, label="2 Producer\n0..N 候選與產物／報告引用", fillcolor="#E5EEFC"];
+  registry [group=c, label="3 Ingress → Registry\n原子接收同一 exact revision", fillcolor="#E5EEFC"];
+  review [group=a, label="4 獨立評估／採用\n精確 target 與 environment", fillcolor="#E3F3EB"];
+  authority [group=c, label="5 當前供應權威\n有效評估＋ServingSlot＋授權", fillcolor="#E3F3EB", penwidth=2, color="#5B9E81"];
+  invalid [group=b, label="撤回／修訂／反證\n先阻擋，再更新索引", fillcolor="#FFF0E6", color="#D7A27B"];
+  discovery [group=a, label="6 候選查找\n索引只提供候選 IDs", fillcolor="#ECE8FB"];
+  composer [group=b, label="7 Context Composer\n適用性／衝突／整條 budget", fillcolor="#ECE8FB"];
+  runtime [group=c, label="8 Runtime consume\n清舊 slot → 重驗 → 提交 input", fillcolor="#ECE8FB", penwidth=2, color="#9981C4"];
+  tool [group=b, label="9 工具執行\n執行權獨立核對", fillcolor="#EFF3F7"];
+  usage [group=c, label="10 Usage／TaskOutcome\n綁實際 receipt；保留零 lesson 結果", fillcolor="#EFF3F7"];
+  {rank=same; capture; producer; registry}
+  {rank=same; review; authority; invalid}
+  {rank=same; discovery; composer; runtime}
+  {rank=same; tool; usage}
+  capture -> review -> discovery [style=invis, weight=100];
+  producer -> invalid -> composer -> tool [style=invis, weight=100];
+  registry -> authority -> runtime -> usage [style=invis, weight=100];
+  capture -> producer -> registry;
+  registry -> review;
+  review -> authority;
+  invalid -> authority;
+  authority -> discovery;
+  discovery -> composer -> runtime;
+  authority -> runtime [label="consume 再查目前狀態", color="#5B9E81"];
+  runtime -> tool -> usage;
+  runtime -> usage [label="實際 input 後才記 exposed"];
+  usage -> review [style=dashed, label="後續評估", constraint=false];
+}

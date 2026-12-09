@@ -1,0 +1,15 @@
+{
+  "subject": "service.py",
+  "source_sha256": "17d92f828c75972d47f5604e92ea52097af068845d3bcb697e6a595e9b0dab66",
+  "historical": false,
+  "scope": "two runtime calls sharing one LessonsService instance and one run",
+  "refresh_entered_before_paused_tool_resumed": false,
+  "refresh_completed_before_paused_tool_resumed": false,
+  "slot_nonempty_before_paused_tool_resumed": false,
+  "tool_injection_id": null,
+  "refresh_status": "injected",
+  "counterexample_observed": false,
+  "errors": [],
+  "expectation_met": true,
+  "limitations": "No multi-instance/process runtime lease; 0.5s scheduling observation is a local regression fixture."
+}

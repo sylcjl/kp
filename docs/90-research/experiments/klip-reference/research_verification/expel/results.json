@@ -1,0 +1,82 @@
+{
+  "repository": "LeapLabTHU/ExpeL",
+  "commit": "e41ec9a24823e7b560c561ab191441b56d9bcefc",
+  "source_blobs_verified": 4,
+  "python": "3.12.16",
+  "repeat_count": 5,
+  "cases_per_repeat": 9,
+  "all_behavior_checks_matched": true,
+  "all_repeats_identical": true,
+  "method": "Unchanged original pure functions selected by AST; synthetic rule operations; no network or credentials.",
+  "limitations": "No original agent/task benchmark run. Counters represent operation history, not causal task efficacy.",
+  "cases": [
+    {
+      "case": "counter_based_removal",
+      "observed": {
+        "add": 2,
+        "agree_after_add": 3,
+        "remove_after_add": 1,
+        "second_remove": "absent"
+      }
+    },
+    {
+      "case": "capacity_changes_remove_strength",
+      "observed": "count 2 survives one ordinary REMOVE but is deleted with list_full=True."
+    },
+    {
+      "case": "substring_dedup_discards_extension",
+      "observed": "ADD containing existing text plus an additional condition is ignored."
+    },
+    {
+      "case": "same_batch_duplicate_adds",
+      "observed": "Two identical ADDs in one empty-base batch both survive."
+    },
+    {
+      "case": "agree_retry_not_idempotent",
+      "observed": "Repeated identical AGREE moves count 2 → 4."
+    },
+    {
+      "case": "zero_edit_index_changes_last_rule",
+      "observed": "EDIT 0 reaches Python index −1 and rewrites the last rule."
+    },
+    {
+      "case": "sequential_add_order_changes_rule_set",
+      "observed": [
+        [
+          [
+            "Use parameterized SQL.",
+            2
+          ]
+        ],
+        [
+          [
+            "Use parameterized SQL. Also enforce tenant scope.",
+            2
+          ],
+          [
+            "Use parameterized SQL.",
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "case": "parser_requires_terminal_period",
+      "observed": "A standalone incomplete sentence is omitted."
+    },
+    {
+      "case": "parser_cross_line_operation_misattribution",
+      "observed": [
+        [
+          "ADD",
+          "Use parameterized SQL."
+        ],
+        [
+          "ADD",
+          "Use parameterized SQL."
+        ]
+      ],
+      "note": "The optional prefix regex includes whitespace; the incomplete ADD line absorbs the following AGREE label."
+    }
+  ]
+}

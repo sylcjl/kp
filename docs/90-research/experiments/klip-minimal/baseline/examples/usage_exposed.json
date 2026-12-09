@@ -1,0 +1,22 @@
+{
+  "protocol_version": "0.1",
+  "type": "UsageEvent",
+  "event_id": "urn:example:event:exposed:202",
+  "source": "urn:example:runtime:a",
+  "occurred_at": "2026-12-09T10:00:00Z",
+  "run_id": "urn:example:run:202",
+  "target": {
+    "workspace_id": "urn:example:workspace:shared",
+    "project_id": "urn:example:project:a",
+    "app_id": "urn:example:app:a"
+  },
+  "stage": "exposed",
+  "selection_set_id": "urn:example:packet:202",
+  "observation_basis": "Synthetic adapter confirms it injected the complete returned text.",
+  "lesson_refs": [
+    {
+      "revision_id": "urn:example:lesson:inspect-contract:rev:1",
+      "binding_id": "urn:example:binding:a"
+    }
+  ]
+}

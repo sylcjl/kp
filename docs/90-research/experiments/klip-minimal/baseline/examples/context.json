@@ -1,0 +1,21 @@
+{
+  "profile": "urn:kp:context-profile:structured-query:1",
+  "target": {
+    "workspace_id": "urn:example:workspace:shared",
+    "project_id": "urn:example:project:a",
+    "app_id": "urn:example:app:a"
+  },
+  "environment": {
+    "model": "mock-model-1",
+    "tool_contract": "structured-query-1"
+  },
+  "attributes": {
+    "task.family": "structured_data_query",
+    "schema.contract_status": "stale",
+    "schema.contract_mode": "dynamic"
+  },
+  "capabilities": [
+    "urn:kp:capability:inspect-contract:1"
+  ],
+  "capabilities_complete": true
+}

@@ -1,0 +1,424 @@
+{
+  "report_date": "2026-12-09",
+  "scope": "In-process ASGI contract demonstration only",
+  "source_run_id": "urn:demo:source-run:1",
+  "consumer_run_id": "urn:demo:run:1",
+  "revision_id": "urn:demo:revision:1",
+  "same_admitted_revision_reached_runtime": true,
+  "source_and_consumer_runs_differ": true,
+  "issued_packet": {
+    "protocol_version": "0.1",
+    "type": "LessonContextPacket",
+    "packet_id": "urn:demo:packet:2",
+    "target": {
+      "workspace_id": "urn:demo:workspace:1",
+      "project_id": "urn:demo:project:1",
+      "app_id": "urn:demo:app:1"
+    },
+    "run_id": "urn:demo:run:1",
+    "consumer_mode": "executor_guidance",
+    "trigger": "before_tool",
+    "recipe_version": "demo-advisory-slot-1",
+    "created_at": "2026-12-09T12:00:00+00:00",
+    "expires_at": "2026-12-09T12:01:00+00:00",
+    "context_fingerprint": "sha256:7e6d55f346355049158c449e841519239006ebddea1c877dadbd9c2273ce82c7",
+    "permission_epoch": "demo-epoch-1",
+    "tokenizer_version": "mock-whitespace-NOT-model-tokens",
+    "token_budget": 10000,
+    "tokens_used": 162,
+    "items": [
+      {
+        "revision_id": "urn:demo:revision:1",
+        "binding_id": "urn:demo:binding:1",
+        "binding_generation": 1,
+        "rendered": "{\n  \"revision_id\": \"urn:demo:revision:1\",\n  \"binding_id\": \"urn:demo:binding:1\",\n  \"binding_generation\": 1,\n  \"consumer_mode\": \"executor_guidance\",\n  \"trigger\": \"before_tool\",\n  \"title\": \"Inspect a stale query contract\",\n  \"content_language\": \"en\",\n  \"statement\": \"A stale field query failed in the local trace.\",\n  \"recommendation\": \"If the dynamic contract is stale, inspect it before querying; the observed current field was net_total.\",\n  \"applicability\": {\n    \"profile\": \"urn:kp:context-profile:structured-query:1\",\n    \"requires\": [\n      {\n        \"field\": \"task.family\",\n        \"op\": \"eq\",\n        \"value\": \"structured_data_query\"\n      },\n      {\n        \"field\": \"schema.contract_status\",\n        \"op\": \"eq\",\n        \"value\": \"stale\"\n      }\n    ],\n    \"excludes\": [\n      {\n        \"field\": \"schema.contract_mode\",\n        \"op\": \"eq\",\n        \"value\": \"pinned\"\n      }\n    ],\n    \"required_capabilities\": [\n      \"urn:kp:capability:inspect-contract:1\"\n    ]\n  },\n  \"limitations\": [\n    \"Single toy trace; no general task improvement is established.\",\n    \"Never override a pinned contract.\"\n  ],\n  \"dependencies\": [\n    {\n      \"id\": \"urn:demo:tool:query\",\n      \"version\": \"1\",\n      \"purpose\": \"validity\"\n    }\n  ],\n  \"consumption\": {\n    \"modes\": [\n      \"executor_guidance\"\n    ],\n    \"triggers\": [\n      \"before_tool\"\n    ]\n  },\n  \"targets\": [\n    \"tool\",\n    \"knowledge\"\n  ],\n  \"origin\": {\n    \"producer_id\": \"urn:demo:producer:template\",\n    \"run_id\": \"urn:demo:source-run:1\",\n    \"task_id\": \"urn:demo:source-task:1\",\n    \"project_id\": \"urn:demo:project:1\",\n    \"method\": {\n      \"name\": \"scripted-contract-recovery-demo\",\n      \"version\": \"1\"\n    }\n  },\n  \"source_refs\": [\n    \"urn:demo:source:tiny-query\"\n  ],\n  \"evidence_refs\": [\n    \"urn:demo:evidence:trace:1\"\n  ],\n  \"policy_ref\": \"urn:demo:policy:derived-use\",\n  \"required_extensions\": [],\n  \"extensions\": {}\n}",
+        "tokens": 162
+      }
+    ],
+    "omissions": []
+  },
+  "actual_runtime_receipt": {
+    "principal": "runtime",
+    "run_id": "urn:demo:run:1",
+    "packet_id": "urn:demo:packet:2",
+    "lesson_refs": [
+      {
+        "revision_id": "urn:demo:revision:1",
+        "binding_id": "urn:demo:binding:1"
+      }
+    ],
+    "step": 0,
+    "target": {
+      "workspace_id": "urn:demo:workspace:1",
+      "project_id": "urn:demo:project:1",
+      "app_id": "urn:demo:app:1"
+    },
+    "slot_sha256": "f7ae6ff492f727aecf4a4c1d8f781ac273f6a37f729c2a750c9ac936d3b2c842",
+    "context_fingerprint": "sha256:7e6d55f346355049158c449e841519239006ebddea1c877dadbd9c2273ce82c7",
+    "binding_generations": {
+      "urn:demo:binding:1": 1
+    }
+  },
+  "steps": [
+    {
+      "stage": "capture_and_produce",
+      "principal": "producer",
+      "path": "/demo/runs",
+      "http_status": 200,
+      "response": {
+        "run_id": "urn:demo:run:1",
+        "source_run_id": "urn:demo:source-run:1",
+        "evidence_id": "urn:demo:evidence:trace:1",
+        "trace": [
+          {
+            "action": "query",
+            "field": "invoice_total",
+            "status": "failure",
+            "error": "'invoice_total'"
+          },
+          {
+            "action": "inspect",
+            "status": "success",
+            "fields": [
+              "net_total"
+            ]
+          },
+          {
+            "action": "query",
+            "field": "net_total",
+            "status": "success",
+            "value": 100
+          }
+        ],
+        "submission": {
+          "submission_version": "0.1",
+          "type": "ProducerSubmission",
+          "submission_id": "urn:demo:submission:1",
+          "adapter": {
+            "id": "urn:demo:adapter:trace-reflection",
+            "version": "1"
+          },
+          "producer_run": {
+            "run_id": "urn:demo:source-run:1",
+            "attempt_id": "urn:demo:source-run:1:attempt:1",
+            "method": {
+              "name": "scripted-contract-recovery-demo",
+              "version": "1"
+            },
+            "input_manifest_ref": {
+              "id": "urn:demo:evidence:trace:1",
+              "version": "1"
+            }
+          },
+          "batch_sequence": 0,
+          "final": true,
+          "outputs": [
+            {
+              "output_id": "urn:demo:output:1",
+              "kind": "lesson",
+              "intent": "create",
+              "record": {
+                "protocol_version": "0.1",
+                "type": "LessonRevision",
+                "lesson_id": "urn:demo:lesson:inspect-contract",
+                "revision_id": "urn:demo:revision:1",
+                "created_at": "2026-12-09T12:00:00+00:00",
+                "title": "Inspect a stale query contract",
+                "content_language": "en",
+                "kind": "procedure",
+                "statement": "A stale field query failed in the local trace.",
+                "recommendation": "If the dynamic contract is stale, inspect it before querying; the observed current field was net_total.",
+                "limitations": [
+                  "Single toy trace; no general task improvement is established.",
+                  "Never override a pinned contract."
+                ],
+                "targets": [
+                  "tool",
+                  "knowledge"
+                ],
+                "consumption": {
+                  "modes": [
+                    "executor_guidance"
+                  ],
+                  "triggers": [
+                    "before_tool"
+                  ]
+                },
+                "origin": {
+                  "producer_id": "urn:demo:producer:template",
+                  "run_id": "urn:demo:source-run:1",
+                  "task_id": "urn:demo:source-task:1",
+                  "project_id": "urn:demo:project:1",
+                  "method": {
+                    "name": "scripted-contract-recovery-demo",
+                    "version": "1"
+                  }
+                },
+                "applicability": {
+                  "profile": "urn:kp:context-profile:structured-query:1",
+                  "requires": [
+                    {
+                      "field": "task.family",
+                      "op": "eq",
+                      "value": "structured_data_query"
+                    },
+                    {
+                      "field": "schema.contract_status",
+                      "op": "eq",
+                      "value": "stale"
+                    }
+                  ],
+                  "excludes": [
+                    {
+                      "field": "schema.contract_mode",
+                      "op": "eq",
+                      "value": "pinned"
+                    }
+                  ],
+                  "required_capabilities": [
+                    "urn:kp:capability:inspect-contract:1"
+                  ]
+                },
+                "dependencies": [
+                  {
+                    "id": "urn:demo:tool:query",
+                    "version": "1",
+                    "purpose": "validity"
+                  }
+                ],
+                "source_refs": [
+                  "urn:demo:source:tiny-query"
+                ],
+                "evidence_refs": [
+                  "urn:demo:evidence:trace:1"
+                ],
+                "policy_ref": "urn:demo:policy:derived-use",
+                "required_extensions": [],
+                "extensions": {}
+              },
+              "artifact_refs": [],
+              "evidence_refs": [
+                {
+                  "id": "urn:demo:evidence:trace:1",
+                  "version": "1"
+                }
+              ]
+            }
+          ],
+          "reported_results": []
+        }
+      }
+    },
+    {
+      "stage": "admit_into_canonical_registry",
+      "principal": "producer",
+      "path": "/producer/submissions",
+      "http_status": 200,
+      "response": {
+        "receipt_id": "urn:uuid:bbd6f093-daf9-4fe1-bb89-8747dfdde7ff",
+        "submission_id": "urn:demo:submission:1",
+        "received_at": "2026-12-09T12:00:00+00:00",
+        "payload_sha256": "7893ccbcd63977f9b4f41eda877940739e12377245aa151ede5c749e0e534816",
+        "workspace_id": "urn:demo:workspace:1",
+        "target": {
+          "workspace_id": "urn:demo:workspace:1",
+          "project_id": "urn:demo:project:1",
+          "app_id": "urn:demo:app:1"
+        },
+        "policy_ref": "urn:demo:policy:derived-use",
+        "publisher_id": "urn:demo:principal:producer",
+        "producer_id": "urn:demo:producer:template",
+        "outputs": [
+          {
+            "output_id": "urn:demo:output:1",
+            "kind": "lesson",
+            "revision_id": "urn:demo:revision:1",
+            "admission": "candidate_only"
+          }
+        ],
+        "lesson_count": 1,
+        "artifact_count": 0,
+        "outcome": "candidates_admitted",
+        "replayed": false
+      }
+    },
+    {
+      "stage": "candidate_not_servable",
+      "principal": "runtime",
+      "path": "/runtime/urn:demo:run:1/refresh",
+      "http_status": 200,
+      "response": {
+        "status": "empty",
+        "packet_id": "urn:demo:packet:1",
+        "injection_id": null,
+        "revision_ids": [],
+        "slot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "stage": "independent_demo_review_and_slot",
+      "principal": "reviewer",
+      "path": "/review/adopt/urn:demo:revision:1",
+      "http_status": 200,
+      "response": {
+        "binding": {
+          "protocol_version": "0.1",
+          "type": "AdoptionBinding",
+          "binding_id": "urn:demo:binding:1",
+          "revision_id": "urn:demo:revision:1",
+          "target": {
+            "workspace_id": "urn:demo:workspace:1",
+            "project_id": "urn:demo:project:1",
+            "app_id": "urn:demo:app:1"
+          },
+          "environment": {
+            "model": "scripted-runtime-v1",
+            "tool_contract": "tiny-schema-v1"
+          },
+          "generation": 1,
+          "decision": "approved",
+          "serving_state": "active",
+          "assessment_refs": [
+            "urn:demo:assessment:1"
+          ],
+          "policy_ref": "urn:demo:policy:derived-use"
+        },
+        "assessment": {
+          "protocol_version": "0.1",
+          "type": "Assessment",
+          "assessment_id": "urn:demo:assessment:1",
+          "revision_id": "urn:demo:revision:1",
+          "created_at": "2026-12-09T12:00:00+00:00",
+          "assessor_id": "urn:demo:assessor:template-check",
+          "assessor_version": "1",
+          "kind": "deterministic_test",
+          "basis": "observational",
+          "result": "supports",
+          "target": {
+            "workspace_id": "urn:demo:workspace:1",
+            "project_id": "urn:demo:project:1",
+            "app_id": "urn:demo:app:1"
+          },
+          "environment": {
+            "model": "scripted-runtime-v1",
+            "tool_contract": "tiny-schema-v1"
+          },
+          "evidence_refs": [
+            "urn:demo:evidence:trace:1"
+          ],
+          "metrics": [
+            {
+              "name": "template_contract_checks",
+              "value": 3,
+              "unit": "checks"
+            }
+          ]
+        },
+        "slot": {
+          "binding_id": "urn:demo:binding:1",
+          "revision_id": "urn:demo:revision:1",
+          "generation": 1
+        }
+      }
+    },
+    {
+      "stage": "compose_consume_commit_runtime_slot",
+      "principal": "runtime",
+      "path": "/runtime/urn:demo:run:1/refresh",
+      "http_status": 200,
+      "response": {
+        "status": "injected",
+        "packet_id": "urn:demo:packet:2",
+        "injection_id": "urn:demo:injection:1",
+        "revision_ids": [
+          "urn:demo:revision:1"
+        ],
+        "slot_sha256": "f7ae6ff492f727aecf4a4c1d8f781ac273f6a37f729c2a750c9ac936d3b2c842"
+      }
+    },
+    {
+      "stage": "scripted_tool_boundary_revalidation",
+      "principal": "runtime",
+      "path": "/runtime/urn:demo:run:1/tool",
+      "http_status": 200,
+      "response": {
+        "evidence_ref": "urn:demo:task-outcome:1",
+        "type": "TaskOutcome",
+        "run_id": "urn:demo:run:1",
+        "principal": "runtime",
+        "action": "query",
+        "guidance_status": "revalidated",
+        "injection_id": "urn:demo:injection:2",
+        "packet_id": "urn:demo:packet:2",
+        "step": 0,
+        "result": "success",
+        "value": 100
+      }
+    },
+    {
+      "stage": "receipt_bound_outcome",
+      "principal": "runtime",
+      "path": "/runtime/usage",
+      "http_status": 200,
+      "response": {
+        "inserted": true
+      }
+    },
+    {
+      "stage": "idempotent_outcome_replay",
+      "principal": "runtime",
+      "path": "/runtime/usage",
+      "http_status": 200,
+      "response": {
+        "inserted": false
+      }
+    },
+    {
+      "stage": "retract_supporting_assessment",
+      "principal": "reviewer",
+      "path": "/review/retract",
+      "http_status": 200,
+      "response": {
+        "retracted": "urn:demo:assessment:1"
+      }
+    },
+    {
+      "stage": "cached_packet_blocked",
+      "principal": "runtime",
+      "path": "/runtime/urn:demo:run:1/consume/urn:demo:packet:2",
+      "http_status": 409,
+      "response": {
+        "detail": "Current lesson authorization or eligibility failed"
+      }
+    },
+    {
+      "stage": "authorized_baseline_with_no_lesson_association",
+      "principal": "runtime",
+      "path": "/runtime/urn:demo:run:1/tool",
+      "http_status": 200,
+      "response": {
+        "evidence_ref": "urn:demo:task-outcome:2",
+        "type": "TaskOutcome",
+        "run_id": "urn:demo:run:1",
+        "principal": "runtime",
+        "action": "inspect",
+        "guidance_status": "baseline_no_packet",
+        "injection_id": null,
+        "packet_id": null,
+        "step": 0,
+        "result": "success",
+        "value": [
+          "net_total"
+        ]
+      }
+    }
+  ],
+  "final_advisory_slot_empty": true,
+  "model_calls": 0,
+  "external_service_calls": 0,
+  "limits": [
+    "Mock principals, memory state, fixed time, mock whitespace tokenizer.",
+    "Scripted actions do not interpret lesson language; tool result is not a business-task efficacy measure.",
+    "No actual LangGraph/ADK/PDP/DB integration or causal benefit measurement."
+  ]
+}

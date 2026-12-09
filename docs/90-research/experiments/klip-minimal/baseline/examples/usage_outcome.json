@@ -1,0 +1,29 @@
+{
+  "protocol_version": "0.1",
+  "type": "UsageEvent",
+  "event_id": "urn:example:event:1",
+  "source": "urn:example:runtime:a",
+  "occurred_at": "2026-12-09T10:00:00Z",
+  "run_id": "urn:example:run:202",
+  "target": {
+    "workspace_id": "urn:example:workspace:shared",
+    "project_id": "urn:example:project:a",
+    "app_id": "urn:example:app:a"
+  },
+  "stage": "outcome",
+  "selection_set_id": "urn:example:selection:202",
+  "observation_basis": "Synthetic test harness observed the final result; no per-lesson attribution.",
+  "lesson_refs": [
+    {
+      "revision_id": "urn:example:lesson:inspect-contract:rev:1",
+      "binding_id": "urn:example:binding:a"
+    }
+  ],
+  "outcome": {
+    "scope": "bundle",
+    "result": "success",
+    "evidence_refs": [
+      "urn:example:evidence:202"
+    ]
+  }
+}

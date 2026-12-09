@@ -1,0 +1,24 @@
+{
+  "target": {
+    "workspace_id": "urn:example:workspace:shared",
+    "project_id": "urn:example:project:a",
+    "app_id": "urn:example:app:a"
+  },
+  "environment": {
+    "model": "mock-model-1",
+    "tool_contract": "structured-query-1"
+  },
+  "task": {
+    "category": "structured_data_query"
+  },
+  "data_contract": {
+    "status": "stale",
+    "mode": "dynamic"
+  },
+  "tools": {
+    "capability_ids": [
+      "urn:kp:capability:inspect-contract:1"
+    ],
+    "inventory_complete": true
+  }
+}

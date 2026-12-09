@@ -1,0 +1,56 @@
+{
+  "repository": "ace-agent/ace",
+  "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+  "license": "Apache-2.0",
+  "retrieved_on": "2026-12-09",
+  "sources": [
+    {
+      "path": "ace/core/bulletpoint_analyzer.py",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "1cd88b4b4647c85c5edfad16edef464421328426",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/ace/core/bulletpoint_analyzer.py"
+    },
+    {
+      "path": "ace/core/curator.py",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "fcadcfbce1c9190bda7caa24d8250baa93902320",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/ace/core/curator.py"
+    },
+    {
+      "path": "ace/core/reflector.py",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "134ea4c318a297550e07be6174f7169a26e7926f",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/ace/core/reflector.py"
+    },
+    {
+      "path": "ace/prompts/curator.py",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "11c53a37f5db6c395f7ab26e78b69cbed7fe30d3",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/ace/prompts/curator.py"
+    },
+    {
+      "path": "LICENSE.txt",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/LICENSE.txt"
+    },
+    {
+      "path": "README.md",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "c9bf961d38f19f41cd880d450fe784a5d5b66303",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/README.md"
+    },
+    {
+      "path": "playbook_utils.py",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "a457ba967c02986a741a5fb7fc4910b1b472a42c",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/playbook_utils.py"
+    },
+    {
+      "path": "utils.py",
+      "commit": "82709de050e1db6e6ef2f07bcb0393560b94992a",
+      "git_blob_sha": "d07a4e72fb955d44db36c9c0de96b6c5484582a9",
+      "url": "https://github.com/ace-agent/ace/blob/82709de050e1db6e6ef2f07bcb0393560b94992a/utils.py"
+    }
+  ]
+}

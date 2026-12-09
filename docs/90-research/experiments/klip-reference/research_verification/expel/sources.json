@@ -1,0 +1,32 @@
+{
+  "repository": "LeapLabTHU/ExpeL",
+  "commit": "e41ec9a24823e7b560c561ab191441b56d9bcefc",
+  "license": "Apache-2.0",
+  "retrieved_on": "2026-12-09",
+  "sources": [
+    {
+      "path": "README.md",
+      "commit": "e41ec9a24823e7b560c561ab191441b56d9bcefc",
+      "git_blob_sha": "1ab70642eba9fdae44bf8280c50ea1f5ac68d55b",
+      "url": "https://github.com/LeapLabTHU/ExpeL/blob/e41ec9a24823e7b560c561ab191441b56d9bcefc/README.md"
+    },
+    {
+      "path": "LICENSE",
+      "commit": "e41ec9a24823e7b560c561ab191441b56d9bcefc",
+      "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "url": "https://github.com/LeapLabTHU/ExpeL/blob/e41ec9a24823e7b560c561ab191441b56d9bcefc/LICENSE"
+    },
+    {
+      "path": "agent/expel.py",
+      "commit": "e41ec9a24823e7b560c561ab191441b56d9bcefc",
+      "git_blob_sha": "c9f9f59ff0cef115ee372664b0de6b7ad61dd59f",
+      "url": "https://github.com/LeapLabTHU/ExpeL/blob/e41ec9a24823e7b560c561ab191441b56d9bcefc/agent/expel.py"
+    },
+    {
+      "path": "insight_extraction.py",
+      "commit": "e41ec9a24823e7b560c561ab191441b56d9bcefc",
+      "git_blob_sha": "7d8fe5af4ffc06b9d772fe6575685393cebcd81c",
+      "url": "https://github.com/LeapLabTHU/ExpeL/blob/e41ec9a24823e7b560c561ab191441b56d9bcefc/insight_extraction.py"
+    }
+  ]
+}

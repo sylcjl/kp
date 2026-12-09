@@ -1,0 +1,47 @@
+{
+  "repository": "GoogleCloudPlatform/knowledge-compiler",
+  "commit": "ed9b6f137893aa6dbca294ed374799a4289f5bca",
+  "source_role": "GoogleCloudPlatform organization implementation; NOT established as WikiSkill paper authors' experimental repository",
+  "license": "Apache-2.0",
+  "retrieved_on": "2026-12-09",
+  "paper": "https://arxiv.org/html/2608.27454v1",
+  "sources": [
+    {
+      "path": "skills/wikiskill/scripts/analyze_trace.py",
+      "git_blob_sha": "24ba02f0067702c3c6e4fd34e4b20a9bbde2c166",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/ed9b6f137893aa6dbca294ed374799a4289f5bca/skills/wikiskill/scripts/analyze_trace.py"
+    },
+    {
+      "path": "scripts/wikiskill_eval.py",
+      "git_blob_sha": "7b86b98f5bcb7442c190751d28af58c8dc597fe2",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/ed9b6f137893aa6dbca294ed374799a4289f5bca/scripts/wikiskill_eval.py"
+    },
+    {
+      "path": "scripts/okf.py",
+      "git_blob_sha": "834f692272ac306b063a661baef0b85b479bd420",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/ed9b6f137893aa6dbca294ed374799a4289f5bca/scripts/okf.py"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/ed9b6f137893aa6dbca294ed374799a4289f5bca/LICENSE"
+    }
+  ],
+  "inspected_documents_not_redistributed": [
+    {
+      "path": "skills/wikiskill/SKILL.md",
+      "git_blob_sha": "ce59a9af7029a0fd15dbc1ecb9fd27a9c54ff4e4",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/ed9b6f137893aa6dbca294ed374799a4289f5bca/skills/wikiskill/SKILL.md"
+    },
+    {
+      "path": "skills/wikiskill/references/rollback_protocol.md",
+      "git_blob_sha": "b71d63b5326c087f4bc46d2015eb0d57ba36dc96",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/ed9b6f137893aa6dbca294ed374799a4289f5bca/skills/wikiskill/references/rollback_protocol.md"
+    },
+    {
+      "path": "docs/wikiskill_framework.md",
+      "git_blob_sha": "babf3afbbe6e5d17d939ffd9d51d0a04fb8c5329",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/ed9b6f137893aa6dbca294ed374799a4289f5bca/docs/wikiskill_framework.md"
+    }
+  ]
+}

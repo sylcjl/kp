@@ -1,0 +1,35 @@
+{
+  "source_sha256": "32a1025ede1eed241ad1e077cfda9e5dd3bb8935e4473b9e90a1cc7c519475cc",
+  "scope": "Same service instance, controlled two-thread interleaving at real clear/work boundary; no model call.",
+  "reproduced": true,
+  "tool_observation": {
+    "evidence_ref": "urn:minimal:tool-outcome:b52ce8dcb1aa43aab3a6ae0aea763423",
+    "actor": "runtime",
+    "run_id": "urn:minimal:run:c6c2d104978849c1be7d78d471559d2a",
+    "step": 0,
+    "step_id": "urn:minimal:run:c6c2d104978849c1be7d78d471559d2a:step:0",
+    "target": {
+      "app_id": "urn:demo:app:1",
+      "project_id": "urn:demo:project:1",
+      "workspace_id": "urn:demo:workspace:1"
+    },
+    "action": "inspect",
+    "field_name": null,
+    "result": {
+      "status": "success",
+      "fields": [
+        "net_total"
+      ]
+    },
+    "injection_id": null,
+    "packet_id": null
+  },
+  "concurrent_refresh": {
+    "status": "injected",
+    "packet_id": "urn:minimal:delivery:3e62e8befda141feb21367ff40790171",
+    "injection_id": "urn:minimal:injection:b0f501198fe345dcb39b3099cd0ebb60"
+  },
+  "final_slot_nonempty": true,
+  "final_slot_injection_id": "urn:minimal:injection:b0f501198fe345dcb39b3099cd0ebb60",
+  "limitation": "This is a discovered failure on the prior 600-line implementation, not included as PASS in audit_results."
+}

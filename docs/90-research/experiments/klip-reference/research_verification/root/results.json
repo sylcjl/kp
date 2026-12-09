@@ -1,0 +1,13 @@
+{
+  "kind": "isolated_upstream_mechanism_tests",
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "random_seed_range": "0..99 for three property checks",
+  "limitations": [
+    "No model calls, training or paper benchmark reproduced",
+    "ReasoningBank screening is stubbed; only select_memory is executed",
+    "No per-lesson causal-effect claim"
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "evaluated_at_utc": "2026-12-09T15:47:25.130362+00:00",
+  "purpose": "Same service-level scenarios, not a maintenance-cost or model-quality benchmark.",
+  "model_calls": 0,
+  "native_frameworks": 0,
+  "total": 38,
+  "failures": 0,
+  "errors": 0,
+  "results": [
+    {
+      "variant": "A_full_reference",
+      "test": "test_assessment_invalidation_checked_at_tool_boundary",
+      "gates": [
+        "G05",
+        "G10",
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.012354,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_baseline_observation_cannot_be_attributed_to_later_guidance",
+      "gates": [
+        "G12",
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.013851,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_candidate_hidden_then_exact_revision_committed",
+      "gates": [
+        "G03",
+        "G10",
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.010181,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_cas_rejection_has_no_partial_review_and_old_delivery_expires",
+      "gates": [
+        "G06",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.022889,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_dependency_drift_blocks_cached_and_new_context",
+      "gates": [
+        "G07",
+        "G08",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.013535,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_evidence_invalidation_blocks_existing_delivery",
+      "gates": [
+        "G07",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.011084,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_failed_observation_cannot_be_reported_as_success",
+      "gates": [
+        "G12"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.013825,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_forged_usage_subjects_are_rejected",
+      "gates": [
+        "G04",
+        "G11",
+        "G12"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.018127,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_guidance_does_not_grant_tool_permission",
+      "gates": [
+        "G10",
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.010503,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_historical_outcome_after_revoke_is_stable_without_reactivation",
+      "gates": [
+        "G13"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.018823,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_lookup_failure_does_not_restore_old_slot",
+      "gates": [
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.014335,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_other_runtime_cannot_consume_or_clear_owned_slot",
+      "gates": [
+        "G04",
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.010764,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_previous_injection_observation_cannot_be_reassigned",
+      "gates": [
+        "G11",
+        "G12"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.035613,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_producer_and_runtime_cannot_adopt_or_retract",
+      "gates": [
+        "G04"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.003419,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_same_owner_different_run_cannot_consume_delivery",
+      "gates": [
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.01425,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_source_retraction_blocks_cached_and_new_context",
+      "gates": [
+        "G07",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.014258,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_step_change_requires_fresh_context",
+      "gates": [
+        "G10",
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.014853,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_submission_replay_is_stable_and_changed_content_conflicts",
+      "gates": [
+        "G01",
+        "G13"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.005809,
+      "error": null
+    },
+    {
+      "variant": "A_full_reference",
+      "test": "test_zero_lesson_observation_is_retained_without_usage_event",
+      "gates": [
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.0038,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_assessment_invalidation_checked_at_tool_boundary",
+      "gates": [
+        "G05",
+        "G10",
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.029692,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_baseline_observation_cannot_be_attributed_to_later_guidance",
+      "gates": [
+        "G12",
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.006718,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_candidate_hidden_then_exact_revision_committed",
+      "gates": [
+        "G03",
+        "G10",
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.005224,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_cas_rejection_has_no_partial_review_and_old_delivery_expires",
+      "gates": [
+        "G06",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.010105,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_dependency_drift_blocks_cached_and_new_context",
+      "gates": [
+        "G07",
+        "G08",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.005537,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_evidence_invalidation_blocks_existing_delivery",
+      "gates": [
+        "G07",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.006067,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_failed_observation_cannot_be_reported_as_success",
+      "gates": [
+        "G12"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.006894,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_forged_usage_subjects_are_rejected",
+      "gates": [
+        "G04",
+        "G11",
+        "G12"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.008758,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_guidance_does_not_grant_tool_permission",
+      "gates": [
+        "G10",
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.005183,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_historical_outcome_after_revoke_is_stable_without_reactivation",
+      "gates": [
+        "G13"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.007671,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_lookup_failure_does_not_restore_old_slot",
+      "gates": [
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.005729,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_other_runtime_cannot_consume_or_clear_owned_slot",
+      "gates": [
+        "G04",
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.005384,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_previous_injection_observation_cannot_be_reassigned",
+      "gates": [
+        "G11",
+        "G12"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.007707,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_producer_and_runtime_cannot_adopt_or_retract",
+      "gates": [
+        "G04"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.003326,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_same_owner_different_run_cannot_consume_delivery",
+      "gates": [
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.008346,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_source_retraction_blocks_cached_and_new_context",
+      "gates": [
+        "G07",
+        "G10"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.006371,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_step_change_requires_fresh_context",
+      "gates": [
+        "G10",
+        "G11"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.00588,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_submission_replay_is_stable_and_changed_content_conflicts",
+      "gates": [
+        "G01",
+        "G13"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.005622,
+      "error": null
+    },
+    {
+      "variant": "B_bounded_sqlite",
+      "test": "test_zero_lesson_observation_is_retained_without_usage_event",
+      "gates": [
+        "G14"
+      ],
+      "layer": "service",
+      "status": "PASS",
+      "seconds": 0.003296,
+      "error": null
+    }
+  ],
+  "source_sha256": {
+    "baseline/reference/composer.py": "af94a10494a6f4f9c65bc0207b9d479ffd9c5ddf0645f23684e657c197a2a5e9",
+    "baseline/reference/build_fixtures.py": "13886b3ef6bcb513c08301beef0f053f1304eb281fb7be3d042f98118d8dafe1",
+    "baseline/reference/klip.py": "286f012b79ef2d24c1ed0b607e5e5848bd5f26ef9c24df5b311dcc8376f9fa51",
+    "baseline/reference/vertical_slice.py": "57874c0e86ed84f972f66e14aebecd17d744699c3604d205e3fb4e7519a2e6ef",
+    "baseline/reference/producer.py": "f919d8e5088abc75db81d11586a0f272a0d33b0e28ae9926381ad7eca2d5aa79",
+    "minimal/__init__.py": "1b55d7af1dd18814adc49ecd94f0701fc947424feb7c2c251a178d36ab6f7c0c",
+    "minimal/service.py": "17d92f828c75972d47f5604e92ea52097af068845d3bcb697e6a595e9b0dab66",
+    "minimal/reproduce_runtime_concurrency.py": "3a0491fbaaad30869057d5bd66c6bb35ddaa6631b73cfc378f09fdcaebfac97e",
+    "validation/shared_scenarios.py": "20b9b743cc2bcbb7a66538a6479cabe8ff323406d86ed9d4cfdfcd5f6e90768e"
+  }
+}

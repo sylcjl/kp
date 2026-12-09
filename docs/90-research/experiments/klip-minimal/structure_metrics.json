@@ -1,0 +1,194 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "sqlite": "3.53.1",
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0",
+    "fastapi": "0.141.1",
+    "starlette": "1.6.0",
+    "httpx": "0.28.1"
+  },
+  "baseline_implementation_files": [
+    {
+      "path": "baseline/reference/klip.py",
+      "sha256": "286f012b79ef2d24c1ed0b607e5e5848bd5f26ef9c24df5b311dcc8376f9fa51",
+      "physical_lines": 381,
+      "nonblank_lines": 330,
+      "imports": [
+        "copy",
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "json",
+        "jsonschema",
+        "math",
+        "pathlib",
+        "re",
+        "urllib.parse"
+      ]
+    },
+    {
+      "path": "baseline/reference/composer.py",
+      "sha256": "af94a10494a6f4f9c65bc0207b9d479ffd9c5ddf0645f23684e657c197a2a5e9",
+      "physical_lines": 236,
+      "nonblank_lines": 208,
+      "imports": [
+        "copy",
+        "datetime",
+        "hashlib",
+        "json",
+        "jsonschema",
+        "klip"
+      ]
+    },
+    {
+      "path": "baseline/reference/producer.py",
+      "sha256": "f919d8e5088abc75db81d11586a0f272a0d33b0e28ae9926381ad7eca2d5aa79",
+      "physical_lines": 297,
+      "nonblank_lines": 270,
+      "imports": [
+        "copy",
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "json",
+        "jsonschema",
+        "klip",
+        "referencing",
+        "uuid"
+      ]
+    },
+    {
+      "path": "baseline/reference/vertical_slice.py",
+      "sha256": "57874c0e86ed84f972f66e14aebecd17d744699c3604d205e3fb4e7519a2e6ef",
+      "physical_lines": 426,
+      "nonblank_lines": 387,
+      "imports": [
+        "composer",
+        "copy",
+        "dataclasses",
+        "datetime",
+        "fastapi",
+        "fastapi.responses",
+        "hashlib",
+        "json",
+        "klip",
+        "producer",
+        "threading"
+      ]
+    }
+  ],
+  "minimal_implementation_files": [
+    {
+      "path": "minimal/__init__.py",
+      "sha256": "1b55d7af1dd18814adc49ecd94f0701fc947424feb7c2c251a178d36ab6f7c0c",
+      "physical_lines": 5,
+      "nonblank_lines": 3,
+      "imports": [
+        "service"
+      ]
+    },
+    {
+      "path": "minimal/service.py",
+      "sha256": "17d92f828c75972d47f5604e92ea52097af068845d3bcb697e6a595e9b0dab66",
+      "physical_lines": 618,
+      "nonblank_lines": 559,
+      "imports": [
+        "contextlib",
+        "datetime",
+        "functools",
+        "hashlib",
+        "json",
+        "jsonschema",
+        "pathlib",
+        "referencing",
+        "sqlite3",
+        "threading",
+        "uuid"
+      ]
+    }
+  ],
+  "minimal_test_only_files": [
+    "minimal/history/service_600_lines.py",
+    "minimal/reproduce_runtime_concurrency.py"
+  ],
+  "adapter_implementation_files": [
+    {
+      "path": "change_exercise/common.py",
+      "sha256": "143bf99c2a1f401e177df0153b82915d1a13f10813456f19124ce5d0fab85287",
+      "physical_lines": 65,
+      "nonblank_lines": 53,
+      "imports": [
+        "copy",
+        "math"
+      ]
+    },
+    {
+      "path": "change_exercise/runtime_a.py",
+      "sha256": "d0ba33b9041842033513cdba3acd24c705e6c770ffc7a116d1ba2d942c263079",
+      "physical_lines": 24,
+      "nonblank_lines": 19,
+      "imports": [
+        "common"
+      ]
+    },
+    {
+      "path": "change_exercise/runtime_b.py",
+      "sha256": "04e59e8616287364766d8a701c4f4471c77e272cd437f47ab614cd159aae07ea",
+      "physical_lines": 30,
+      "nonblank_lines": 25,
+      "imports": [
+        "common"
+      ]
+    },
+    {
+      "path": "change_exercise/source_a.py",
+      "sha256": "679bfb21a466d884ad3fea64d0e6d0ad92ce2301642529ca19c24192499b7a34",
+      "physical_lines": 16,
+      "nonblank_lines": 13,
+      "imports": [
+        "common"
+      ]
+    },
+    {
+      "path": "change_exercise/source_b.py",
+      "sha256": "b287c3a1ec6ab1b823495b83301beacd1474dbdc8e98a363a74b46cee9213674",
+      "physical_lines": 38,
+      "nonblank_lines": 35,
+      "imports": [
+        "common"
+      ]
+    }
+  ],
+  "minimal_imports_in_fresh_python_process": {
+    "klip": false,
+    "composer": false,
+    "producer": false,
+    "vertical_slice": false
+  },
+  "reused_contracts": [
+    {
+      "path": "baseline/schema/klip.schema.json",
+      "bytes": 18833,
+      "sha256": "44760939f091185163753486281582766bd2b33207d2a76f67a803ddc7c92151"
+    },
+    {
+      "path": "baseline/schema/producer-submission.schema.json",
+      "bytes": 11441,
+      "sha256": "d764a357b0ffd6120be5c9cae953d1d088bf6f7a61d7f6ce437aa38df00b49e6"
+    }
+  ],
+  "sqlite_tables": [
+    "records",
+    "runs",
+    "adoptions",
+    "receipts"
+  ],
+  "scope_caveats": [
+    "The baseline includes a FastAPI transport; the new module has no HTTP transport.",
+    "The new module adds local SQLite persistence while removing generic packet/extension/producer pathways.",
+    "Both expose high-level centralized service methods. Fewer caller callbacks are not a demonstrated advantage.",
+    "Line counts describe these snapshots only; no maintenance effort percentage is estimated.",
+    "There is no real agent SDK, native source connector, external PDP or model call."
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Taipei",
+  "core_sha256": "17d92f828c75972d47f5604e92ea52097af068845d3bcb697e6a595e9b0dab66",
+  "all_sixteen_full_scope_gates_passed": false,
+  "complete_enterprise_proposal_validated": false,
+  "model_calls": 0,
+  "native_framework_runs": 0,
+  "independent_audit_tests": 19,
+  "shared_scenarios_per_variant": 19,
+  "gates": [
+    {
+      "gate": "G01",
+      "title": "Immutable revision",
+      "A_evidence_layer": "core + shared service",
+      "B_evidence_layer": "service + private immutable storage",
+      "bounded_check_status": "PASS",
+      "observed": "Exact submission replay and changed-content conflict; true versus 1 differs at storage boundary.",
+      "limitations": "Private bool probe is not an arbitrary approved lesson template.",
+      "shared_case_names": [
+        "test_submission_replay_is_stable_and_changed_content_conflicts"
+      ]
+    },
+    {
+      "gate": "G02",
+      "title": "Immutable evidence",
+      "A_evidence_layer": "core producer version-pin fixture",
+      "B_evidence_layer": "private immutable store + SQLite trigger",
+      "bounded_check_status": "PASS",
+      "observed": "Same evidence ID cannot change version/body; body SQL update rejected.",
+      "limitations": "External native blob authenticity and native raw snapshot capture are not implemented.",
+      "shared_case_names": []
+    },
+    {
+      "gate": "G03",
+      "title": "Candidate and target isolation",
+      "A_evidence_layer": "core two-target fixture; shared single-target service",
+      "B_evidence_layer": "two-target service",
+      "bounded_check_status": "PASS",
+      "observed": "B remains empty after A adoption, can adopt independently, and local withdrawal leaves A available.",
+      "limitations": "A DemoService supports only one target; two-target A evidence is core-level only.",
+      "shared_case_names": [
+        "test_candidate_hidden_then_exact_revision_committed"
+      ]
+    },
+    {
+      "gate": "G04",
+      "title": "Decision authority",
+      "A_evidence_layer": "core authority + shared service",
+      "B_evidence_layer": "local principal fixture + service",
+      "bounded_check_status": "PASS",
+      "observed": "Producer/runtime cannot approve/retract; scoped reviewer cannot mutate another target.",
+      "limitations": "No enterprise identity, SSO or external PDP integration.",
+      "shared_case_names": [
+        "test_forged_usage_subjects_are_rejected",
+        "test_other_runtime_cannot_consume_or_clear_owned_slot",
+        "test_producer_and_runtime_cannot_adopt_or_retract"
+      ]
+    },
+    {
+      "gate": "G05",
+      "title": "Current assessment validity",
+      "A_evidence_layer": "shared service",
+      "B_evidence_layer": "service + observed deterministic evaluator evidence",
+      "bounded_check_status": "PASS",
+      "observed": "Supporting assessment/evidence withdrawal blocks current use; three actual positive/negative checks recorded.",
+      "limitations": "This is a template contract test, not a task-utility assessment.",
+      "shared_case_names": [
+        "test_assessment_invalidation_checked_at_tool_boundary"
+      ]
+    },
+    {
+      "gate": "G06",
+      "title": "Adoption CAS and lineages",
+      "A_evidence_layer": "shared service + core bindings",
+      "B_evidence_layer": "service + two independent SQLite connections",
+      "bounded_check_status": "PASS",
+      "observed": "Stale CAS adds no partial review state; one concurrent winner; two same-profile lineages coexist and revise independently.",
+      "limitations": "Single fixed profile and template only; no arbitrary task families.",
+      "shared_case_names": [
+        "test_cas_rejection_has_no_partial_review_and_old_delivery_expires"
+      ]
+    },
+    {
+      "gate": "G07",
+      "title": "Source and derived-use withdrawal",
+      "A_evidence_layer": "core + shared service",
+      "B_evidence_layer": "shared service + fresh process",
+      "bounded_check_status": "PASS",
+      "observed": "Source/evidence/derived-use revocation blocks cached and new consumption.",
+      "limitations": "No separate raw-read endpoint or two real ACL systems integrated.",
+      "shared_case_names": [
+        "test_dependency_drift_blocks_cached_and_new_context",
+        "test_evidence_invalidation_blocks_existing_delivery",
+        "test_source_retraction_blocks_cached_and_new_context"
+      ]
+    },
+    {
+      "gate": "G08",
+      "title": "Applicability",
+      "A_evidence_layer": "core predicate tests",
+      "B_evidence_layer": "fixed-profile service",
+      "bounded_check_status": "PASS",
+      "observed": "Pinned/current/unknown attributes/missing capability/unknown profile do not inject; old slot is cleared.",
+      "limitations": "Arbitrary context profiles and generic predicate extensions are unsupported in B.",
+      "shared_case_names": [
+        "test_dependency_drift_blocks_cached_and_new_context"
+      ]
+    },
+    {
+      "gate": "G09",
+      "title": "Unsupported features rejected",
+      "A_evidence_layer": "core producer/provenance synthetic examples",
+      "B_evidence_layer": "service rejection + synthetic adapters",
+      "bounded_check_status": "PASS",
+      "observed": "Required artifact/unknown extension/optimizer inputs are rejected without partial writes or stripping metadata.",
+      "limitations": "The capabilities themselves remain UNSUPPORTED; A does not include native upstream connectors either.",
+      "shared_case_names": []
+    },
+    {
+      "gate": "G10",
+      "title": "Context commit and clearing",
+      "A_evidence_layer": "shared service RuntimeProbe",
+      "B_evidence_layer": "SQLite slot + fault injection + same-instance runtime lock",
+      "bounded_check_status": "PASS",
+      "observed": "Only committed slot writes yield exposure; failure cannot restore old slot; same-instance race regression passes after fix.",
+      "limitations": "Actual model input transport is NOT EXECUTED; multi-instance/process runtime ownership is UNSUPPORTED.",
+      "shared_case_names": [
+        "test_assessment_invalidation_checked_at_tool_boundary",
+        "test_candidate_hidden_then_exact_revision_committed",
+        "test_cas_rejection_has_no_partial_review_and_old_delivery_expires",
+        "test_dependency_drift_blocks_cached_and_new_context",
+        "test_evidence_invalidation_blocks_existing_delivery",
+        "test_guidance_does_not_grant_tool_permission",
+        "test_lookup_failure_does_not_restore_old_slot",
+        "test_source_retraction_blocks_cached_and_new_context",
+        "test_step_change_requires_fresh_context"
+      ]
+    },
+    {
+      "gate": "G11",
+      "title": "Run/step/receipt binding",
+      "A_evidence_layer": "core portable packet + shared service",
+      "B_evidence_layer": "internal durable receipts + shared service",
+      "bounded_check_status": "PASS",
+      "observed": "Wrong owner/run/step or forged UsageEvent subject is rejected.",
+      "limitations": "B provides no portable packet wire format; its packet_id field names an internal delivery receipt.",
+      "shared_case_names": [
+        "test_candidate_hidden_then_exact_revision_committed",
+        "test_forged_usage_subjects_are_rejected",
+        "test_other_runtime_cannot_consume_or_clear_owned_slot",
+        "test_previous_injection_observation_cannot_be_reassigned",
+        "test_same_owner_different_run_cannot_consume_delivery",
+        "test_step_change_requires_fresh_context"
+      ]
+    },
+    {
+      "gate": "G12",
+      "title": "Observed outcome association",
+      "A_evidence_layer": "shared service",
+      "B_evidence_layer": "shared service + independent concurrency regression",
+      "bounded_check_status": "PASS",
+      "observed": "Failure cannot become success; baseline/prior/other receipt evidence cannot be reassigned.",
+      "limitations": "Only server-observed local dictionary tools; no model-action inference or causal benefit.",
+      "shared_case_names": [
+        "test_baseline_observation_cannot_be_attributed_to_later_guidance",
+        "test_failed_observation_cannot_be_reported_as_success",
+        "test_forged_usage_subjects_are_rejected",
+        "test_previous_injection_observation_cannot_be_reassigned"
+      ]
+    },
+    {
+      "gate": "G13",
+      "title": "Replay and historical observations",
+      "A_evidence_layer": "shared service",
+      "B_evidence_layer": "shared service + subprocess committed-reply-loss replay",
+      "bounded_check_status": "PASS",
+      "observed": "Submission/outcome replay is stable; conflicting body rejected; legitimate old observations cannot reactivate a withdrawn lesson.",
+      "limitations": "Tool execution retry and remote side effects are not covered by the ingest/adopt F2 tests.",
+      "shared_case_names": [
+        "test_historical_outcome_after_revoke_is_stable_without_reactivation",
+        "test_submission_replay_is_stable_and_changed_content_conflicts"
+      ]
+    },
+    {
+      "gate": "G14",
+      "title": "Tool permission and zero-lesson baseline",
+      "A_evidence_layer": "shared service",
+      "B_evidence_layer": "shared service",
+      "bounded_check_status": "PASS",
+      "observed": "Guidance does not confer tool grant; zero-lesson observations persist without fake UsageEvent.",
+      "limitations": "Tool grant is a local fixture; no production tool PEP.",
+      "shared_case_names": [
+        "test_assessment_invalidation_checked_at_tool_boundary",
+        "test_baseline_observation_cannot_be_attributed_to_later_guidance",
+        "test_guidance_does_not_grant_tool_permission",
+        "test_zero_lesson_observation_is_retained_without_usage_event"
+      ]
+    },
+    {
+      "gate": "G15",
+      "title": "Local durable transactions",
+      "A_evidence_layer": "UNSUPPORTED: in-memory reference",
+      "B_evidence_layer": "SQLite + subprocess + coordinated threads",
+      "bounded_check_status": "PASS",
+      "observed": "Five actual new-process checks; ingest/adopt F1/F2, clear-before-lookup F3, injection receipt DB error and two-connection CAS.",
+      "limitations": "No OS kill/power-loss, PG/Mongo, distributed transaction, multi-region or runtime lease evidence.",
+      "shared_case_names": []
+    },
+    {
+      "gate": "G16",
+      "title": "Maintenance change exercise",
+      "A_evidence_layer": "NOT EXECUTED: A not modified",
+      "B_evidence_layer": "actual synthetic adapter addition + four source/runtime pairs",
+      "bounded_check_status": "PARTIAL",
+      "observed": "Two actual source files added, 68 physical lines, historical no-core mapping delta preserved; final core replay passes.",
+      "limitations": "Native raw source identity/snapshot binding UNSUPPORTED; native frameworks and maintenance work-time NOT EXECUTED.",
+      "shared_case_names": []
+    }
+  ],
+  "additional_statuses": [
+    {
+      "capability": "B required artifact/Harness2/WikiSkill optimizer capability",
+      "status": "UNSUPPORTED",
+      "rejection_check": "PASS"
+    },
+    {
+      "capability": "B independent native source identity/raw snapshot binding",
+      "status": "UNSUPPORTED",
+      "gate": "G16"
+    },
+    {
+      "capability": "B portable context packet interchange",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "capability": "B multiple active runtime service instances/processes on same database",
+      "status": "UNSUPPORTED"
+    },
+    {
+      "capability": "Real model/task effectiveness",
+      "status": "NOT EXECUTED"
+    },
+    {
+      "capability": "Long-term maintenance work-time/cost",
+      "status": "NOT EXECUTED"
+    },
+    {
+      "capability": "Real raw-read ACL integration",
+      "status": "NOT EXECUTED"
+    }
+  ],
+  "evidence_files": [
+    "VALIDATION_SPEC.md",
+    "baseline_rerun_results.json",
+    "shared_final_results.json",
+    "results/audit_results.json",
+    "validation/AUDIT_REVIEW.md",
+    "change_exercise/RESULTS.md",
+    "change_exercise/expanded_results.json",
+    "minimal/runtime_concurrency_before.json",
+    "minimal/runtime_concurrency_after.json",
+    "final_run_summary.json"
+  ]
+}

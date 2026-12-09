@@ -1,0 +1,177 @@
+{
+  "type": "object",
+  "properties": {
+    "protocol_version": {
+      "const": "0.1"
+    },
+    "type": {
+      "const": "LessonContextPacket"
+    },
+    "packet_id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "target": {
+      "type": "object",
+      "properties": {
+        "workspace_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "project_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "app_id": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "workspace_id",
+        "project_id",
+        "app_id"
+      ],
+      "additionalProperties": false
+    },
+    "run_id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "consumer_mode": {
+      "enum": [
+        "executor_guidance",
+        "optimizer_input",
+        "curator_input",
+        "evaluator_input"
+      ]
+    },
+    "trigger": {
+      "enum": [
+        "task_start",
+        "before_tool",
+        "on_failure",
+        "before_output",
+        "offline"
+      ]
+    },
+    "recipe_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "context_fingerprint": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "permission_epoch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tokenizer_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "token_budget": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tokens_used": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "revision_id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "binding_id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "binding_generation": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "rendered": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tokens": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "revision_id",
+          "binding_id",
+          "binding_generation",
+          "rendered",
+          "tokens"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "omissions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "revision_id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "reason": {
+            "enum": [
+              "consumer_mode",
+              "trigger",
+              "explicit_conflict",
+              "token_budget"
+            ]
+          }
+        },
+        "required": [
+          "revision_id",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "protocol_version",
+    "type",
+    "packet_id",
+    "target",
+    "run_id",
+    "consumer_mode",
+    "trigger",
+    "recipe_version",
+    "created_at",
+    "expires_at",
+    "context_fingerprint",
+    "permission_epoch",
+    "tokenizer_version",
+    "token_budget",
+    "tokens_used",
+    "items",
+    "omissions"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kp:klip:context-packet-schema:0.1",
+  "title": "Ephemeral KLIP lessons section; not a fifth durable record"
+}

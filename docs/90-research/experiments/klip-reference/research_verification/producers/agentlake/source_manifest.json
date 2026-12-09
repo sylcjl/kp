@@ -1,0 +1,124 @@
+{
+  "checked_date": "2026-12-09",
+  "status": "source/code inspected; no local test execution, model call, account query, training, or service performance reproduction",
+  "classification": {
+    "agent_lake": "platform architecture / evidence substrate",
+    "langsmith_sdk": "public evidence I/O schemas and client",
+    "smithtune": "training dataset/artifact producer; not a lesson extractor",
+    "kp_bridge": "proposed adapter, not verified upstream implementation"
+  },
+  "sources": [
+    {
+      "url": "https://www.langchain.com/blog/the-agent-lake",
+      "date_on_page": "2026-11-24"
+    },
+    {
+      "url": "https://www.langchain.com/blog/langsmith-fine-tuning",
+      "date_on_page": "2026-09-24"
+    }
+  ],
+  "files": [
+    {
+      "repository": "langchain-ai/langsmith-sdk",
+      "commit": "290f06a628dffb2ca690e389dc48b629f5623312",
+      "commit_date": "2026-10-16T14:18:32Z",
+      "path": "python/langsmith/schemas.py",
+      "git_blob_sha": "60e766681494d641a4140033076651113527d781",
+      "permalink": "https://github.com/langchain-ai/langsmith-sdk/blob/290f06a628dffb2ca690e389dc48b629f5623312/python/langsmith/schemas.py",
+      "inspected_line_ranges": [
+        [
+          313,
+          373
+        ],
+        [
+          400,
+          456
+        ],
+        [
+          586,
+          664
+        ]
+      ]
+    },
+    {
+      "repository": "langchain-ai/langsmith-sdk",
+      "commit": "290f06a628dffb2ca690e389dc48b629f5623312",
+      "commit_date": "2026-10-16T14:18:32Z",
+      "path": "python/langsmith/_openapi_client/resources/runs/runs.py",
+      "git_blob_sha": "ab41c0ec8cfe5be533d1aca1646d2db4ab6cc77c",
+      "permalink": "https://github.com/langchain-ai/langsmith-sdk/blob/290f06a628dffb2ca690e389dc48b629f5623312/python/langsmith/_openapi_client/resources/runs/runs.py",
+      "inspected_line_ranges": [
+        [
+          126,
+          165
+        ],
+        [
+          220,
+          259
+        ]
+      ]
+    },
+    {
+      "repository": "langchain-ai/langsmith-sdk",
+      "commit": "290f06a628dffb2ca690e389dc48b629f5623312",
+      "commit_date": "2026-10-16T14:18:32Z",
+      "path": "python/langsmith/client.py",
+      "git_blob_sha": "f468f637f8cad193dd70a2e7cf0382fd140cbe8e",
+      "permalink": "https://github.com/langchain-ai/langsmith-sdk/blob/290f06a628dffb2ca690e389dc48b629f5623312/python/langsmith/client.py",
+      "inspected_line_ranges": [
+        [
+          8620,
+          8677
+        ]
+      ]
+    },
+    {
+      "repository": "langchain-ai/smithtune",
+      "commit": "7c156d516c643f05e4b9e6c790f36d6ab30b1d15",
+      "commit_date": "2026-12-08T00:45:35Z",
+      "path": "src/smithtune/dataset.py",
+      "git_blob_sha": "0dd72394133c8f085dfdbbe4e301c00c8c245260",
+      "permalink": "https://github.com/langchain-ai/smithtune/blob/7c156d516c643f05e4b9e6c790f36d6ab30b1d15/src/smithtune/dataset.py",
+      "inspected_line_ranges": [
+        [
+          690,
+          746
+        ],
+        [
+          1211,
+          1239
+        ]
+      ]
+    },
+    {
+      "repository": "langchain-ai/smithtune",
+      "commit": "7c156d516c643f05e4b9e6c790f36d6ab30b1d15",
+      "commit_date": "2026-12-08T00:45:35Z",
+      "path": "src/smithtune/dataset_artifacts.py",
+      "git_blob_sha": "ca3cdaf975ad58433a60590c2ee3734ef913b715",
+      "permalink": "https://github.com/langchain-ai/smithtune/blob/7c156d516c643f05e4b9e6c790f36d6ab30b1d15/src/smithtune/dataset_artifacts.py",
+      "inspected_line_ranges": [
+        [
+          16,
+          32
+        ]
+      ]
+    },
+    {
+      "repository": "langchain-ai/smithtune",
+      "commit": "7c156d516c643f05e4b9e6c790f36d6ab30b1d15",
+      "commit_date": "2026-12-08T00:45:35Z",
+      "path": "docs/datasets.md",
+      "git_blob_sha": "7ee91155bf56c7b5f919382854a923aef9472118",
+      "permalink": "https://github.com/langchain-ai/smithtune/blob/7c156d516c643f05e4b9e6c790f36d6ab30b1d15/docs/datasets.md",
+      "inspected_line_ranges": [
+        [
+          229,
+          240
+        ]
+      ]
+    }
+  ],
+  "code_copied": false,
+  "tests_executed": 0
+}

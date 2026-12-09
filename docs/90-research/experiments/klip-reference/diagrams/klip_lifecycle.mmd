@@ -1,0 +1,44 @@
+flowchart TD
+    subgraph Approval["Approval decision：由目的 Project / App 決定"]
+        C["candidate"]
+        A["approved"]
+        J["rejected"]
+        C -->|本地決策通過| A
+        C -->|不通過| J
+    end
+    subgraph Serving["Serving state：與 Approval 分開儲存"]
+        I["inactive"]
+        G["啟用檢查：已批准、當前授權、有效依賴、相容版本"]
+        X["active"]
+        D["dormant"]
+        S["suspended"]
+        T["retired"]
+        I --> G
+        G -->|通過| X
+        X -->|暫停主動供應| D
+        X -->|反證或依賴失效| S
+        X -->|核准退役| T
+        D -.->|重新評估| G
+        S -.->|問題解決後重驗| G
+    end
+    A -->|批准不是自動啟用| G
+    subgraph Access["Effective access：每次取用重新判定"]
+        P["當前授權：ACL 撤銷立即優先阻擋"]
+        R["Resolve：狀態、權限、適用條件、依賴、精確版本"]
+        OK["供應指定 Revision"]
+        NO["Deny / No lesson"]
+        P --> R
+        R -->|全部通過| OK
+        R -->|任何條件不符| NO
+    end
+    X -->|每次取用| R
+    classDef control fill:#EAF2FD,stroke:#99B9DF,color:#18354B
+    classDef data fill:#E6F4EC,stroke:#8CBBA3,color:#18354B
+    classDef retrieval fill:#EFE9F9,stroke:#B9A4D7,color:#18354B
+    classDef gate fill:#FFF2DD,stroke:#D7AC66,color:#18354B
+    classDef external fill:#F0F2F5,stroke:#B8C1CB,color:#18354B
+    class C,D,P control
+    class A,X data
+    class OK retrieval
+    class G,R,S gate
+    class J,I,T,NO external

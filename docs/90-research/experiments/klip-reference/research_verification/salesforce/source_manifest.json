@@ -1,0 +1,127 @@
+{
+  "checked_date": "2026-12-09",
+  "official_link_source": "https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-context-home.html",
+  "repository": "salesforce-misc/agent-context-sdk",
+  "commit": "63973edc49f9f5374ba6976decd0e00fe789e4be",
+  "commit_author_date": "2026-12-09T05:35:06Z",
+  "method": "Read official documentation and pinned SDK source/tests via GitHub connector. No code executed, no server or model calls. Source is not copied into this audit.",
+  "license": "Salesforce Public Code License / repository LICENSE.txt; not asserted to be OSI open source.",
+  "files": [
+    {
+      "path": "src/agentic_context/retrieval.py",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/src/agentic_context/retrieval.py",
+      "git_blob_sha": "b5d5eb741bfabcc6704a953469c48d92963a2448",
+      "inspected_line_ranges": [
+        [
+          20,
+          50
+        ],
+        [
+          396,
+          419
+        ],
+        [
+          921,
+          944
+        ],
+        [
+          1427,
+          1445
+        ]
+      ]
+    },
+    {
+      "path": "adapters/langgraph/src/agentic_context_langgraph/retrieval_node.py",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/adapters/langgraph/src/agentic_context_langgraph/retrieval_node.py",
+      "git_blob_sha": "78fa91becdb7e5ce2921fe8c02411908ff2ee31e",
+      "inspected_line_ranges": [
+        [
+          53,
+          90
+        ],
+        [
+          221,
+          259
+        ]
+      ]
+    },
+    {
+      "path": "adapters/langgraph/src/agentic_context_langgraph/retrieval_normalize.py",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/adapters/langgraph/src/agentic_context_langgraph/retrieval_normalize.py",
+      "git_blob_sha": "70d995c227a754bac1583a6de5c5cc2d158bcc4f",
+      "inspected_line_ranges": [
+        [
+          115,
+          243
+        ]
+      ]
+    },
+    {
+      "path": "adapters/langgraph/tests/test_retrieval_node.py",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/adapters/langgraph/tests/test_retrieval_node.py",
+      "git_blob_sha": "639e7c2a203089954d6ce6643ac49ff79163fee0",
+      "inspected_line_ranges": [
+        [
+          74,
+          134
+        ]
+      ]
+    },
+    {
+      "path": "adapters/langgraph/tests/test_retrieval_normalize.py",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/adapters/langgraph/tests/test_retrieval_normalize.py",
+      "git_blob_sha": "d8acfe4f2cbfb9a4f56fa2ab5d2995db7f7c233c",
+      "inspected_line_ranges": [
+        [
+          21,
+          154
+        ]
+      ]
+    },
+    {
+      "path": "adapters/openai/src/agentic_context_openai/adapter.py",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/adapters/openai/src/agentic_context_openai/adapter.py",
+      "git_blob_sha": "02d4df9e7b127a7a402a65e58be1546dddc2e17f",
+      "inspected_line_ranges": [
+        [
+          883,
+          974
+        ],
+        [
+          1020,
+          1051
+        ],
+        [
+          1522,
+          1553
+        ]
+      ]
+    },
+    {
+      "path": "adapters/openai/tests/test_instructions_provider.py",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/adapters/openai/tests/test_instructions_provider.py",
+      "git_blob_sha": "62361b35249aafa360056ddcb8b1ac8470d3cf75",
+      "inspected_line_ranges": [
+        [
+          274,
+          309
+        ]
+      ]
+    },
+    {
+      "path": "LICENSE.txt",
+      "permalink": "https://github.com/salesforce-misc/agent-context-sdk/blob/63973edc49f9f5374ba6976decd0e00fe789e4be/LICENSE.txt",
+      "git_blob_sha": "6b2d46955ba881949550ba5ed8ef0924f1118148",
+      "inspected_line_ranges": [
+        [
+          1,
+          15
+        ],
+        [
+          22,
+          28
+        ]
+      ]
+    }
+  ]
+}

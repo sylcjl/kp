@@ -1,0 +1,31 @@
+{
+  "protocol_version": "0.1",
+  "type": "LessonContextPacket",
+  "packet_id": "urn:example:packet:optimizer:202",
+  "target": {
+    "workspace_id": "urn:example:workspace:shared",
+    "project_id": "urn:example:project:a",
+    "app_id": "urn:example:app:a"
+  },
+  "run_id": "urn:example:run:202",
+  "consumer_mode": "optimizer_input",
+  "trigger": "offline",
+  "recipe_version": "demo-recipe-1",
+  "created_at": "2026-12-09T10:00:00+00:00",
+  "expires_at": "2026-12-09T10:01:00+00:00",
+  "context_fingerprint": "sha256:ef072157eadd8ef696a8f281393f331f21e4035ffb35b9f409f8f23af5943298",
+  "permission_epoch": "demo-permissions-1",
+  "tokenizer_version": "mock-whitespace-v1-NOT-MODEL-TOKENS",
+  "token_budget": 2000,
+  "tokens_used": 188,
+  "items": [
+    {
+      "revision_id": "urn:example:lesson:inspect-contract:rev:1",
+      "binding_id": "urn:example:binding:a",
+      "binding_generation": 1,
+      "rendered": "{\n  \"revision_id\": \"urn:example:lesson:inspect-contract:rev:1\",\n  \"binding_id\": \"urn:example:binding:a\",\n  \"binding_generation\": 1,\n  \"consumer_mode\": \"optimizer_input\",\n  \"trigger\": \"offline\",\n  \"title\": \"Inspect missing or stale dynamic data contracts\",\n  \"content_language\": \"en\",\n  \"statement\": \"For a structured-data query using a dynamic contract, missing or stale schema information can invalidate otherwise plausible queries.\",\n  \"recommendation\": \"Resolve the current authorized contract before constructing the query; if it cannot be resolved, defer or ask for required information.\",\n  \"applicability\": {\n    \"profile\": \"urn:kp:context-profile:structured-query:1\",\n    \"requires\": [\n      {\n        \"field\": \"task.family\",\n        \"op\": \"eq\",\n        \"value\": \"structured_data_query\"\n      },\n      {\n        \"field\": \"schema.contract_status\",\n        \"op\": \"in\",\n        \"value\": [\n          \"missing\",\n          \"stale\"\n        ]\n      }\n    ],\n    \"excludes\": [\n      {\n        \"field\": \"schema.contract_mode\",\n        \"op\": \"eq\",\n        \"value\": \"pinned\"\n      }\n    ],\n    \"required_capabilities\": [\n      \"urn:kp:capability:inspect-contract:1\"\n    ]\n  },\n  \"limitations\": [\n    \"Synthetic demonstration; no measured effectiveness is claimed.\",\n    \"Pinned contracts require their own migration or repair workflow.\"\n  ],\n  \"dependencies\": [\n    {\n      \"id\": \"urn:example:contract:structured-query\",\n      \"version\": \"1\",\n      \"purpose\": \"validity\"\n    }\n  ],\n  \"consumption\": {\n    \"modes\": [\n      \"executor_guidance\",\n      \"optimizer_input\"\n    ],\n    \"triggers\": [\n      \"before_tool\",\n      \"offline\"\n    ]\n  },\n  \"targets\": [\n    \"tool\",\n    \"skill\",\n    \"knowledge\"\n  ],\n  \"origin\": {\n    \"producer_id\": \"urn:example:producer:curator\",\n    \"agent_id\": \"urn:example:agent:a\",\n    \"project_id\": \"urn:example:project:a\",\n    \"task_id\": \"urn:example:task:101\",\n    \"run_id\": \"urn:example:run:101\",\n    \"method\": {\n      \"name\": \"contrastive_trace_review\",\n      \"version\": \"demo-1\"\n    }\n  },\n  \"source_refs\": [\n    \"urn:example:source:query-contract\"\n  ],\n  \"evidence_refs\": [\n    \"urn:example:evidence:before\",\n    \"urn:example:evidence:after\"\n  ],\n  \"policy_ref\": \"urn:example:policy:lessons\",\n  \"required_extensions\": [],\n  \"extensions\": {}\n}",
+      "tokens": 188
+    }
+  ],
+  "omissions": []
+}

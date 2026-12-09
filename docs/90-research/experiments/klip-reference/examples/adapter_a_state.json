@@ -1,0 +1,18 @@
+{
+  "scope": {
+    "workspace_id": "urn:example:workspace:shared",
+    "project_id": "urn:example:project:a",
+    "app_id": "urn:example:app:a"
+  },
+  "environment": {
+    "model": "mock-model-1",
+    "tool_contract": "structured-query-1"
+  },
+  "task_family": "structured_data_query",
+  "contract_status": "stale",
+  "contract_mode": "dynamic",
+  "capabilities": [
+    "urn:kp:capability:inspect-contract:1"
+  ],
+  "capabilities_complete": true
+}

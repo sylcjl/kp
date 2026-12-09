@@ -1,0 +1,574 @@
+{
+  "verification_date": "2026-12-09",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scope": "Pinned original deterministic logic and upstream unit tests, synthetic data. No LLM calls, full agent tasks, latency/cost benchmarks, or paper-performance reproduction.",
+  "runs": 53,
+  "passed": 53,
+  "failed": 0,
+  "seeded_replays": 30,
+  "seeded_replay_bullets": 1200,
+  "results": [
+    {
+      "name": "pinned_source_integrity",
+      "kind": "source_integrity",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "byte_exact_original_files": 13
+      }
+    },
+    {
+      "name": "te_confirmation_and_need_minimum",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "after_three": "ACTIVE but not injectable",
+        "after_four": "injectable"
+      }
+    },
+    {
+      "name": "te_edit_overlap_and_environment_exception",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "code_fact": "CANDIDATE",
+        "environment_fact_drift_false": "ACTIVE"
+      }
+    },
+    {
+      "name": "te_negative_score_retirement_is_absorbing",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "score_at_retirement": -2.6384,
+        "after_new_confirmations": "RETIRED"
+      }
+    },
+    {
+      "name": "te_age_decay_alone_does_not_retire",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "after_unexercised_tasks": 1000,
+        "state": "ACTIVE",
+        "injectable": true,
+        "score": 3.63164463421982e-97,
+        "exercise_count": 4
+      }
+    },
+    {
+      "name": "te_low_need_withholds_without_retirement",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "state": "ACTIVE",
+        "need_rate": 0.25,
+        "injectable": false
+      }
+    },
+    {
+      "name": "te_candidate_negative_score_checked_on_next_update",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "immediately_after_confirmation": {
+          "state": "ACTIVE",
+          "score": -0.1200000000000001,
+          "injectable": true
+        },
+        "after_next_update": "RETIRED"
+      }
+    },
+    {
+      "name": "sico_upstream_test_cutoff_drops_lowest_hit_rate_when_all_good",
+      "kind": "unaltered_upstream_test",
+      "seed": null,
+      "status": "pass",
+      "details": null
+    },
+    {
+      "name": "sico_upstream_test_cutoff_evicts_stale_among_equal_value",
+      "kind": "unaltered_upstream_test",
+      "seed": null,
+      "status": "pass",
+      "details": null
+    },
+    {
+      "name": "sico_upstream_test_cutoff_staleness_sinks_slightly_higher_value",
+      "kind": "unaltered_upstream_test",
+      "seed": null,
+      "status": "pass",
+      "details": null
+    },
+    {
+      "name": "sico_upstream_test_disposable_drops_net_negative_and_cold_not_fresh",
+      "kind": "unaltered_upstream_test",
+      "seed": null,
+      "status": "pass",
+      "details": null
+    },
+    {
+      "name": "sico_upstream_test_hard_delete_removes_entirely",
+      "kind": "unaltered_upstream_test",
+      "seed": null,
+      "status": "pass",
+      "details": null
+    },
+    {
+      "name": "sico_upstream_test_noop_under_cap",
+      "kind": "unaltered_upstream_test",
+      "seed": null,
+      "status": "pass",
+      "details": null
+    },
+    {
+      "name": "sico_prune_does_nothing_under_cap",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "harmful_under_cap_is_retained": true
+      }
+    },
+    {
+      "name": "sico_remove_has_no_helpful_guard",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "helpful_count_before": 20,
+        "remove_hard_deleted": true,
+        "interpretation": "prompt protection is not enforced by model mutation API"
+      }
+    },
+    {
+      "name": "sico_delta_tag_is_not_itself_idempotent",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "same_delta_applied_twice_helpful": 2,
+        "scope": "model-level API, not an end-to-end duplicate ingestion claim"
+      }
+    },
+    {
+      "name": "sico_age_discount_is_bounded",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "fresh": 0.9,
+        "very_old": 0.45,
+        "discount_floor": 0.5
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 0,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 11,
+        "removed": 29
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 1,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 7,
+        "removed": 33
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 2,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 5,
+        "removed": 35
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 3,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 8,
+        "removed": 32
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 4,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 8,
+        "removed": 32
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 5,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 14,
+        "removed": 26
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 6,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 14,
+        "removed": 26
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 7,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 10,
+        "removed": 30
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 8,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 8,
+        "removed": 32
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 9,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 12,
+        "removed": 28
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 10,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 14,
+        "removed": 26
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 11,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 12,
+        "removed": 28
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 12,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 12,
+        "removed": 28
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 13,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 9,
+        "removed": 31
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 14,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 6,
+        "removed": 34
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 15,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 8,
+        "removed": 32
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 16,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 10,
+        "removed": 30
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 17,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 13,
+        "removed": 27
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 18,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 7,
+        "removed": 33
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 19,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 15,
+        "removed": 25
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 20,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 15,
+        "removed": 25
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 21,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 7,
+        "removed": 33
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 22,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 7,
+        "removed": 33
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 23,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 9,
+        "removed": 31
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 24,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 11,
+        "removed": 29
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 25,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 11,
+        "removed": 29
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 26,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 8,
+        "removed": 32
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 27,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 15,
+        "removed": 25
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 28,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 6,
+        "removed": 34
+      }
+    },
+    {
+      "name": "sico_seeded_retention_replay",
+      "kind": "synthetic_original_function_replay",
+      "seed": 29,
+      "status": "pass",
+      "details": {
+        "initial_bullets": 40,
+        "cap": 13,
+        "removed": 27
+      }
+    },
+    {
+      "name": "sico_consolidation_merge_soft_deletes",
+      "kind": "original_ast_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "merge_sums_feedback": true,
+        "source_retained_as_invalid": true
+      }
+    },
+    {
+      "name": "sico_scanner_sections_and_keep_decision",
+      "kind": "original_ast_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "cross_section_pair_excluded": true,
+        "keep_decision_suppresses_pair": true,
+        "embedding_inputs": "synthetic vectors, no embedding model called"
+      }
+    },
+    {
+      "name": "evolib_IG_and_baseline_membership",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "IG": 0.2876820724517809,
+        "Future_IG": [
+          0.6931471805599453
+        ],
+        "no_without_skill_baseline_no_update": true
+      }
+    },
+    {
+      "name": "evolib_merge_score_and_history_bookkeeping",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "new_IG": 0.4,
+        "old_future_IG_preserved": true,
+        "limitation": "fixed merge output and synthetic embeddings; not an LLM consolidation evaluation"
+      }
+    },
+    {
+      "name": "evolib_threshold_boundary",
+      "kind": "original_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "similarity_equal_to_default_threshold": 0.8,
+        "merged": false,
+        "comparison": "strict greater-than"
+      }
+    },
+    {
+      "name": "harness2_experience_admission_shape_gate",
+      "kind": "original_ast_function_regression",
+      "seed": null,
+      "status": "pass",
+      "details": {
+        "required_nonblank_strings": [
+          "cue",
+          "lesson",
+          "evidence"
+        ],
+        "confidence_enforced_by_gate": false,
+        "evidence_truth_verified_by_gate": false
+      }
+    }
+  ]
+}

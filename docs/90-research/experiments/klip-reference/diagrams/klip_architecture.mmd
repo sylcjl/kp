@@ -1,0 +1,39 @@
+flowchart TD
+    E["External Runtime / Trace Store：授權執行證據"]
+    P1["Producer A：事後反思器"]
+    P2["Producer B：Harness 比較器"]
+    L["LessonRevision：共享不可變內容"]
+    A["Assessment：精確版本的獨立評估"]
+    B1["Project A Binding：approved / active"]
+    B2["Project B Binding：candidate / inactive"]
+    G["Resolve + Context Composer：授權、適用、依賴、版本、觸發點與使用模式"]
+    C["LessonContextPacket：Token 預算、整條保留、TTL、Provenance"]
+    R["Runtime A / B：Adapter 消費前重驗並載入精確版本"]
+    D["Blocked / No lesson：不供應"]
+    U["UsageEvent：曝光、選取、實際採用、結果"]
+    E --> P1
+    E --> P2
+    P1 -->|只能提案| L
+    P2 -->|只能提案| L
+    L --> A
+    L -->|同一 Revision| B1
+    L -->|同一 Revision| B2
+    A -.->|各自決策| B1
+    A -.->|各自決策| B2
+    B1 --> G
+    B2 --> G
+    G -->|通過且符合預算| C
+    C -->|期限內且重驗通過| R
+    G -->|任何條件不符| D
+    R --> U
+    U -->|後續證據| A
+    classDef control fill:#EAF2FD,stroke:#99B9DF,color:#18354B
+    classDef data fill:#E6F4EC,stroke:#8CBBA3,color:#18354B
+    classDef retrieval fill:#EFE9F9,stroke:#B9A4D7,color:#18354B
+    classDef gate fill:#FFF2DD,stroke:#D7AC66,color:#18354B
+    classDef external fill:#F0F2F5,stroke:#B8C1CB,color:#18354B
+    class P1,P2,B1,B2 control
+    class L,A,U data
+    class C,R retrieval
+    class G gate
+    class E,D external

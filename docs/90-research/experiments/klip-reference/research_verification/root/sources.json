@@ -1,0 +1,26 @@
+{
+  "retrieved_at": "2026-12-09",
+  "sources": [
+    {
+      "repo": "chentong0/notetaker",
+      "commit": "6296164d3e3adc9684189e96f2b4c380ab37aa8a",
+      "path": "rl/advantage.py",
+      "local_name": "notetaker_advantage.py",
+      "git_blob_sha": "cfc020247e3a38af044ab2e184dee887b59a7b4d"
+    },
+    {
+      "repo": "chentong0/notetaker",
+      "commit": "6296164d3e3adc9684189e96f2b4c380ab37aa8a",
+      "path": "rl/reward.py",
+      "local_name": "notetaker_reward.py",
+      "git_blob_sha": "58f37d4df3ef12bfc2c52f1c2c2a4e11d1b9ff0f"
+    },
+    {
+      "repo": "google-research/reasoning-bank",
+      "commit": "ed80611788292ea739f1effd31f16c53823b8a0d",
+      "path": "WebArena/memory_management.py",
+      "local_name": "reasoningbank_memory.py",
+      "git_blob_sha": "cb852c863602b3a2597c174c2cdb7b48b5c3716e"
+    }
+  ]
+}

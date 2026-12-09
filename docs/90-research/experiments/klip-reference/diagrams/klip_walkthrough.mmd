@@ -1,0 +1,14 @@
+flowchart TD
+    S["來源快照與讀取紀錄"] --> P["Producer 提出候選"]
+    P --> I["Ingress 核對與保存"]
+    I --> R["不可變 Revision Registry"]
+    R --> E["目標評估與採用"]
+    E --> A["當前有效性與 ServingSlot"]
+    A --> D["候選查找與 Composer"]
+    D --> C["Runtime 重驗與替換 context"]
+    C --> T["獨立工具授權與執行"]
+    C --> U["Usage 與 TaskOutcome"]
+    T --> U
+    U --> E
+    V["來源修訂、撤權、可信反證"] --> A
+    V --> C

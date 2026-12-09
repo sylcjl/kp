@@ -1,0 +1,22 @@
+{
+  "protocol_version": "0.1",
+  "type": "AdoptionBinding",
+  "binding_id": "urn:example:binding:a",
+  "revision_id": "urn:example:lesson:inspect-contract:rev:1",
+  "target": {
+    "workspace_id": "urn:example:workspace:shared",
+    "project_id": "urn:example:project:a",
+    "app_id": "urn:example:app:a"
+  },
+  "generation": 1,
+  "decision": "approved",
+  "serving_state": "active",
+  "assessment_refs": [
+    "urn:example:assessment:a"
+  ],
+  "policy_ref": "urn:example:policy:lessons",
+  "environment": {
+    "model": "mock-model-1",
+    "tool_contract": "structured-query-1"
+  }
+}

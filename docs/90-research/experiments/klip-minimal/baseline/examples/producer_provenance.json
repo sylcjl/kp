@@ -1,0 +1,24 @@
+{
+  "artifact_refs": [
+    {
+      "id": "urn:example:harness_comparison:artifact:1",
+      "version": "1"
+    }
+  ],
+  "reports": [
+    {
+      "report_ref": {
+        "id": "urn:example:harness_comparison:report:1",
+        "version": "1"
+      },
+      "subject": {
+        "kind": "artifact",
+        "output_id": "urn:example:harness_comparison:output:artifact:1",
+        "artifact_ref": {
+          "id": "urn:example:harness_comparison:artifact:1",
+          "version": "1"
+        }
+      }
+    }
+  ]
+}

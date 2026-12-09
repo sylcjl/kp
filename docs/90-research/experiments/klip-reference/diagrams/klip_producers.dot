@@ -1,0 +1,37 @@
+digraph Producers {
+  graph [rankdir=TB, bgcolor="#FFFFFF", pad="0.36", nodesep="0.34", ranksep="0.47", splines=polyline, fontname="Noto Sans CJK TC", fontsize=23, fontcolor="#15334F", labelloc=t, label="KLIP｜方法分開，交換與治理共用\n", dpi=132];
+  node [shape=box, style="rounded,filled", fontname="Noto Sans CJK TC", fontsize=13, fontcolor="#18354B", color="#AFC4D7", fillcolor="#EDF4FC", margin="0.18,0.13", penwidth=1.2];
+  edge [fontname="Noto Sans CJK TC", fontsize=10, color="#7B8FA1", fontcolor="#53697E", arrowsize=0.65, penwidth=1.15];
+  evidence [label=<<B>經驗來源｜Agent Lake / Runtime Trace</B><BR/><FONT POINT-SIZE="11">資料與分析運算底座 · 固定 traces / feedback 快照</FONT>>, fillcolor="#F0F2F5"];
+  subgraph cluster_methods {
+    label="不同進化方法｜可獨立，也可共用資料底座";
+    fontname="Noto Sans CJK TC"; fontsize=12; color="#D7E1EB"; style="rounded"; margin=16;
+    {rank=same;
+      reflector [label=<<B>Trace reflector</B><BR/><FONT POINT-SIZE="11">觀察 → 條件化經驗</FONT>>];
+      harness [label=<<B>Harness²</B><BR/><FONT POINT-SIZE="11">比較 → Harness 改善</FONT>>];
+      wiki [label=<<B>WikiSkill</B><BR/><FONT POINT-SIZE="11">Wiki 知識 → Skill 演化</FONT>>];
+    }
+  }
+  ingress [label=<<B>Producer adapters + 共同提交入口</B><BR/><FONT POINT-SIZE="11">固定輸入 · 完整候選 · 來源閉包 · 去重與批次驗證</FONT><BR/><FONT POINT-SIZE="10">只能提案；不把上游 ACCEPTED 轉成目的端 active</FONT>>, fillcolor="#FFF2DD", color="#D7AC66"];
+  {rank=same;
+    artifact [label=<<B>Artifact references</B><BR/><FONT POINT-SIZE="11">Harness / Skill / Wiki</FONT><BR/><FONT POINT-SIZE="10">自身版本與變更流程</FONT>>, fillcolor="#EAF2FD"];
+    lesson [label=<<B>Lesson Registry</B><BR/><FONT POINT-SIZE="11">條件化、可重用的經驗</FONT><BR/><FONT POINT-SIZE="10">內容版本與各目標採用分開</FONT>>, fillcolor="#E6F4EC", color="#8CBBA3"];
+    report [label=<<B>Evaluation evidence</B><BR/><FONT POINT-SIZE="11">精確主體與比較條件</FONT><BR/><FONT POINT-SIZE="10">不自動歸功給每條 lesson</FONT>>, fillcolor="#E6F4EC", color="#8CBBA3"];
+  }
+  deploy [label=<<B>資產發布／載入 gate</B><BR/><FONT POINT-SIZE="10">授權 · 精確版本 · 相容性</FONT>>, fillcolor="#F0F2F5"];
+  composer [label=<<B>Context Composer</B><BR/><FONT POINT-SIZE="11">依角色、適用性、授權與預算組裝</FONT><BR/><FONT POINT-SIZE="10">Executor guidance / Optimizer input</FONT>>, fillcolor="#EFE9F9", color="#B9A4D7"];
+  {rank=same; deploy; composer;}
+  evidence -> reflector;
+  evidence -> harness;
+  evidence -> wiki;
+  reflector -> ingress;
+  harness -> ingress;
+  wiki -> ingress;
+  ingress -> lesson;
+  ingress -> artifact;
+  ingress -> report;
+  report -> lesson [style=dashed, constraint=false, label="獨立評估／採用依據"];
+  lesson -> composer;
+  artifact -> deploy;
+  composer -> harness [style=dashed, constraint=false, color="#7D65A5", label="授權後供進化器使用"];
+}

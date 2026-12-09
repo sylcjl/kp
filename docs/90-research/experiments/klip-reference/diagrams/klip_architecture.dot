@@ -1,0 +1,61 @@
+digraph KLIP {
+  graph [rankdir=TB, bgcolor="#FFFFFF", pad="0.38", nodesep="0.36", ranksep="0.48", splines=polyline, fontname="Noto Sans CJK TC", fontsize=24, fontcolor="#15334F", labelloc=t, label="KLIP｜共享經驗，獨立採用\n", dpi=144];
+  node [shape=box, style="rounded,filled", fontname="Noto Sans CJK TC", fontsize=14, fontcolor="#18354B", color="#AFC4D7", fillcolor="#EDF4FC", margin="0.20,0.13", penwidth=1.2];
+  edge [fontname="Noto Sans CJK TC", fontsize=10.5, color="#7B8FA1", fontcolor="#53697E", arrowsize=0.65, penwidth=1.15];
+
+  evidence [label=<<B>External Runtime / Trace Store</B><BR/><FONT POINT-SIZE="11">任務結果、工具觀察、授權 EvidenceRef</FONT>>, fillcolor="#F0F2F5", color="#B8C1CB"];
+
+  subgraph cluster_producers {
+    label="經驗生產者｜只能提出候選，不能自行啟用";
+    fontname="Noto Sans CJK TC"; fontsize=12; fontcolor="#53697E";
+    style="rounded"; color="#D7E1EB"; margin=16;
+    { rank=same;
+      reflector [label=<<B>Producer A</B><BR/>事後反思器<BR/><FONT POINT-SIZE="10">單次任務觀察 → 條件化建議</FONT>>];
+      comparator [label=<<B>Producer B</B><BR/>Harness 比較器<BR/><FONT POINT-SIZE="10">受控比較 → 改善經驗</FONT>>];
+    }
+  }
+
+  subgraph cluster_registry {
+    label="Experience Registry｜版本內容與效益證據分開";
+    fontname="Noto Sans CJK TC"; fontsize=12; fontcolor="#35705E";
+    style="rounded,filled"; color="#AFD6C4"; fillcolor="#F7FBF9"; margin=18;
+    { rank=same;
+      revision [label=<<B>LessonRevision</B><BR/><FONT POINT-SIZE="12">同一份不可變內容</FONT><BR/><FONT POINT-SIZE="10">Identity · Applicability · Evidence · Dependencies</FONT>>, fillcolor="#E6F4EC", color="#8CBBA3"];
+      assessment [label=<<B>Assessment</B><BR/><FONT POINT-SIZE="12">獨立評估與追加證據</FONT><BR/><FONT POINT-SIZE="10">Task scope · Evaluator version · Results</FONT>>, fillcolor="#E6F4EC", color="#8CBBA3"];
+    }
+  }
+
+  subgraph cluster_adoption {
+    label="AdoptionBinding｜每個 Project 各自評估、批准及切版";
+    fontname="Noto Sans CJK TC"; fontsize=12; fontcolor="#375F87";
+    style="rounded"; color="#B9D0E7"; margin=16;
+    { rank=same;
+      binding_a [label=<<B>Project A</B><BR/><FONT POINT-SIZE="12">approved · active</FONT><BR/><FONT POINT-SIZE="10">固定引用同一 LessonRevision</FONT>>, fillcolor="#EAF2FD", color="#99B9DF"];
+      binding_b [label=<<B>Project B</B><BR/><FONT POINT-SIZE="12">candidate · inactive</FONT><BR/><FONT POINT-SIZE="10">匯入後，仍需本地評估與批准</FONT>>, fillcolor="#EAF2FD", color="#99B9DF"];
+    }
+  }
+
+  resolve [label=<<B>Resolve + Context Composer</B><BR/><FONT POINT-SIZE="12">已核准且啟用 · 當前權限 · 適用條件</FONT><BR/><FONT POINT-SIZE="12">依賴有效 · 精確 Revision · 觸發點／使用模式</FONT>>, fillcolor="#FFF2DD", color="#D7AC66", penwidth=1.5];
+  packet [label=<<B>LessonContextPacket｜短期 Context 封包</B><BR/><FONT POINT-SIZE="12">Token 預算 · 整條保留 · TTL · Provenance</FONT><BR/><FONT POINT-SIZE="10">固定版本與使用場景；封包不取代當前授權</FONT>>, fillcolor="#EFE9F9", color="#B9A4D7"];
+  blocked [label=<<B>Blocked / No lesson</B><BR/><FONT POINT-SIZE="10">本圖中的 Project B 尚未獲准供應</FONT>>, fillcolor="#F0F2F5", color="#B8C1CB"];
+  runtime [label=<<B>Runtime A / Runtime B</B><BR/><FONT POINT-SIZE="12">Adapter 於消費前重驗，載入精確版本</FONT><BR/><FONT POINT-SIZE="10">不同 Framework，共用交換與消費契約</FONT>>, fillcolor="#EFE9F9", color="#B9A4D7"];
+  usage [label=<<B>UsageEvent</B><BR/><FONT POINT-SIZE="12">exposed → selected → applied → outcome</FONT><BR/><FONT POINT-SIZE="10">觀察訊號；不自動等於因果效益</FONT>>, fillcolor="#E6F4EC", color="#8CBBA3"];
+
+  evidence -> reflector;
+  evidence -> comparator;
+  reflector -> revision [label="KLIP candidate"];
+  comparator -> revision [label="KLIP candidate"];
+  revision -> assessment [label="精確版本評估", constraint=false];
+  revision -> binding_a [label="同一 Revision"];
+  revision -> binding_b [label="同一 Revision"];
+  assessment -> binding_a [style=dashed, label="決策依據"];
+  assessment -> binding_b [style=dashed, label="各自驗證"];
+  binding_a -> resolve;
+  binding_b -> resolve;
+  resolve -> packet [label="通過判定並符合預算"];
+  packet -> runtime [label="期限內且消費前重驗通過"];
+  resolve -> blocked [label="任一條件不符"];
+  { rank=same; packet; blocked; }
+  runtime -> usage;
+  usage -> assessment [label="後續證據，回到獨立評估", color="#5B9C80", fontcolor="#3D7D62", constraint=false];
+}

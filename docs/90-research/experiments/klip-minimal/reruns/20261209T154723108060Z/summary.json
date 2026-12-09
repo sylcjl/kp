@@ -1,0 +1,65 @@
+{
+  "report_date": "2026-12-09",
+  "executed_at_utc": "2026-12-09T15:47:26.207168+00:00",
+  "all_commands_passed": true,
+  "core_sha256_before": "17d92f828c75972d47f5604e92ea52097af068845d3bcb697e6a595e9b0dab66",
+  "core_sha256_after": "17d92f828c75972d47f5604e92ea52097af068845d3bcb697e6a595e9b0dab66",
+  "core_unchanged": true,
+  "baseline_snapshot_checked": true,
+  "model_calls": 0,
+  "native_framework_runs": 0,
+  "stages": [
+    {
+      "name": "baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "baseline/run_validation.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.282,
+      "report": "baseline_results.json",
+      "log": "baseline.log"
+    },
+    {
+      "name": "shared",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "validation/shared_scenarios.py",
+        "--variant",
+        "both",
+        "--output",
+        "shared_results.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.78,
+      "report": "shared_results.json",
+      "log": "shared.log"
+    },
+    {
+      "name": "audit",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "validation/audit_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.884,
+      "report": "audit_results.json",
+      "log": "audit.log"
+    },
+    {
+      "name": "adapters",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "change_exercise.run_exercise",
+        "--phase",
+        "expanded"
+      ],
+      "exit_code": 0,
+      "seconds": 0.143,
+      "report": "adapters_results.json",
+      "log": "adapters.log"
+    }
+  ],
+  "interpretation": "Passing executable scenarios do not imply all G01-G16 capabilities are implemented; consult gate_status.json and the report."
+}

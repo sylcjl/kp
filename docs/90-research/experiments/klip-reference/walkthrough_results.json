@@ -1,0 +1,83 @@
+{
+  "audit_date": "2026-12-09",
+  "scope": "Local contract integration through real FastAPI ASGI TestClient; explicitly mocked principals and scripted runtime; no listener/network/LLM calls.",
+  "command": "python -m unittest discover -s tests -p test_vertical_slice.py -v",
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "case_names": [
+    "test_vertical_slice.VerticalSliceTests.test_canonical_write_conflict_rolls_back_ingress_and_receipt_together",
+    "test_vertical_slice.VerticalSliceTests.test_evidence_invalidation_blocks_cached_packet_without_index_refresh",
+    "test_vertical_slice.VerticalSliceTests.test_failed_or_empty_refresh_never_restores_previous_slot",
+    "test_vertical_slice.VerticalSliceTests.test_other_runtime_cannot_consume_or_report_an_owned_packet",
+    "test_vertical_slice.VerticalSliceTests.test_real_trace_candidate_then_exact_revision_reaches_runtime_slot",
+    "test_vertical_slice.VerticalSliceTests.test_retracted_assessment_blocks_cached_packet_and_tool_boundary_clears_slot",
+    "test_vertical_slice.VerticalSliceTests.test_selected_slot_switch_is_atomic_and_stale_cas_leaves_no_review_writes",
+    "test_vertical_slice.VerticalSliceTests.test_step_change_invalidates_cached_context_and_requires_recomposition",
+    "test_vertical_slice.VerticalSliceTests.test_usage_requires_actual_injection_subject_and_observed_result_then_dedupes",
+    "test_vertical_slice.VerticalSliceTests.test_zero_lesson_outcomes_are_evidence_and_lessons_never_grant_tools"
+  ],
+  "source_consumer_identity": "Producer origin/manifest/evidence use source_run_id; packets/context/usage use a distinct consumer run_id.",
+  "actual_toy_source_trace": [
+    {
+      "action": "query",
+      "field": "invoice_total",
+      "status": "failure",
+      "error": "'invoice_total'"
+    },
+    {
+      "action": "inspect",
+      "status": "success",
+      "fields": [
+        "net_total"
+      ]
+    },
+    {
+      "action": "query",
+      "field": "net_total",
+      "status": "success",
+      "value": 100
+    }
+  ],
+  "tested_versions": {
+    "fastapi": "0.141.1",
+    "starlette": "1.6.0",
+    "httpx": "0.28.1",
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0"
+  },
+  "source_sha256": {
+    "reference/vertical_slice.py": "57874c0e86ed84f972f66e14aebecd17d744699c3604d205e3fb4e7519a2e6ef",
+    "tests/test_vertical_slice.py": "4cc9c06bdcbb443032c67618ab75a9ce2da4d552042a8022da5d6a059b8e1ca2",
+    "reference/klip.py": "286f012b79ef2d24c1ed0b607e5e5848bd5f26ef9c24df5b311dcc8376f9fa51",
+    "reference/composer.py": "af94a10494a6f4f9c65bc0207b9d479ffd9c5ddf0645f23684e657c197a2a5e9",
+    "reference/producer.py": "f919d8e5088abc75db81d11586a0f272a0d33b0e28ae9926381ad7eca2d5aa79",
+    "schema/klip.schema.json": "44760939f091185163753486281582766bd2b33207d2a76f67a803ddc7c92151",
+    "schema/context-packet.schema.json": "530f4bff7651f6bb2506a23a56611775a71865952d75f34dbb9998f679817777",
+    "schema/producer-submission.schema.json": "d764a357b0ffd6120be5c9cae953d1d088bf6f7a61d7f6ce437aa38df00b49e6"
+  },
+  "verified_boundaries": [
+    "candidate invisibility and exact canonical revision continuity",
+    "local locked copy-and-commit inbox plus registry atomicity",
+    "selected serving-slot integer CAS and old-binding exclusion",
+    "current evidence/assessment revocation independent of index refresh",
+    "principal/run/step-bound packet consumption",
+    "committed advisory-slot clearing on failure, empty result and tool boundary",
+    "exposure after actual slot write with digest and binding generation receipt",
+    "tool-result attribution to exact injection, packet and step",
+    "server-observed outcome result and observation identity dedupe",
+    "independent tool grants; zero-lesson TaskOutcome evidence"
+  ],
+  "limits": [
+    "No real producer connector or agent SDK integration",
+    "No LLM or natural-language understanding; RuntimeProbe writes an advisory string slot",
+    "No model efficacy or causal lesson benefit measurement",
+    "Mock principal header and local policy maps are not authentication/PDP",
+    "Single target and structured-query profile; stable sorting is not relevance search",
+    "In-memory single-process lock is not a durable transaction or distributed fencing",
+    "Mock whitespace counter is not a model tokenizer",
+    "Starlette emitted an httpx deprecation warning; the pinned ASGI test stack executed successfully"
+  ],
+  "test_output": "test_canonical_write_conflict_rolls_back_ingress_and_receipt_together (test_vertical_slice.VerticalSliceTests.test_canonical_write_conflict_rolls_back_ingress_and_receipt_together) ... ok\ntest_evidence_invalidation_blocks_cached_packet_without_index_refresh (test_vertical_slice.VerticalSliceTests.test_evidence_invalidation_blocks_cached_packet_without_index_refresh) ... ok\ntest_failed_or_empty_refresh_never_restores_previous_slot (test_vertical_slice.VerticalSliceTests.test_failed_or_empty_refresh_never_restores_previous_slot) ... ok\ntest_other_runtime_cannot_consume_or_report_an_owned_packet (test_vertical_slice.VerticalSliceTests.test_other_runtime_cannot_consume_or_report_an_owned_packet) ... ok\ntest_real_trace_candidate_then_exact_revision_reaches_runtime_slot (test_vertical_slice.VerticalSliceTests.test_real_trace_candidate_then_exact_revision_reaches_runtime_slot) ... ok\ntest_retracted_assessment_blocks_cached_packet_and_tool_boundary_clears_slot (test_vertical_slice.VerticalSliceTests.test_retracted_assessment_blocks_cached_packet_and_tool_boundary_clears_slot) ... ok\ntest_selected_slot_switch_is_atomic_and_stale_cas_leaves_no_review_writes (test_vertical_slice.VerticalSliceTests.test_selected_slot_switch_is_atomic_and_stale_cas_leaves_no_review_writes) ... ok\ntest_step_change_invalidates_cached_context_and_requires_recomposition (test_vertical_slice.VerticalSliceTests.test_step_change_invalidates_cached_context_and_requires_recomposition) ... ok\ntest_usage_requires_actual_injection_subject_and_observed_result_then_dedupes (test_vertical_slice.VerticalSliceTests.test_usage_requires_actual_injection_subject_and_observed_result_then_dedupes) ... ok\ntest_zero_lesson_outcomes_are_evidence_and_lessons_never_grant_tools (test_vertical_slice.VerticalSliceTests.test_zero_lesson_outcomes_are_evidence_and_lessons_never_grant_tools) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.395s\n\nOK\n"
+}

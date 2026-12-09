@@ -1,0 +1,197 @@
+{
+  "submission_version": "0.1",
+  "type": "ProducerSubmission",
+  "submission_id": "urn:example:wiki_skill_evolution:submission:1",
+  "adapter": {
+    "id": "urn:example:wiki_skill_evolution:adapter",
+    "version": "synthetic-1"
+  },
+  "producer_run": {
+    "run_id": "urn:example:wiki_skill_evolution:run:1",
+    "attempt_id": "urn:example:wiki_skill_evolution:attempt:1",
+    "method": {
+      "name": "wiki_skill_evolution",
+      "version": "synthetic-1"
+    },
+    "input_manifest_ref": {
+      "id": "urn:example:wiki_skill_evolution:manifest:input",
+      "version": "1"
+    }
+  },
+  "batch_sequence": 0,
+  "final": true,
+  "outputs": [
+    {
+      "output_id": "urn:example:wiki_skill_evolution:output:lesson:1",
+      "kind": "lesson",
+      "intent": "create",
+      "record": {
+        "protocol_version": "0.1",
+        "type": "LessonRevision",
+        "lesson_id": "urn:example:wiki_skill_evolution:lesson:1",
+        "revision_id": "urn:example:wiki_skill_evolution:revision:1",
+        "created_at": "2026-12-09T08:00:00Z",
+        "title": "Rejected skill change reveals missing contract precondition",
+        "content_language": "en",
+        "kind": "procedure",
+        "statement": "A rejected skill revision that assumed stale fields motivates checking a dynamic contract before query construction.",
+        "recommendation": "Resolve the current authorized contract before constructing the query; if it cannot be resolved, defer or ask for required information.",
+        "rationale": "The synthetic fixture contrasts an outdated field reference with a query built from the current contract.",
+        "limitations": [
+          "Synthetic producer profile; no real Agent Lake, Harness2, or WikiSkill integration.",
+          "Synthetic demonstration; no measured effectiveness is claimed.",
+          "Pinned contracts require their own migration or repair workflow."
+        ],
+        "targets": [
+          "skill",
+          "knowledge"
+        ],
+        "origin": {
+          "producer_id": "urn:example:wiki_skill_evolution:producer",
+          "run_id": "urn:example:wiki_skill_evolution:run:1",
+          "project_id": "urn:example:project:a",
+          "method": {
+            "name": "wiki_skill_evolution",
+            "version": "synthetic-1"
+          }
+        },
+        "consumption": {
+          "modes": [
+            "executor_guidance",
+            "optimizer_input"
+          ],
+          "triggers": [
+            "before_tool",
+            "offline"
+          ]
+        },
+        "applicability": {
+          "profile": "urn:kp:context-profile:structured-query:1",
+          "requires": [
+            {
+              "field": "task.family",
+              "op": "eq",
+              "value": "structured_data_query"
+            },
+            {
+              "field": "schema.contract_status",
+              "op": "in",
+              "value": [
+                "missing",
+                "stale"
+              ]
+            }
+          ],
+          "excludes": [
+            {
+              "field": "schema.contract_mode",
+              "op": "eq",
+              "value": "pinned"
+            }
+          ],
+          "required_capabilities": [
+            "urn:kp:capability:inspect-contract:1"
+          ]
+        },
+        "dependencies": [
+          {
+            "id": "urn:example:contract:structured-query",
+            "version": "1",
+            "purpose": "validity"
+          }
+        ],
+        "source_refs": [
+          "urn:example:wiki_skill_evolution:source:input"
+        ],
+        "evidence_refs": [
+          "urn:example:wiki_skill_evolution:evidence:1"
+        ],
+        "policy_ref": "urn:example:wiki_skill_evolution:policy:lessons",
+        "required_extensions": [
+          "urn:kp:extension:artifact-provenance:0.1"
+        ],
+        "extensions": {
+          "urn:kp:extension:artifact-provenance:0.1": {
+            "artifact_refs": [
+              {
+                "id": "urn:example:wiki_skill_evolution:artifact:1",
+                "version": "1"
+              }
+            ],
+            "reports": [
+              {
+                "report_ref": {
+                  "id": "urn:example:wiki_skill_evolution:report:1",
+                  "version": "1"
+                },
+                "subject": {
+                  "kind": "artifact",
+                  "output_id": "urn:example:wiki_skill_evolution:output:artifact:1",
+                  "artifact_ref": {
+                    "id": "urn:example:wiki_skill_evolution:artifact:1",
+                    "version": "1"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "artifact_refs": [
+        {
+          "id": "urn:example:wiki_skill_evolution:artifact:1",
+          "version": "1"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "urn:example:wiki_skill_evolution:evidence:1",
+          "version": "1"
+        }
+      ]
+    },
+    {
+      "output_id": "urn:example:wiki_skill_evolution:output:artifact:1",
+      "kind": "artifact",
+      "artifact_ref": {
+        "id": "urn:example:wiki_skill_evolution:artifact:1",
+        "version": "1"
+      },
+      "artifact_kind": "skill",
+      "reported_disposition": "rejected",
+      "evidence_refs": [
+        {
+          "id": "urn:example:wiki_skill_evolution:evidence:1",
+          "version": "1"
+        }
+      ]
+    }
+  ],
+  "reported_results": [
+    {
+      "report_ref": {
+        "id": "urn:example:wiki_skill_evolution:report:1",
+        "version": "1"
+      },
+      "subject": {
+        "kind": "artifact",
+        "output_id": "urn:example:wiki_skill_evolution:output:artifact:1",
+        "artifact_ref": {
+          "id": "urn:example:wiki_skill_evolution:artifact:1",
+          "version": "1"
+        }
+      },
+      "status": "fail",
+      "evidence_refs": [
+        {
+          "id": "urn:example:wiki_skill_evolution:evidence:1",
+          "version": "1"
+        }
+      ],
+      "reporter": {
+        "id": "urn:example:wiki_skill_evolution:upstream-reporter",
+        "version": "synthetic-1"
+      }
+    }
+  ]
+}

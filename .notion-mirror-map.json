@@ -1069,6 +1069,16 @@
     "42a2cf37e09d81ee92e5c3ee647aa495": {
       "title": "02.1.A — L1–L5 功能堆疊圖｜Business View",
       "path": "docs/02-product-definition/pages/02.1.a-l1-l5-functional-capability-stack-business-view.md"
+    },
+    "4312cf37e09d81af91c1da3663ac955a": {
+      "title": "Lessons 標準協議與 Context Composer｜KLIP 0.1 落地提案",
+      "path": "docs/90-research/pages/lessons-protocol-context-composer.md",
+      "synced_at": "2026-12-10"
+    },
+    "4312cf37e09d81d6a8d5c4827e2a0e0a": {
+      "title": "ADR（草案）｜Lesson Interchange Protocol 與 Context Composer 消費契約",
+      "path": "docs/91-architecture-decisions/pages/adr-lessons-context-consumption.md",
+      "synced_at": "2026-12-10"
     }
   }
 }

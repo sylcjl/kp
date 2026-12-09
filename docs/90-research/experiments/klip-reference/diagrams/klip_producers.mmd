@@ -1,0 +1,22 @@
+flowchart TD
+    E["Evidence snapshots：Agent Lake 或 Runtime traces"]
+    R["Trace reflector：抽取可重用經驗"]
+    H["Harness²：比較與改進 harness"]
+    W["WikiSkill：整理知識與演化 skills"]
+    P["Producer adapters 與共同 ingress"]
+    L["Lesson Registry：版本與獨立採用"]
+    A["Artifact references：harness、skill、wiki"]
+    V["Evaluation reports：精確主體與環境"]
+    C["Context Composer：依消費目的組裝"]
+    E --> R
+    E --> H
+    E --> W
+    R --> P
+    H --> P
+    W --> P
+    P --> L
+    P --> A
+    P --> V
+    V -.->|獨立評估與採用決策| L
+    L --> C
+    A -.->|另經資產授權與部署| C

@@ -1,0 +1,75 @@
+--- minimal/history/service_600_lines.py
++++ minimal/service.py
+@@ -6,12 +6,16 @@
+ Multiple lineages share that fixed template; serving has a fixed whole-lesson
+ count/UTF-8 byte cap, not a tokenizer or model context-window guarantee. Database
+ record retention is unbounded; compaction and lifecycle retention are absent.
++Runtime calls are serialized through one service instance's existing RLock.
++Use one active runtime service instance/process per database; this is not a
++cross-instance lease. Independent connections may still exercise adoption CAS.
+ Deliveries are durable INTERNAL receipts, not portable LessonContextPackets.
+ DemoPolicy is a fixture, not authentication/PDP. No model, production tool,
+ cross-process runtime slot transport, distributed transaction or efficacy claim.
+ """
+ from contextlib import contextmanager
+ from datetime import datetime, timezone
++from functools import wraps
+ from hashlib import sha256
+ import json
+ from pathlib import Path
+@@ -85,6 +89,15 @@
+         return value
+     except (ValueError, TypeError, UnicodeError) as exc:
+         raise ProtocolError("malformed_json") from exc
++
++
++def serialized_runtime(method):
++    """Keep committed clear and subsequent work in one local runtime boundary."""
++    @wraps(method)
++    def call(self, *args, **kwargs):
++        with self.lock:
++            return method(self, *args, **kwargs)
++    return call
+ 
+ 
+ class DemoPolicy:
+@@ -365,6 +378,7 @@
+                 self._save_receipt(op_id, "adopt", actor, None, result, request)
+         return result
+ 
++    @serialized_runtime
+     def set_context(self, actor, run_id, *, attributes=None, profile=None, capabilities=None):
+         self._clear(actor, run_id)
+         with self._tx("context"):
+@@ -428,6 +442,7 @@
+     def _empty(reason):
+         return {"status": "empty", "packet_id": None, "injection_id": None, "revision_ids": [], "text": "", "reason": reason}
+ 
++    @serialized_runtime
+     def refresh(self, actor, run_id):
+         self._clear(actor, run_id)
+         with self._tx("refresh"):
+@@ -477,6 +492,7 @@
+             self._eligible(actor, run, adoption)
+         return delivery
+ 
++    @serialized_runtime
+     def consume_cached(self, actor, run_id, packet_id):
+         self._clear(actor, run_id)
+         with self._tx("consume"):
+@@ -489,6 +505,7 @@
+                 return self._empty(exc.reason)
+             return self._emit(actor, run, delivery)
+ 
++    @serialized_runtime
+     def advance(self, actor, run_id):
+         self._clear(actor, run_id)
+         with self._tx("advance"):
+@@ -516,6 +533,7 @@
+             self.db.execute("UPDATE records SET valid=0 WHERE id=?", (ref,))
+         return {"ref": ref, "valid": False}
+ 
++    @serialized_runtime
+     def tool_action(self, actor, run_id, action, field_name=None):
+         old = self._clear(actor, run_id)
+         with self._tx("tool"):

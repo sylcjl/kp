@@ -3,7 +3,7 @@
 **來源**：[Knowledge Platform on Notion](https://app.notion.com/p/4252cf37e09d8157a41ecf215e60da38)（唯一正式來源）  
 **目標**：`sylcjl/kp`，`main`（目前 Public；原則仍依文件發布授權）  
 **初次同步日期**：2026-11-29
-**增量同步日期**：2026-12-02
+**增量同步日期**：2026-12-10
 
 ## 本次已建立
 
@@ -36,3 +36,13 @@
 - 新增 [02.1.A — L1–L5 功能堆疊圖｜Business View](02-product-definition/pages/02.1.a-l1-l5-functional-capability-stack-business-view.md)，保存三張 SVG 與三份 Mermaid 原始碼、Executive Summary 及讀圖說明。
 - 新增獨立具名圖檔至 `02-product-definition/diagrams/`，保留既有架構圖和技術文件。
 - 更新 02.1 Feature Map、02.2 Release Roadmap 的導覽與 Notion ID 對照。使用者明確要求本視圖同步至現有 Public repo；未變更 visibility、Feature ID、Release 範圍或 ADR。
+
+
+## 2026-12-10 增量同步｜Lessons 提案、驗證與主管版
+
+- 依使用者本輪「也更新到 GitHub」指示，同步本次 Lessons 研究內容至現有 `sylcjl/kp`。同步前確認為 Public；未改動 repository visibility。
+- 新增完整 Notion 提案鏡像（含第19節精簡驗證、第20節主管版）、Proposed ADR 與主管閱讀入口；保持 Notion 決策權威。
+- 新增兩份研究實驗套件：完整 reference／上游原碼核對，以及獨立 SQLite 精簡實作／對照與故障測試。包含來源 license、固定版本、歷史失敗與實際 diff；不是正式 KP platform runtime。
+- 既有本地驗證：完整reference 95/95、共同情境38/38、獨立audit 19/19、adapter suite 6/6。這些是不同測試單位，不合併宣稱商業效益。
+- G16 原生來源證據綁定、真實 SDK／LLM 效益、多程序 runtime ownership 及長期維護成本仍未驗證。
+- 保留兩份套件內容及 checksum；Notion 圖片／HTML 附件在主鏡像改成 repository 內 SVG／檔案連結。更新 README、研究索引及 Notion page-ID 對照，未刪除原檔。

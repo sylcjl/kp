@@ -1,0 +1,61 @@
+digraph Lifecycle {
+  graph [rankdir=TB, bgcolor="#FFFFFF", pad="0.36", nodesep="0.36", ranksep="0.52", splines=polyline, fontname="Noto Sans CJK TC", fontsize=24, fontcolor="#15334F", labelloc=t, label="KLIP｜批准、供應狀態與存取判定\n", dpi=144];
+  node [shape=box, style="rounded,filled", fontname="Noto Sans CJK TC", fontsize=14, fontcolor="#18354B", color="#AFC4D7", fillcolor="#EDF4FC", margin="0.18,0.12", penwidth=1.2];
+  edge [fontname="Noto Sans CJK TC", fontsize=10.5, color="#7B8FA1", fontcolor="#53697E", arrowsize=0.65, penwidth=1.15];
+
+  subgraph cluster_decision {
+    label="① Approval decision｜由目的 Project / App 決定";
+    fontname="Noto Sans CJK TC"; fontsize=13; fontcolor="#375F87";
+    style="rounded,filled"; color="#B9D0E7"; fillcolor="#F8FAFE"; margin=18;
+    candidate [label="candidate\n尚待評估"];
+    { rank=same;
+      approved [label="approved\n允許提出啟用", fillcolor="#E6F4EC", color="#8CBBA3"];
+      rejected [label="rejected\n不准採用", fillcolor="#F0F2F5", color="#B8C1CB"];
+    }
+    candidate -> approved [label="通過本地決策"];
+    candidate -> rejected [label="未通過"];
+  }
+
+  subgraph cluster_serving {
+    label="② Serving state｜與 Approval 分開儲存";
+    fontname="Noto Sans CJK TC"; fontsize=13; fontcolor="#35705E";
+    style="rounded,filled"; color="#AFD6C4"; fillcolor="#F7FBF9"; margin=18;
+    { rank=same;
+      inactive [label="inactive\n尚未供應", fillcolor="#F0F2F5", color="#B8C1CB"];
+      activation [label=<<B>啟用／重啟檢查</B><BR/><FONT POINT-SIZE="11">approved ＋ 當前授權</FONT><BR/><FONT POINT-SIZE="11">依賴有效 ＋ 相容版本</FONT>>, fillcolor="#FFF2DD", color="#D7AC66"];
+    }
+    active [label=<<B>active</B><BR/>可進入取用判定>, fillcolor="#E6F4EC", color="#8CBBA3", penwidth=1.5];
+    { rank=same;
+      dormant [label="dormant\n暫停主動供應", fillcolor="#EDF4FC", color="#AFC4D7"];
+      suspended [label="suspended\n存在待解風險", fillcolor="#FFF2DD", color="#D7AC66"];
+      retired [label="retired\n已取代或退役", fillcolor="#F0F2F5", color="#B8C1CB"];
+    }
+    inactive -> activation [label="申請啟用"];
+    activation -> active [label="檢查通過"];
+    active -> dormant [label="暫無供應價值"];
+    active -> suspended [label="反證／依賴失效"];
+    active -> retired [label="核准退役"];
+    dormant -> activation [style=dashed, label="重新評估", constraint=false];
+    suspended -> activation [style=dashed, label="問題解決後重驗", constraint=false];
+  }
+
+  approved -> activation [label="批准不是自動啟用"];
+
+  subgraph cluster_resolution {
+    label="③ Effective access｜每一次 Resolve 都必須重新檢查";
+    fontname="Noto Sans CJK TC"; fontsize=13; fontcolor="#8E642C";
+    style="rounded,filled"; color="#E1C08B"; fillcolor="#FFFCF6"; margin=18;
+    resolve [label=<<B>Resolve Gate</B><BR/><FONT POINT-SIZE="11">active ＋ 當前權限 ＋ 適用條件</FONT><BR/><FONT POINT-SIZE="11">有效依賴 ＋ 精確 Revision</FONT>>, fillcolor="#FFF2DD", color="#D7AC66", penwidth=1.5];
+    auth [label=<<B>Current authorization</B><BR/><FONT POINT-SIZE="11">ACL 撤銷優先阻擋</FONT><BR/><FONT POINT-SIZE="10">不等待非同步狀態更新</FONT>>, fillcolor="#EDF4FC", color="#99B9DF"];
+    { rank=same;
+      allow [label="Serve exact revision\n供應指定版本", fillcolor="#EFE9F9", color="#B9A4D7"];
+      deny [label="Deny / No lesson\n不供應內容", fillcolor="#F0F2F5", color="#B8C1CB"];
+    }
+    auth -> resolve [label="權威政策", constraint=false];
+    resolve -> allow [label="全部通過"];
+    resolve -> deny [label="任何條件不符"];
+  }
+
+  active -> resolve [label="每次取用", minlen=2];
+  retired -> deny [style=invis];
+}

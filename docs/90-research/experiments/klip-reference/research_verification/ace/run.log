@@ -1,0 +1,140 @@
+  Added bullet err-00002 to section common_mistakes_to_avoid
+  Added bullet err-00003 to section common_mistakes_to_avoid
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Failed to parse merged bullet, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Error merging bullets: fixture: no LLM available, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 3 bulletpoints (threshold=0.85)...
+Found 2 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+  Merging group 2: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 3 -> 2 (1 bullets merged/removed)
+⚠️  Skipping bulletpoint analysis (dependencies not available)
+  Added bullet err-00002 to section common_mistakes_to_avoid
+  Added bullet err-00003 to section common_mistakes_to_avoid
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Failed to parse merged bullet, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Error merging bullets: fixture: no LLM available, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 3 bulletpoints (threshold=0.85)...
+Found 2 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+  Merging group 2: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 3 -> 2 (1 bullets merged/removed)
+⚠️  Skipping bulletpoint analysis (dependencies not available)
+  Added bullet err-00002 to section common_mistakes_to_avoid
+  Added bullet err-00003 to section common_mistakes_to_avoid
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Failed to parse merged bullet, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Error merging bullets: fixture: no LLM available, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 3 bulletpoints (threshold=0.85)...
+Found 2 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+  Merging group 2: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 3 -> 2 (1 bullets merged/removed)
+⚠️  Skipping bulletpoint analysis (dependencies not available)
+  Added bullet err-00002 to section common_mistakes_to_avoid
+  Added bullet err-00003 to section common_mistakes_to_avoid
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Failed to parse merged bullet, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Error merging bullets: fixture: no LLM available, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 3 bulletpoints (threshold=0.85)...
+Found 2 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+  Merging group 2: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 3 -> 2 (1 bullets merged/removed)
+⚠️  Skipping bulletpoint analysis (dependencies not available)
+  Added bullet err-00002 to section common_mistakes_to_avoid
+  Added bullet err-00003 to section common_mistakes_to_avoid
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Failed to parse merged bullet, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+⚠️  Error merging bullets: fixture: no LLM available, keeping first bullet from group
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 2 bulletpoints (threshold=0.9)...
+Found 1 groups of similar bulletpoints
+✓ Bulletpoint analysis complete: 2 -> 1 (1 bullets merged/removed)
+Analyzing 3 bulletpoints (threshold=0.85)...
+Found 2 groups of similar bulletpoints
+  Merging group 1: 2 bullets -> 1
+  Merging group 2: 2 bullets -> 1
+✓ Bulletpoint analysis complete: 3 -> 2 (1 bullets merged/removed)
+⚠️  Skipping bulletpoint analysis (dependencies not available)

@@ -1,0 +1,169 @@
+{
+  "executed_at": "2026-12-09T14:34:09.507622+00:00",
+  "suite": "producer ingress synthetic conformance",
+  "submission_version": "0.1",
+  "tests_run": 29,
+  "passed": 29,
+  "failures": 0,
+  "errors": 0,
+  "duration_seconds": 0.127804,
+  "schema_metaschemas": {
+    "producer-submission": "passed",
+    "producer-provenance": "passed"
+  },
+  "fixtures": [
+    {
+      "path": "examples/producers/harness_comparison.json",
+      "status": "passed"
+    },
+    {
+      "path": "examples/producers/trace_reflection.json",
+      "status": "passed"
+    },
+    {
+      "path": "examples/producers/wiki_skill_evolution.json",
+      "status": "passed"
+    },
+    {
+      "path": "examples/producer_provenance.json",
+      "status": "passed",
+      "schema": "urn:kp:extension:artifact-provenance:0.1"
+    }
+  ],
+  "cases": [
+    {
+      "test": "test_producer.ProducerTests.test_altered_retry_cannot_replace_accepted_content_or_receipt",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_artifact_and_report_provenance_survive_core_and_optimizer_render",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_artifact_only_does_not_become_lesson",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_authoritative_report_for_different_candidate_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_current_source_revocation_blocks_admission_and_replay",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_evidence_snapshot_uri_version_is_immutable_across_runs",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_exact_bytes_identity_includes_json_whitespace",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_exact_replay_and_authorized_relay_preserve_original_receipt",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_extractor_and_transport_identity_are_distinct",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_final_zero_output_is_valid_without_dummy_lesson",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_gap_old_sequence_and_final_ordering",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_invalid_second_output_leaves_no_partial_records_or_sequence",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_multi_lesson_and_artifact_outputs_are_distinct",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_new_submission_id_cannot_reuse_output_identity",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_producer_rejects_nonfinite_json_overflow",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_provenance_handler_checks_historical_version_and_exact_report_subject",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_provenance_must_be_required_and_cannot_add_unsubmitted_refs",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_rejected_skill_still_yields_failure_lesson_candidate",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_replay_keeps_original_target_policy_and_respects_producer_revocation",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_revision_cas_full_snapshot_and_old_revision_preserved",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_server_source_closure_cannot_be_removed",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_stale_attempt_and_closed_run_new_delivery_rejected_but_replay_allowed",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_tenant_scope_and_promotion_fields_are_not_client_inputs",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_three_synthetic_profiles_preserve_method_and_candidate_semantics",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_transitive_artifact_evidence_cannot_be_dropped_or_skip_authorization",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_unregistered_adapter_missing_authority_and_delta_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_upstream_adopted_or_pass_report_cannot_activate",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_versioned_evidence_manifest_and_artifact_changes_block",
+      "status": "passed"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_wrapper_only_artifact_or_report_provenance_is_rejected",
+      "status": "passed"
+    }
+  ],
+  "review_fixes": [
+    "Artifact transitive evidence closure is mandatory, versioned and authorized.",
+    "Replay authorizes original saved target/policy/resources and preserves original receipt.",
+    "Server-owned can_submit is explicit and must be true, including on replay.",
+    "Atomic global evidence snapshot URI-to-version pins reject reuse with a different version; new upstream snapshots require new URIs.",
+    "Supporting artifact/report provenance survives core through a required strict extension, with no truth or deployment grant.",
+    "Typed JSON comparison and nonfinite-value rejection use the shared core helper.",
+    "Synthetic H2 and WikiSkill admission/core/approval/render roundtrips preserve refs, reject unknown handler and deny metadata revocation."
+  ],
+  "limitations": [
+    "In-memory single-threaded demonstration; immutable pin catalog and transactions require production persistence.",
+    "Version pins prove consistent identity/version labels, not artifact/evidence byte authenticity.",
+    "Three synthetic profiles, not native Agent Lake/Harness2/WikiSkill adapters.",
+    "Roundtrip tests use synthetic independent review records; production review workflow and native extraction are separate integrations.",
+    "Whole-run source/evidence closure remains deliberately conservative; partition batches by supported derivation lineage.",
+    "Provenance callbacks must use trusted exact historical catalog snapshots and current derived-use plus metadata-read authorization; they never grant install/activation.",
+    "No LLM, real tasks, deployment, model efficacy or causal reward experiment."
+  ]
+}

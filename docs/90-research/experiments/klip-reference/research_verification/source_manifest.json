@@ -1,0 +1,123 @@
+{
+  "retrieved_date": "2026-12-09",
+  "purpose": "Pinned original-code inspection and credential-free function tests; not full benchmark reproduction.",
+  "sources": [
+    {
+      "repository": "microsoft/TokenEconomizer",
+      "commit": "7993da53b42288263e2837c96707a2fc30f90066",
+      "upstream_path": "tokeneconomizer/microskills/lifecycle.py",
+      "local_path": "upstream/tokeneconomizer/lifecycle.py",
+      "git_blob_sha": "7bae14c03f648eb9d8adeaae87c93aa07a7d7527",
+      "permalink": "https://github.com/microsoft/TokenEconomizer/blob/7993da53b42288263e2837c96707a2fc30f90066/tokeneconomizer/microskills/lifecycle.py",
+      "sha256": "7f6baf6683a4f41fe057183c3816b624da67943a68f03a276e4096509712a178"
+    },
+    {
+      "repository": "microsoft/EvoLib",
+      "commit": "98266b2d22e146c19c651b1126ae81ff072f65e0",
+      "upstream_path": "EvoLib/evolib_agent.py",
+      "local_path": "upstream/evolib/evolib_agent.py",
+      "git_blob_sha": "fff57ac7cd1ed45282cecf78f7d7ba78111a5518",
+      "permalink": "https://github.com/microsoft/EvoLib/blob/98266b2d22e146c19c651b1126ae81ff072f65e0/EvoLib/evolib_agent.py",
+      "sha256": "039947634cc4d12c82c205efc0625ea60b06a2bc8da2045e0a650baf04ab26ae"
+    },
+    {
+      "repository": "microsoft/EvoLib",
+      "commit": "98266b2d22e146c19c651b1126ae81ff072f65e0",
+      "upstream_path": "EvoLib/utils.py",
+      "local_path": "upstream/evolib/utils.py",
+      "git_blob_sha": "a7d1e2708d2d18563782755b470a41a37ea04856",
+      "permalink": "https://github.com/microsoft/EvoLib/blob/98266b2d22e146c19c651b1126ae81ff072f65e0/EvoLib/utils.py",
+      "sha256": "8c60b540cc3e5fc169c6a2dda80b5d54c41c10ba7a06d830291dbeaa25494ce3"
+    },
+    {
+      "repository": "microsoft/Sico",
+      "commit": "10b3805cc757ef19731e23f92840a13665e3ce9e",
+      "upstream_path": "core/app/experiences/playbook/delta.py",
+      "local_path": "upstream/sico/delta.py",
+      "git_blob_sha": "21d76d9d5719d80e0b8814559764569aa9868acf",
+      "permalink": "https://github.com/microsoft/Sico/blob/10b3805cc757ef19731e23f92840a13665e3ce9e/core/app/experiences/playbook/delta.py",
+      "sha256": "de62e0e5aa80b6e1ea3742b6f4f2fba416c4ca6aa8c0aa19e7f7113d37111467"
+    },
+    {
+      "repository": "microsoft/Sico",
+      "commit": "10b3805cc757ef19731e23f92840a13665e3ce9e",
+      "upstream_path": "core/app/experiences/playbook/model.py",
+      "local_path": "upstream/sico/model.py",
+      "git_blob_sha": "72070e74cd5b8e4af474f27d54ecf676614047f2",
+      "permalink": "https://github.com/microsoft/Sico/blob/10b3805cc757ef19731e23f92840a13665e3ce9e/core/app/experiences/playbook/model.py",
+      "sha256": "2ec3a7c87db19e6e5c4944acffcdbe4e117b9726d792e196864028b09bf76e57"
+    },
+    {
+      "repository": "microsoft/Sico",
+      "commit": "10b3805cc757ef19731e23f92840a13665e3ce9e",
+      "upstream_path": "core/app/experiences/playbook/consolidator.py",
+      "local_path": "upstream/sico/consolidator.py",
+      "git_blob_sha": "08908febdfa55c781599fa60ee8e22e683da2711",
+      "permalink": "https://github.com/microsoft/Sico/blob/10b3805cc757ef19731e23f92840a13665e3ce9e/core/app/experiences/playbook/consolidator.py",
+      "sha256": "2daee74267c41db87fbb07dd2498baeec6457f31b30e7abe62b0777ae8432c76"
+    },
+    {
+      "repository": "microsoft/Sico",
+      "commit": "10b3805cc757ef19731e23f92840a13665e3ce9e",
+      "upstream_path": "core/app/experiences/playbook/similarity.py",
+      "local_path": "upstream/sico/similarity.py",
+      "git_blob_sha": "8a8846c909a3b60edd121acaf7a34865f962d541",
+      "permalink": "https://github.com/microsoft/Sico/blob/10b3805cc757ef19731e23f92840a13665e3ce9e/core/app/experiences/playbook/similarity.py",
+      "sha256": "8ba892734d8f07f6d9f98b4eedb15db0358f6c5daf67cc7ea5f0403c23fea16e"
+    },
+    {
+      "repository": "microsoft/Sico",
+      "commit": "10b3805cc757ef19731e23f92840a13665e3ce9e",
+      "upstream_path": "core/tests/experiences/test_playbook_prune.py",
+      "local_path": "upstream/sico/test_playbook_prune.py",
+      "git_blob_sha": "012297f823ff503d8c55662b0cd81607aac30bb5",
+      "permalink": "https://github.com/microsoft/Sico/blob/10b3805cc757ef19731e23f92840a13665e3ce9e/core/tests/experiences/test_playbook_prune.py",
+      "sha256": "5980cf477170000f891565d41e14b90d80d807b8bb1fff39fb5443f020c817ea"
+    },
+    {
+      "repository": "google-research/harness2",
+      "commit": "6868817518876de8fd170c6a8354daca273b6191",
+      "upstream_path": "harness2/core/library.py",
+      "local_path": "upstream/harness2/library.py",
+      "git_blob_sha": "39e50684b4044e483a3c16a447958044d4b5e6de",
+      "permalink": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/harness2/core/library.py",
+      "sha256": "00219fda201a030f43b35b49c4e73ccf336aedc81164144c435b4b06a1256dd3"
+    },
+    {
+      "repository": "microsoft/TokenEconomizer",
+      "commit": "7993da53b42288263e2837c96707a2fc30f90066",
+      "upstream_path": "LICENSE",
+      "local_path": "upstream/tokeneconomizer/LICENSE",
+      "git_blob_sha": "9003ea9e9eace590d66dfa2941266e463d75606c",
+      "permalink": "https://github.com/microsoft/TokenEconomizer/blob/7993da53b42288263e2837c96707a2fc30f90066/LICENSE",
+      "sha256": "275b4dd619de4e16a017b10d0beec72abbbbf14ee8a2fc68f8bdb398e821f623"
+    },
+    {
+      "repository": "microsoft/EvoLib",
+      "commit": "98266b2d22e146c19c651b1126ae81ff072f65e0",
+      "upstream_path": "LICENSE",
+      "local_path": "upstream/evolib/LICENSE",
+      "git_blob_sha": "9003ea9e9eace590d66dfa2941266e463d75606c",
+      "permalink": "https://github.com/microsoft/EvoLib/blob/98266b2d22e146c19c651b1126ae81ff072f65e0/LICENSE",
+      "sha256": "275b4dd619de4e16a017b10d0beec72abbbbf14ee8a2fc68f8bdb398e821f623"
+    },
+    {
+      "repository": "microsoft/Sico",
+      "commit": "10b3805cc757ef19731e23f92840a13665e3ce9e",
+      "upstream_path": "LICENSE",
+      "local_path": "upstream/sico/LICENSE",
+      "git_blob_sha": "22aed37e650bbf933b6983cda9c2c5db65dcdd04",
+      "permalink": "https://github.com/microsoft/Sico/blob/10b3805cc757ef19731e23f92840a13665e3ce9e/LICENSE",
+      "sha256": "7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322"
+    },
+    {
+      "repository": "google-research/harness2",
+      "commit": "6868817518876de8fd170c6a8354daca273b6191",
+      "upstream_path": "LICENSE",
+      "local_path": "upstream/harness2/LICENSE",
+      "git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "permalink": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

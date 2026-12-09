@@ -27,6 +27,16 @@
 - [Executive Summary](docs/90-research/pages/platform-design-philosophies-splunk-palantir.md#executive-summary)
 - [Splunk、Palantir Foundry 與其他系統完整報告](docs/90-research/pages/platform-design-philosophies-splunk-palantir.md)
 
+## Lessons 經驗管理與精簡驗證（Proposed）
+
+- [主管版：價值、試點範圍與決策依據](docs/90-research/pages/lessons-executive-brief.md)
+- [Lessons 協議與 Context Composer 完整提案](docs/90-research/pages/lessons-protocol-context-composer.md)
+- [可重跑的精簡驗證套件](docs/90-research/experiments/klip-minimal/README.md)
+- [完整 reference 與官方研究原碼核對](docs/90-research/experiments/klip-reference/README.md)
+- [Proposed ADR](docs/91-architecture-decisions/pages/adr-lessons-context-consumption.md)
+
+本次包含實際文件、程式、結果與歷史反例；原生來源接入、模型效益及多程序 runtime 協調仍未驗證。
+
 ## Documentation
 
 | Volume | Topic |

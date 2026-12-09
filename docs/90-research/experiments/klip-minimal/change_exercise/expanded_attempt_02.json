@@ -1,0 +1,317 @@
+{
+  "phase": "expanded",
+  "scope": "Synthetic native-shaped source/runtime adapter expansion through the real local SQLite pipeline; not native connectors.",
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "source_count": 2,
+  "runtime_count": 2,
+  "positive_pipeline_pairs": 4,
+  "missing_observation_pipeline_cases": 2,
+  "pipeline_observations": [
+    {
+      "source_adapter": "synthetic_tool_events_a",
+      "runtime_adapter": "synthetic_flat_runtime_a",
+      "missing_observation": false,
+      "source_run_id": "urn:minimal:source-run:33bea4a3a2784cba877a353ead296aff",
+      "consumer_run_id": "urn:minimal:run:80cc3e88623e450ba512e6defbf84f39",
+      "revision_id": "urn:minimal:revision:025b3b9c8c9746a2b758191be312dcd7",
+      "candidate_status": "empty",
+      "adopted_status": "injected",
+      "slot_empty": false,
+      "normalized_trace": [
+        {
+          "action": "query",
+          "field": "invoice_total",
+          "status": "failure",
+          "error": "'invoice_total'"
+        },
+        {
+          "action": "inspect",
+          "status": "success",
+          "fields": [
+            "net_total"
+          ]
+        },
+        {
+          "action": "query",
+          "field": "net_total",
+          "status": "success",
+          "value": 100
+        }
+      ],
+      "normalized_runtime": {
+        "profile": "urn:kp:context-profile:structured-query:1",
+        "attributes": {
+          "task.family": "structured_data_query",
+          "schema.contract_status": "stale",
+          "schema.contract_mode": "dynamic"
+        },
+        "capabilities": [
+          "urn:kp:capability:inspect-contract:1"
+        ]
+      },
+      "scope": "Real local SQLite service; synthetic mappings and scripted tool; no model interpretation"
+    },
+    {
+      "source_adapter": "synthetic_tool_events_a",
+      "runtime_adapter": "synthetic_nested_runtime_b",
+      "missing_observation": false,
+      "source_run_id": "urn:minimal:source-run:67ef8f4c9c334b08b865d1d0c73a579c",
+      "consumer_run_id": "urn:minimal:run:b8290c59da204f7ea359157b0d031903",
+      "revision_id": "urn:minimal:revision:620ce48737dc4de3a8c8e8f758d65eb1",
+      "candidate_status": "empty",
+      "adopted_status": "injected",
+      "slot_empty": false,
+      "normalized_trace": [
+        {
+          "action": "query",
+          "field": "invoice_total",
+          "status": "failure",
+          "error": "'invoice_total'"
+        },
+        {
+          "action": "inspect",
+          "status": "success",
+          "fields": [
+            "net_total"
+          ]
+        },
+        {
+          "action": "query",
+          "field": "net_total",
+          "status": "success",
+          "value": 100
+        }
+      ],
+      "normalized_runtime": {
+        "profile": "urn:kp:context-profile:structured-query:1",
+        "attributes": {
+          "task.family": "structured_data_query",
+          "schema.contract_status": "stale",
+          "schema.contract_mode": "dynamic"
+        },
+        "capabilities": [
+          "urn:kp:capability:inspect-contract:1"
+        ]
+      },
+      "scope": "Real local SQLite service; synthetic mappings and scripted tool; no model interpretation"
+    },
+    {
+      "source_adapter": "synthetic_diagnostic_bundle_b",
+      "runtime_adapter": "synthetic_flat_runtime_a",
+      "missing_observation": false,
+      "source_run_id": "urn:minimal:source-run:77ac657d8ad1428997a96f734cb6b3b8",
+      "consumer_run_id": "urn:minimal:run:73c3c1c1c0704ec78c0131c69a5b6077",
+      "revision_id": "urn:minimal:revision:813cdf5046664008b29f48ef0f5f4214",
+      "candidate_status": "empty",
+      "adopted_status": "injected",
+      "slot_empty": false,
+      "normalized_trace": [
+        {
+          "action": "query",
+          "field": "invoice_total",
+          "status": "failure",
+          "error": "'invoice_total'"
+        },
+        {
+          "action": "inspect",
+          "status": "success",
+          "fields": [
+            "net_total"
+          ]
+        },
+        {
+          "action": "query",
+          "field": "net_total",
+          "status": "success",
+          "value": 100
+        }
+      ],
+      "normalized_runtime": {
+        "profile": "urn:kp:context-profile:structured-query:1",
+        "attributes": {
+          "task.family": "structured_data_query",
+          "schema.contract_status": "stale",
+          "schema.contract_mode": "dynamic"
+        },
+        "capabilities": [
+          "urn:kp:capability:inspect-contract:1"
+        ]
+      },
+      "scope": "Real local SQLite service; synthetic mappings and scripted tool; no model interpretation"
+    },
+    {
+      "source_adapter": "synthetic_diagnostic_bundle_b",
+      "runtime_adapter": "synthetic_nested_runtime_b",
+      "missing_observation": false,
+      "source_run_id": "urn:minimal:source-run:460105c083544a17a5bc47c6a4661c11",
+      "consumer_run_id": "urn:minimal:run:ebe48488aaf04abebf869b2f0a1618e4",
+      "revision_id": "urn:minimal:revision:2a1b2003b4834b38b27c906e186d5a8f",
+      "candidate_status": "empty",
+      "adopted_status": "injected",
+      "slot_empty": false,
+      "normalized_trace": [
+        {
+          "action": "query",
+          "field": "invoice_total",
+          "status": "failure",
+          "error": "'invoice_total'"
+        },
+        {
+          "action": "inspect",
+          "status": "success",
+          "fields": [
+            "net_total"
+          ]
+        },
+        {
+          "action": "query",
+          "field": "net_total",
+          "status": "success",
+          "value": 100
+        }
+      ],
+      "normalized_runtime": {
+        "profile": "urn:kp:context-profile:structured-query:1",
+        "attributes": {
+          "task.family": "structured_data_query",
+          "schema.contract_status": "stale",
+          "schema.contract_mode": "dynamic"
+        },
+        "capabilities": [
+          "urn:kp:capability:inspect-contract:1"
+        ]
+      },
+      "scope": "Real local SQLite service; synthetic mappings and scripted tool; no model interpretation"
+    },
+    {
+      "source_adapter": "synthetic_tool_events_a",
+      "runtime_adapter": "synthetic_flat_runtime_a",
+      "missing_observation": true,
+      "source_run_id": "urn:minimal:source-run:652f9ff684bf4e3483e3bffa51628e33",
+      "consumer_run_id": "urn:minimal:run:1ad2f1330c0347e3bd7c3ce2fa67607c",
+      "revision_id": "urn:minimal:revision:c2018647fbcb4dafb1f6e25c05a6189b",
+      "candidate_status": "empty",
+      "adopted_status": "empty",
+      "slot_empty": true,
+      "normalized_trace": [
+        {
+          "action": "query",
+          "field": "invoice_total",
+          "status": "failure",
+          "error": "'invoice_total'"
+        },
+        {
+          "action": "inspect",
+          "status": "success",
+          "fields": [
+            "net_total"
+          ]
+        },
+        {
+          "action": "query",
+          "field": "net_total",
+          "status": "success",
+          "value": 100
+        }
+      ],
+      "normalized_runtime": {
+        "profile": "urn:kp:context-profile:structured-query:1",
+        "attributes": {
+          "task.family": "structured_data_query",
+          "schema.contract_mode": "dynamic"
+        },
+        "capabilities": [
+          "urn:kp:capability:inspect-contract:1"
+        ]
+      },
+      "scope": "Real local SQLite service; synthetic mappings and scripted tool; no model interpretation"
+    },
+    {
+      "source_adapter": "synthetic_tool_events_a",
+      "runtime_adapter": "synthetic_nested_runtime_b",
+      "missing_observation": true,
+      "source_run_id": "urn:minimal:source-run:c127e05a33ff4dcaafd1d896b18015fa",
+      "consumer_run_id": "urn:minimal:run:ddb5e59edda447c6bfc353ded19600d9",
+      "revision_id": "urn:minimal:revision:b57f614cce1440cb8501731dbbce1b61",
+      "candidate_status": "empty",
+      "adopted_status": "empty",
+      "slot_empty": true,
+      "normalized_trace": [
+        {
+          "action": "query",
+          "field": "invoice_total",
+          "status": "failure",
+          "error": "'invoice_total'"
+        },
+        {
+          "action": "inspect",
+          "status": "success",
+          "fields": [
+            "net_total"
+          ]
+        },
+        {
+          "action": "query",
+          "field": "net_total",
+          "status": "success",
+          "value": 100
+        }
+      ],
+      "normalized_runtime": {
+        "profile": "urn:kp:context-profile:structured-query:1",
+        "attributes": {
+          "task.family": "structured_data_query",
+          "schema.contract_mode": "dynamic"
+        },
+        "capabilities": [
+          "urn:kp:capability:inspect-contract:1"
+        ]
+      },
+      "scope": "Real local SQLite service; synthetic mappings and scripted tool; no model interpretation"
+    }
+  ],
+  "core_sha256_before": {
+    "baseline/reference/klip.py": "286f012b79ef2d24c1ed0b607e5e5848bd5f26ef9c24df5b311dcc8376f9fa51",
+    "baseline/schema/klip.schema.json": "44760939f091185163753486281582766bd2b33207d2a76f67a803ddc7c92151",
+    "minimal/__init__.py": "1b55d7af1dd18814adc49ecd94f0701fc947424feb7c2c251a178d36ab6f7c0c",
+    "minimal/service.py": "ab673da3538bb562ead169159d7f1daf2d8eedc80ef29766e116c8f744926ac4"
+  },
+  "core_sha256_after": {
+    "baseline/reference/klip.py": "286f012b79ef2d24c1ed0b607e5e5848bd5f26ef9c24df5b311dcc8376f9fa51",
+    "baseline/schema/klip.schema.json": "44760939f091185163753486281582766bd2b33207d2a76f67a803ddc7c92151",
+    "minimal/__init__.py": "1b55d7af1dd18814adc49ecd94f0701fc947424feb7c2c251a178d36ab6f7c0c",
+    "minimal/service.py": "ab673da3538bb562ead169159d7f1daf2d8eedc80ef29766e116c8f744926ac4"
+  },
+  "core_unchanged_during_execution": true,
+  "exercise_source_sha256": {
+    "change_exercise/__init__.py": "82ea84844032476040efc1b7031c30bf99143471eccd023c62043f28d376e7da",
+    "change_exercise/common.py": "143bf99c2a1f401e177df0153b82915d1a13f10813456f19124ce5d0fab85287",
+    "change_exercise/run_exercise.py": "788e0a3cf0732076b3d9a10ef2df1874b6b9551fafad442a524d51e49db930fb",
+    "change_exercise/runtime_a.py": "d0ba33b9041842033513cdba3acd24c705e6c770ffc7a116d1ba2d942c263079",
+    "change_exercise/runtime_b.py": "04e59e8616287364766d8a701c4f4471c77e272cd437f47ab614cd159aae07ea",
+    "change_exercise/source_a.py": "679bfb21a466d884ad3fea64d0e6d0ad92ce2301642529ca19c24192499b7a34",
+    "change_exercise/source_b.py": "b287c3a1ec6ab1b823495b83301beacd1474dbdc8e98a363a74b46cee9213674"
+  },
+  "test_output": "test_each_installed_source_runtime_pair_reaches_the_pipeline (__main__.ExtensionExercise.test_each_installed_source_runtime_pair_reaches_the_pipeline) ... ok\ntest_malformed_source_is_rejected_before_capture (__main__.ExtensionExercise.test_malformed_source_is_rejected_before_capture) ... ok\ntest_missing_context_observation_is_not_defaulted_or_served (__main__.ExtensionExercise.test_missing_context_observation_is_not_defaulted_or_served) ... ok\ntest_required_artifact_profile_is_rejected_not_stripped (__main__.ExtensionExercise.test_required_artifact_profile_is_rejected_not_stripped) ... ok\ntest_runtime_mapping_cannot_import_identity_or_authority_fields (__main__.ExtensionExercise.test_runtime_mapping_cannot_import_identity_or_authority_fields) ... ok\ntest_service_authority_rejects_unauthorized_capture_and_context_updates (__main__.ExtensionExercise.test_service_authority_rejects_unauthorized_capture_and_context_updates) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.044s\n\nOK\n",
+  "limits": [
+    "No LangGraph/ADK/LangSmith/Harness2/WikiSkill native integration.",
+    "The baseline already centralizes policy; this proves bounded adapter compatibility, not automatic maintenance-cost reduction.",
+    "Only the fixed structured-query profile and template producer are supported.",
+    "Unsupported required artifact provenance is rejected; it is not silently discarded.",
+    "No LLM call, no semantic extraction evaluation, no causal efficacy claim."
+  ],
+  "change_impact": {
+    "added_source_files": [
+      "change_exercise/runtime_b.py",
+      "change_exercise/source_b.py"
+    ],
+    "removed_source_files": [],
+    "modified_existing_source_files": [],
+    "core_unchanged_since_initial": false,
+    "initial_successful": true
+  },
+  "attempt_record": "expanded_attempt_02.json"
+}

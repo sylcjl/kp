@@ -76,3 +76,14 @@ AWS 將不可變版本與具名端點分離；DEFAULT 自動跟隨最新版本�
 ### 成熟平台架構哲學（Proposed）
 
 - [Splunk、Palantir Foundry 與其他系統｜Executive Summary、架構圖及研究](pages/platform-design-philosophies-splunk-palantir.md)
+
+
+### Lessons 協議與精簡實作驗證（Proposed，2026-12-10 同步）
+
+- [主管版說明](pages/lessons-executive-brief.md)
+- [完整協議、研究與最新驗證](pages/lessons-protocol-context-composer.md)
+- [精簡驗證套件](experiments/klip-minimal/README.md)
+- [完整 reference 與 GitHub 原碼核對](experiments/klip-reference/README.md)
+- [Proposed ADR](../91-architecture-decisions/pages/adr-lessons-context-consumption.md)
+
+本地工程驗證與真實任務效益分開記錄；G16 原生 source identity／raw snapshot binding 仍僅部分完成。此同步不改既定 release 或 Accepted ADR。

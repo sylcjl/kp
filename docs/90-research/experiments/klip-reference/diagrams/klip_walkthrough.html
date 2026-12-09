@@ -1,0 +1,176 @@
+<!doctype html><html lang="zh-Hant"><meta charset="UTF-8"><title>Lessons 完整交接</title><style>body{margin:0;padding:16px;background:#F6F8FC;font-family:sans-serif}svg{width:100%;height:auto;max-height:100vh}</style><svg width="901pt" height="481pt"
+ viewBox="0.00 0.00 900.98 481.48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(30.24 451.24)">
+<title>LessonsFlow</title>
+<polygon fill="#f6f8fc" stroke="transparent" points="-30.24,30.24 -30.24,-451.24 870.74,-451.24 870.74,30.24 -30.24,30.24"/>
+<text text-anchor="middle" x="420.25" y="-401" font-family="Noto Sans CJK TC" font-size="20.00" fill="#17304f">Lessons 產生到消費：完整交接與當前權威</text>
+<text text-anchor="middle" x="420.25" y="-379" font-family="Noto Sans CJK TC" font-size="20.00" fill="#17304f">本地資料鏈已串接；真實模型、Agent 框架、PDP 與持久 DB 待整合</text>
+<!-- capture -->
+<g id="node1" class="node">
+<title>capture</title>
+<path fill="#e5eefc" stroke="#cbd5e1" d="M217,-369C217,-369 12,-369 12,-369 6,-369 0,-363 0,-357 0,-357 0,-329 0,-329 0,-323 6,-317 12,-317 12,-317 217,-317 217,-317 223,-317 229,-323 229,-329 229,-329 229,-357 229,-357 229,-363 223,-369 217,-369"/>
+<text text-anchor="middle" x="114.5" y="-346.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">1 來源快照</text>
+<text text-anchor="middle" x="114.5" y="-331.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">固定 run／evidence／讀取範圍</text>
+</g>
+<!-- producer -->
+<g id="node2" class="node">
+<title>producer</title>
+<path fill="#e5eefc" stroke="#cbd5e1" d="M478,-369C478,-369 299,-369 299,-369 293,-369 287,-363 287,-357 287,-357 287,-329 287,-329 287,-323 293,-317 299,-317 299,-317 478,-317 478,-317 484,-317 490,-323 490,-329 490,-329 490,-357 490,-357 490,-363 484,-369 478,-369"/>
+<text text-anchor="middle" x="388.5" y="-346.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">2 Producer</text>
+<text text-anchor="middle" x="388.5" y="-331.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">0..N 候選與產物／報告引用</text>
+</g>
+<!-- capture&#45;&gt;producer -->
+<g id="edge9" class="edge">
+<title>capture&#45;&gt;producer</title>
+<path fill="none" stroke="#7f94ac" d="M229.35,-343C245.05,-343 265.36,-343 279.64,-343"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="279.89,-345.45 286.89,-343 279.89,-340.55 279.89,-345.45"/>
+</g>
+<!-- review -->
+<g id="node4" class="node">
+<title>review</title>
+<path fill="#e3f3eb" stroke="#cbd5e1" d="M205.5,-270C205.5,-270 23.5,-270 23.5,-270 17.5,-270 11.5,-264 11.5,-258 11.5,-258 11.5,-230 11.5,-230 11.5,-224 17.5,-218 23.5,-218 23.5,-218 205.5,-218 205.5,-218 211.5,-218 217.5,-224 217.5,-230 217.5,-230 217.5,-258 217.5,-258 217.5,-264 211.5,-270 205.5,-270"/>
+<text text-anchor="middle" x="114.5" y="-247.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">4 獨立評估／採用</text>
+<text text-anchor="middle" x="114.5" y="-232.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">精確 target 與 environment</text>
+</g>
+<!-- capture&#45;&gt;review -->
+<!-- registry -->
+<g id="node3" class="node">
+<title>registry</title>
+<path fill="#e5eefc" stroke="#cbd5e1" d="M755.5,-369C755.5,-369 569.5,-369 569.5,-369 563.5,-369 557.5,-363 557.5,-357 557.5,-357 557.5,-329 557.5,-329 557.5,-323 563.5,-317 569.5,-317 569.5,-317 755.5,-317 755.5,-317 761.5,-317 767.5,-323 767.5,-329 767.5,-329 767.5,-357 767.5,-357 767.5,-363 761.5,-369 755.5,-369"/>
+<text text-anchor="middle" x="662.5" y="-346.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">3 Ingress → Registry</text>
+<text text-anchor="middle" x="662.5" y="-331.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">原子接收同一 exact revision</text>
+</g>
+<!-- producer&#45;&gt;registry -->
+<g id="edge10" class="edge">
+<title>producer&#45;&gt;registry</title>
+<path fill="none" stroke="#7f94ac" d="M490.31,-343C504.74,-343 531.07,-343 549.76,-343"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="550.25,-345.45 557.25,-343 550.25,-340.55 550.25,-345.45"/>
+</g>
+<!-- invalid -->
+<g id="node6" class="node">
+<title>invalid</title>
+<path fill="#fff0e6" stroke="#d7a27b" d="M457,-270C457,-270 320,-270 320,-270 314,-270 308,-264 308,-258 308,-258 308,-230 308,-230 308,-224 314,-218 320,-218 320,-218 457,-218 457,-218 463,-218 469,-224 469,-230 469,-230 469,-258 469,-258 469,-264 463,-270 457,-270"/>
+<text text-anchor="middle" x="388.5" y="-247.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">撤回／修訂／反證</text>
+<text text-anchor="middle" x="388.5" y="-232.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">先阻擋，再更新索引</text>
+</g>
+<!-- producer&#45;&gt;invalid -->
+<!-- registry&#45;&gt;review -->
+<g id="edge11" class="edge">
+<title>registry&#45;&gt;review</title>
+<path fill="none" stroke="#7f94ac" d="M557.49,-323.41C462.04,-306.52 321.7,-281.68 224.67,-264.5"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="225.08,-262.09 217.76,-263.28 224.23,-266.91 225.08,-262.09"/>
+</g>
+<!-- authority -->
+<g id="node5" class="node">
+<title>authority</title>
+<path fill="#e3f3eb" stroke="#5b9e81" stroke-width="2" d="M761.5,-270C761.5,-270 563.5,-270 563.5,-270 557.5,-270 551.5,-264 551.5,-258 551.5,-258 551.5,-230 551.5,-230 551.5,-224 557.5,-218 563.5,-218 563.5,-218 761.5,-218 761.5,-218 767.5,-218 773.5,-224 773.5,-230 773.5,-230 773.5,-258 773.5,-258 773.5,-264 767.5,-270 761.5,-270"/>
+<text text-anchor="middle" x="662.5" y="-247.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">5 當前供應權威</text>
+<text text-anchor="middle" x="662.5" y="-232.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">有效評估＋ServingSlot＋授權</text>
+</g>
+<!-- registry&#45;&gt;authority -->
+<!-- review&#45;&gt;authority -->
+<g id="edge12" class="edge">
+<title>review&#45;&gt;authority</title>
+<path fill="none" stroke="#7f94ac" d="M216.35,-270.05C262.97,-281.98 308,-293.5 308,-293.5 308,-293.5 469,-293.5 469,-293.5 469,-293.5 509.74,-283.08 553.84,-271.8"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="554.48,-274.16 560.65,-270.05 553.26,-269.42 554.48,-274.16"/>
+</g>
+<!-- discovery -->
+<g id="node7" class="node">
+<title>discovery</title>
+<path fill="#ece8fb" stroke="#cbd5e1" d="M180.5,-161C180.5,-161 48.5,-161 48.5,-161 42.5,-161 36.5,-155 36.5,-149 36.5,-149 36.5,-121 36.5,-121 36.5,-115 42.5,-109 48.5,-109 48.5,-109 180.5,-109 180.5,-109 186.5,-109 192.5,-115 192.5,-121 192.5,-121 192.5,-149 192.5,-149 192.5,-155 186.5,-161 180.5,-161"/>
+<text text-anchor="middle" x="114.5" y="-138.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">6 候選查找</text>
+<text text-anchor="middle" x="114.5" y="-123.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">索引只提供候選 IDs</text>
+</g>
+<!-- review&#45;&gt;discovery -->
+<!-- authority&#45;&gt;discovery -->
+<g id="edge14" class="edge">
+<title>authority&#45;&gt;discovery</title>
+<path fill="none" stroke="#7f94ac" d="M551.27,-221.28C447.35,-200.99 294.42,-171.13 199.82,-152.66"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="200.17,-150.23 192.83,-151.29 199.23,-155.04 200.17,-150.23"/>
+</g>
+<!-- runtime -->
+<g id="node9" class="node">
+<title>runtime</title>
+<path fill="#ece8fb" stroke="#9981c4" stroke-width="2" d="M762,-161C762,-161 563,-161 563,-161 557,-161 551,-155 551,-149 551,-149 551,-121 551,-121 551,-115 557,-109 563,-109 563,-109 762,-109 762,-109 768,-109 774,-115 774,-121 774,-121 774,-149 774,-149 774,-155 768,-161 762,-161"/>
+<text text-anchor="middle" x="662.5" y="-138.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">8 Runtime consume</text>
+<text text-anchor="middle" x="662.5" y="-123.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">清舊 slot → 重驗 → 提交 input</text>
+</g>
+<!-- authority&#45;&gt;runtime -->
+<!-- authority&#45;&gt;runtime -->
+<g id="edge17" class="edge">
+<title>authority&#45;&gt;runtime</title>
+<path fill="none" stroke="#5b9e81" d="M670.87,-217.88C674.75,-206.26 678.5,-195 678.5,-195 678.5,-195 678.5,-184 678.5,-184 678.5,-184 676.07,-176.71 673.1,-167.81"/>
+<polygon fill="#5b9e81" stroke="#5b9e81" points="675.41,-166.99 670.87,-161.12 670.76,-168.54 675.41,-166.99"/>
+<text text-anchor="middle" x="730" y="-187" font-family="Noto Sans CJK TC" font-size="10.00" fill="#4a617d">consume 再查目前狀態</text>
+</g>
+<!-- invalid&#45;&gt;authority -->
+<g id="edge13" class="edge">
+<title>invalid&#45;&gt;authority</title>
+<path fill="none" stroke="#7f94ac" d="M469.36,-244C475.77,-244 479.83,-244 479.83,-244 479.83,-244 517.14,-244 544.07,-244"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="544.35,-246.45 551.35,-244 544.35,-241.55 544.35,-246.45"/>
+</g>
+<!-- composer -->
+<g id="node8" class="node">
+<title>composer</title>
+<path fill="#ece8fb" stroke="#cbd5e1" d="M481.5,-161C481.5,-161 295.5,-161 295.5,-161 289.5,-161 283.5,-155 283.5,-149 283.5,-149 283.5,-121 283.5,-121 283.5,-115 289.5,-109 295.5,-109 295.5,-109 481.5,-109 481.5,-109 487.5,-109 493.5,-115 493.5,-121 493.5,-121 493.5,-149 493.5,-149 493.5,-155 487.5,-161 481.5,-161"/>
+<text text-anchor="middle" x="388.5" y="-138.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">7 Context Composer</text>
+<text text-anchor="middle" x="388.5" y="-123.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">適用性／衝突／整條 budget</text>
+</g>
+<!-- invalid&#45;&gt;composer -->
+<!-- discovery&#45;&gt;composer -->
+<g id="edge15" class="edge">
+<title>discovery&#45;&gt;composer</title>
+<path fill="none" stroke="#7f94ac" d="M192.75,-135C200.65,-135 205.83,-135 205.83,-135 205.83,-135 249.21,-135 276.17,-135"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="276.3,-137.45 283.3,-135 276.3,-132.55 276.3,-137.45"/>
+</g>
+<!-- composer&#45;&gt;runtime -->
+<g id="edge16" class="edge">
+<title>composer&#45;&gt;runtime</title>
+<path fill="none" stroke="#7f94ac" d="M493.7,-135C506.86,-135 527,-135 543.45,-135"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="543.71,-137.45 550.71,-135 543.71,-132.55 543.71,-137.45"/>
+</g>
+<!-- tool -->
+<g id="node10" class="node">
+<title>tool</title>
+<path fill="#eff3f7" stroke="#cbd5e1" d="M442.5,-52C442.5,-52 334.5,-52 334.5,-52 328.5,-52 322.5,-46 322.5,-40 322.5,-40 322.5,-12 322.5,-12 322.5,-6 328.5,0 334.5,0 334.5,0 442.5,0 442.5,0 448.5,0 454.5,-6 454.5,-12 454.5,-12 454.5,-40 454.5,-40 454.5,-46 448.5,-52 442.5,-52"/>
+<text text-anchor="middle" x="388.5" y="-29.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">9 工具執行</text>
+<text text-anchor="middle" x="388.5" y="-14.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">執行權獨立核對</text>
+</g>
+<!-- composer&#45;&gt;tool -->
+<!-- runtime&#45;&gt;tool -->
+<g id="edge18" class="edge">
+<title>runtime&#45;&gt;tool</title>
+<path fill="none" stroke="#7f94ac" d="M598.26,-108.91C556.67,-92.67 502.48,-71.51 459.59,-54.76"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="460.22,-52.38 452.81,-52.11 458.44,-56.94 460.22,-52.38"/>
+</g>
+<!-- usage -->
+<g id="node11" class="node">
+<title>usage</title>
+<path fill="#eff3f7" stroke="#cbd5e1" d="M778,-52C778,-52 547,-52 547,-52 541,-52 535,-46 535,-40 535,-40 535,-12 535,-12 535,-6 541,0 547,0 547,0 778,0 778,0 784,0 790,-6 790,-12 790,-12 790,-40 790,-40 790,-46 784,-52 778,-52"/>
+<text text-anchor="middle" x="662.5" y="-29.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">10 Usage／TaskOutcome</text>
+<text text-anchor="middle" x="662.5" y="-14.8" font-family="Noto Sans CJK TC" font-size="14.00" fill="#17304f">綁實際 receipt；保留零 lesson 結果</text>
+</g>
+<!-- runtime&#45;&gt;usage -->
+<!-- runtime&#45;&gt;usage -->
+<g id="edge20" class="edge">
+<title>runtime&#45;&gt;usage</title>
+<path fill="none" stroke="#7f94ac" d="M670.87,-108.88C674.75,-97.26 678.5,-86 678.5,-86 678.5,-86 678.5,-75 678.5,-75 678.5,-75 676.07,-67.71 673.1,-58.81"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="675.41,-57.99 670.87,-52.12 670.76,-59.54 675.41,-57.99"/>
+<text text-anchor="middle" x="738" y="-78" font-family="Noto Sans CJK TC" font-size="10.00" fill="#4a617d">實際 input 後才記 exposed</text>
+</g>
+<!-- tool&#45;&gt;usage -->
+<g id="edge19" class="edge">
+<title>tool&#45;&gt;usage</title>
+<path fill="none" stroke="#7f94ac" d="M454.88,-26C469.04,-26 479.83,-26 479.83,-26 479.83,-26 504.06,-26 527.56,-26"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="527.81,-28.45 534.81,-26 527.81,-23.55 527.81,-28.45"/>
+</g>
+<!-- usage&#45;&gt;review -->
+<g id="edge21" class="edge">
+<title>usage&#45;&gt;review</title>
+<path fill="none" stroke="#7f94ac" stroke-dasharray="5,2" d="M736.83,-52.12C771.18,-63.74 804.5,-75 804.5,-75 804.5,-75 804.5,-86 804.5,-86 804.5,-86 788.5,-195 788.5,-195 788.5,-195 293.5,-218 293.5,-218 293.5,-218 261.49,-222.47 224.54,-227.63"/>
+<polygon fill="#7f94ac" stroke="#7f94ac" points="224.18,-225.21 217.59,-228.6 224.86,-230.06 224.18,-225.21"/>
+<text text-anchor="middle" x="820.5" y="-132.5" font-family="Noto Sans CJK TC" font-size="10.00" fill="#4a617d">後續評估</text>
+</g>
+</g>
+</svg>
+</html>

@@ -1,0 +1,95 @@
+{
+  "repository": "GoogleCloudPlatform/knowledge-compiler",
+  "commit": "ed9b6f137893aa6dbca294ed374799a4289f5bca",
+  "source_role": "Google org downstream implementation, not established as paper authors experimental code",
+  "source_blobs_verified": 4,
+  "python": "3.12.16",
+  "case_count": 8,
+  "repeat_count": 3,
+  "all_repeats_identical": true,
+  "method": "Original evaluator and parser; temporary synthetic files; apply_impact=False; original proposal helper.",
+  "limitations": "No task rollout, LLM, real vault, actual deployment, ledger CAS concurrency or benchmark efficacy test.",
+  "cases": [
+    {
+      "case": "equal_perfect_accepts_without_applying",
+      "decision": "ACCEPTED",
+      "baseline_passed": 1,
+      "candidate_passed": 1,
+      "total_cases": 1,
+      "regressions": [],
+      "skill_files_unchanged": true,
+      "impact_ledger_updated": null
+    },
+    {
+      "case": "strict_pattern_improvement_accepts_without_applying",
+      "decision": "ACCEPTED",
+      "baseline_passed": 1,
+      "candidate_passed": 2,
+      "total_cases": 2,
+      "regressions": [],
+      "skill_files_unchanged": true,
+      "impact_ledger_updated": null
+    },
+    {
+      "case": "equal_incomplete_rejects_without_applying",
+      "decision": "REJECTED",
+      "baseline_passed": 1,
+      "candidate_passed": 1,
+      "total_cases": 2,
+      "regressions": [],
+      "skill_files_unchanged": true,
+      "impact_ledger_updated": null
+    },
+    {
+      "case": "regression_blocks_aggregate_improvement",
+      "decision": "REJECTED",
+      "baseline_passed": 2,
+      "candidate_passed": 3,
+      "total_cases": 4,
+      "regressions": [
+        "alpha"
+      ],
+      "skill_files_unchanged": true,
+      "impact_ledger_updated": null
+    },
+    {
+      "case": "wiki_reference_rejects_even_when_patterns_pass",
+      "decision": "REJECTED",
+      "baseline_passed": 1,
+      "candidate_passed": 1,
+      "total_cases": 1,
+      "regressions": [],
+      "skill_files_unchanged": true,
+      "impact_ledger_updated": null
+    },
+    {
+      "case": "empty_evaluation_suite_rejects",
+      "decision": "REJECTED",
+      "baseline_passed": 0,
+      "candidate_passed": 0,
+      "total_cases": 0,
+      "regressions": [],
+      "skill_files_unchanged": true,
+      "impact_ledger_updated": null
+    },
+    {
+      "case": "normalized_errors_group_but_keep_sample_strings",
+      "proposal_count": 1,
+      "trigger_count": 2,
+      "record_fields": [
+        "category",
+        "diff_preview",
+        "evidence",
+        "proposal_id",
+        "proposed_guardrail",
+        "trigger_count"
+      ]
+    },
+    {
+      "case": "correction_count_capped_by_stored_samples",
+      "input_corrections": 9,
+      "reported_trigger_count": 5,
+      "note": "The code counts retained samples, capped at 5; not an uncapped event count."
+    }
+  ]
+}

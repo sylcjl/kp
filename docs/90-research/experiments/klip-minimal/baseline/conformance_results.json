@@ -1,0 +1,535 @@
+{
+  "report_date": "2026-12-09",
+  "scope": "Deterministic reference + real in-process FastAPI ASGI handling; no LLM, external PDP, durable DB or real Agent framework.",
+  "python": "3.12.16",
+  "dependencies": {
+    "jsonschema": "4.26.0",
+    "fastapi": "0.141.1",
+    "starlette": "1.6.0",
+    "httpx": "0.28.1"
+  },
+  "tests_run": 95,
+  "tests_passed": 95,
+  "successful": true,
+  "test_groups": {
+    "test_composer": 21,
+    "test_contract": 35,
+    "test_producer": 29,
+    "test_vertical_slice": 10
+  },
+  "elapsed_seconds": 0.981,
+  "tests": [
+    {
+      "test": "test_composer.ComposerTests.test_atomic_budget_omits_whole_lesson_and_preserves_all_qualifiers",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_binding_generation_invalidates_packet",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_client_cannot_extend_issued_ttl_or_replace_packet_identity",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_consumer_cannot_combine_conflicting_individual_packets",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_context_fingerprint_covers_environment_capabilities_profile_and_attributes",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_context_number_overflow_is_not_a_finite_attestation",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_counts_complete_joined_section_including_separator",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_current_dependency_and_budget_still_checked_at_consume",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_current_source_revoke_blocks_cached_packet_even_without_epoch_change",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_empty_packet_valid_and_no_fake_exposure",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_epoch_change_rejects_cache",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_evidence_only_revocation_blocks_already_issued_packet",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_expired_packet_rejected_even_if_authorized",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_explicit_conflict_group_withheld_before_budget_selection",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_exposure_is_distinct_from_separately_observed_application",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_missing_or_denied_authorization_leaks_no_candidate_in_omissions",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_missing_trusted_packet_issuer_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_rendered_payload_substitution_cannot_strip_conditions",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_target_isolation_and_run_scope",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_two_consumer_roles_select_different_lessons",
+      "status": "PASS"
+    },
+    {
+      "test": "test_composer.ComposerTests.test_wrong_trigger_and_consumer_mismatch_block",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_activation_requires_authoritative_assessment_lookup",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_allowed_app_is_not_serving_state_mutation_authority",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_assessment_must_match_target",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_bad_uri_bad_type_and_unknown_property_fail_schema",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_boolean_number_substitution_cannot_reuse_immutable_revision",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_capability_completeness_changes_missing_semantics",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_changed_revision_does_not_inherit_binding",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_cloud_event_envelope_must_preserve_native_identity",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_consumption_is_required_and_closed",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_contains_uses_array_membership_and_type_mismatch_is_unknown",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_cross_project_requires_own_binding",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_dependency_version_change_blocks",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_empty_predicates_are_not_universal_approval",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_environment_change_requires_local_reassessment",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_evidence_derived_use_revocation_blocks_serving_without_raw_read",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_evidence_references_never_auto_activate",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_exact_payload_hash_and_duplicate_json_keys",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_explicit_authority_activates_and_cas_blocks_stale_write",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_forged_active_binding_is_not_authoritative",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_immutable_revision_cannot_be_silently_replaced",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_missing_attribute_blocks",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_open_extensions_still_require_finite_json_values",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_out_of_order_notification_cannot_revive_retired_binding",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_pinned_contract_is_excluded",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_protocol_is_exact_0_1_not_automatic_minor_compatibility",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_required_unknown_extension_blocks_but_optional_does_not",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_same_revision_id_cannot_substitute_payload_or_remove_sources",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_schema_accepts_four_record_types",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_source_revocation_denies_active_lesson",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_two_adapters_normalize_same_context_and_serve",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_type_mismatch_is_unknown",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_unknown_exclusion_blocks",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_unknown_profile_blocks",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_usage_duplicate_is_noop_and_altered_identity_conflicts",
+      "status": "PASS"
+    },
+    {
+      "test": "test_contract.ContractTests.test_usage_outcomes_cannot_claim_per_lesson_scope",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_altered_retry_cannot_replace_accepted_content_or_receipt",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_artifact_and_report_provenance_survive_core_and_optimizer_render",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_artifact_only_does_not_become_lesson",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_authoritative_report_for_different_candidate_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_current_source_revocation_blocks_admission_and_replay",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_evidence_snapshot_uri_version_is_immutable_across_runs",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_exact_bytes_identity_includes_json_whitespace",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_exact_replay_and_authorized_relay_preserve_original_receipt",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_extractor_and_transport_identity_are_distinct",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_final_zero_output_is_valid_without_dummy_lesson",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_gap_old_sequence_and_final_ordering",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_invalid_second_output_leaves_no_partial_records_or_sequence",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_multi_lesson_and_artifact_outputs_are_distinct",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_new_submission_id_cannot_reuse_output_identity",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_producer_rejects_nonfinite_json_overflow",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_provenance_handler_checks_historical_version_and_exact_report_subject",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_provenance_must_be_required_and_cannot_add_unsubmitted_refs",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_rejected_skill_still_yields_failure_lesson_candidate",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_replay_keeps_original_target_policy_and_respects_producer_revocation",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_revision_cas_full_snapshot_and_old_revision_preserved",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_server_source_closure_cannot_be_removed",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_stale_attempt_and_closed_run_new_delivery_rejected_but_replay_allowed",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_tenant_scope_and_promotion_fields_are_not_client_inputs",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_three_synthetic_profiles_preserve_method_and_candidate_semantics",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_transitive_artifact_evidence_cannot_be_dropped_or_skip_authorization",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_unregistered_adapter_missing_authority_and_delta_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_upstream_adopted_or_pass_report_cannot_activate",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_versioned_evidence_manifest_and_artifact_changes_block",
+      "status": "PASS"
+    },
+    {
+      "test": "test_producer.ProducerTests.test_wrapper_only_artifact_or_report_provenance_is_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_canonical_write_conflict_rolls_back_ingress_and_receipt_together",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_evidence_invalidation_blocks_cached_packet_without_index_refresh",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_failed_or_empty_refresh_never_restores_previous_slot",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_other_runtime_cannot_consume_or_report_an_owned_packet",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_real_trace_candidate_then_exact_revision_reaches_runtime_slot",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_retracted_assessment_blocks_cached_packet_and_tool_boundary_clears_slot",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_selected_slot_switch_is_atomic_and_stale_cas_leaves_no_review_writes",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_step_change_invalidates_cached_context_and_requires_recomposition",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_usage_requires_actual_injection_subject_and_observed_result_then_dedupes",
+      "status": "PASS"
+    },
+    {
+      "test": "test_vertical_slice.VerticalSliceTests.test_zero_lesson_outcomes_are_evidence_and_lessons_never_grant_tools",
+      "status": "PASS"
+    }
+  ],
+  "schemas": [
+    {
+      "path": "schema/context-packet.schema.json",
+      "status": "PASS"
+    },
+    {
+      "path": "schema/klip.schema.json",
+      "status": "PASS"
+    },
+    {
+      "path": "schema/producer-provenance.schema.json",
+      "status": "PASS"
+    },
+    {
+      "path": "schema/producer-submission.schema.json",
+      "status": "PASS"
+    }
+  ],
+  "examples": [
+    {
+      "path": "examples/adapter_a_state.json",
+      "status": "PASS",
+      "check": "parsed; associated semantics covered by conformance suite"
+    },
+    {
+      "path": "examples/adapter_b_state.json",
+      "status": "PASS",
+      "check": "parsed; associated semantics covered by conformance suite"
+    },
+    {
+      "path": "examples/assessment_a.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/assessment_b.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/binding_a_active.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/binding_a_candidate.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/binding_b_active.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/context.json",
+      "status": "PASS",
+      "check": "parsed; associated semantics covered by conformance suite"
+    },
+    {
+      "path": "examples/context_packet.json",
+      "status": "PASS",
+      "check": "context packet schema"
+    },
+    {
+      "path": "examples/context_packet_optimizer.json",
+      "status": "PASS",
+      "check": "context packet schema"
+    },
+    {
+      "path": "examples/integrity_envelope.json",
+      "status": "PASS",
+      "check": "parsed; associated semantics covered by conformance suite"
+    },
+    {
+      "path": "examples/lesson.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/producer_provenance.json",
+      "status": "PASS",
+      "check": "provenance extension schema"
+    },
+    {
+      "path": "examples/producers/harness_comparison.json",
+      "status": "PASS",
+      "check": "submission + core record schemas"
+    },
+    {
+      "path": "examples/producers/trace_reflection.json",
+      "status": "PASS",
+      "check": "submission + core record schemas"
+    },
+    {
+      "path": "examples/producers/wiki_skill_evolution.json",
+      "status": "PASS",
+      "check": "submission + core record schemas"
+    },
+    {
+      "path": "examples/usage_applied.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/usage_cloudevent.json",
+      "status": "PASS",
+      "check": "CloudEvent envelope + core data"
+    },
+    {
+      "path": "examples/usage_exposed.json",
+      "status": "PASS",
+      "check": "core record schema"
+    },
+    {
+      "path": "examples/usage_outcome.json",
+      "status": "PASS",
+      "check": "core record schema"
+    }
+  ],
+  "source_sha256": {
+    "reference/build_fixtures.py": "13886b3ef6bcb513c08301beef0f053f1304eb281fb7be3d042f98118d8dafe1",
+    "reference/composer.py": "af94a10494a6f4f9c65bc0207b9d479ffd9c5ddf0645f23684e657c197a2a5e9",
+    "reference/klip.py": "286f012b79ef2d24c1ed0b607e5e5848bd5f26ef9c24df5b311dcc8376f9fa51",
+    "reference/producer.py": "f919d8e5088abc75db81d11586a0f272a0d33b0e28ae9926381ad7eca2d5aa79",
+    "reference/vertical_slice.py": "57874c0e86ed84f972f66e14aebecd17d744699c3604d205e3fb4e7519a2e6ef",
+    "tests/test_composer.py": "9fdcf55caeb9bcb1429c618977e314e9df027cfd5dfc5799eea11e7723c63748",
+    "tests/test_contract.py": "dd3dc7eed6a6d05304a470fd8355d935d42e68b8b95952b494b5a8d73ba4ff18",
+    "tests/test_producer.py": "66d4f3a8d3fd8708bc51436700e69ba58c63db6b4b6d567c2b3b1a0e7c30e7d8",
+    "tests/test_vertical_slice.py": "4cc9c06bdcbb443032c67618ab75a9ce2da4d552042a8022da5d6a059b8e1ca2"
+  },
+  "log": "test_run.log"
+}
