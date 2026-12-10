@@ -1,0 +1,49 @@
+{
+  "source_repo": "sylcjl/kp",
+  "source_commit": "3c3b059bac0665973c6ca9a6512420bdeeb5e335",
+  "source_path": "docs/90-research/experiments/klip-reference",
+  "files": [
+    {
+      "path": "reference/klip.py",
+      "source_sha256": "286f012b79ef2d24c1ed0b607e5e5848bd5f26ef9c24df5b311dcc8376f9fa51",
+      "trial_sha256": "bb5b6ea0c9785146f8dceba82df3d244b866936730d518a024e4a46a2791691d",
+      "modified": true
+    },
+    {
+      "path": "reference/producer.py",
+      "source_sha256": "f919d8e5088abc75db81d11586a0f272a0d33b0e28ae9926381ad7eca2d5aa79",
+      "trial_sha256": "f919d8e5088abc75db81d11586a0f272a0d33b0e28ae9926381ad7eca2d5aa79",
+      "modified": false
+    },
+    {
+      "path": "reference/composer.py",
+      "source_sha256": "af94a10494a6f4f9c65bc0207b9d479ffd9c5ddf0645f23684e657c197a2a5e9",
+      "trial_sha256": "af94a10494a6f4f9c65bc0207b9d479ffd9c5ddf0645f23684e657c197a2a5e9",
+      "modified": false
+    },
+    {
+      "path": "schema/klip.schema.json",
+      "source_sha256": "44760939f091185163753486281582766bd2b33207d2a76f67a803ddc7c92151",
+      "trial_sha256": "44760939f091185163753486281582766bd2b33207d2a76f67a803ddc7c92151",
+      "modified": false
+    },
+    {
+      "path": "schema/producer-submission.schema.json",
+      "source_sha256": "d764a357b0ffd6120be5c9cae953d1d088bf6f7a61d7f6ce437aa38df00b49e6",
+      "trial_sha256": "d764a357b0ffd6120be5c9cae953d1d088bf6f7a61d7f6ce437aa38df00b49e6",
+      "modified": false
+    },
+    {
+      "path": "schema/producer-provenance.schema.json",
+      "source_sha256": "0d7ea1ec9ac5a858877701cb4f8cf5ac48d7ec475eca87201b1e7ee5f6e95b36",
+      "trial_sha256": "0d7ea1ec9ac5a858877701cb4f8cf5ac48d7ec475eca87201b1e7ee5f6e95b36",
+      "modified": false
+    },
+    {
+      "path": "schema/context-packet.schema.json",
+      "source_sha256": "530f4bff7651f6bb2506a23a56611775a71865952d75f34dbb9998f679817777",
+      "trial_sha256": "530f4bff7651f6bb2506a23a56611775a71865952d75f34dbb9998f679817777",
+      "modified": false
+    }
+  ]
+}

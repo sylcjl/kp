@@ -1,0 +1,120 @@
+{
+  "revision_id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:revision:1",
+  "binding_id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:binding:lab-only",
+  "binding_generation": 1,
+  "consumer_mode": "optimizer_input",
+  "trigger": "offline",
+  "title": "Include signed ledger amounts in the summarizer",
+  "content_language": "en",
+  "statement": "When a ledger includes credits and debits: Include both signs when summing in scripts/summarize.py.",
+  "recommendation": "Include both signs when summing in scripts/summarize.py.",
+  "applicability": {
+    "excludes": [],
+    "profile": "urn:kp:context-profile:ledger-signed-sum:1",
+    "required_capabilities": [
+      "urn:kp:capability:edit-local-harness-script:1"
+    ],
+    "requires": [
+      {
+        "field": "task.family",
+        "op": "eq",
+        "value": "ledger_reconciliation"
+      },
+      {
+        "field": "ledger.amount_semantics",
+        "op": "eq",
+        "value": "signed_all"
+      },
+      {
+        "field": "ledger.has_mixed_signs",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "field": "harness.component",
+        "op": "eq",
+        "value": "scripts/summarize.py"
+      }
+    ]
+  },
+  "limitations": [
+    "Official scripted demo reflection, not an LLM-discovered lesson.",
+    "Arithmetic evidence applies to this native run and fixed signed-ledger contract only.",
+    "At k=1 the sole final was adopted without a competitive selector session.",
+    "Native confidence is a producer statement retained in the source snapshot.",
+    "The official DemoProposer ignores library contents when choosing its edit.",
+    "No cross-project, real-agent, business-benefit or maintenance claim."
+  ],
+  "dependencies": [
+    {
+      "id": "urn:kp:lab:contract:signed-ledger",
+      "purpose": "validity",
+      "version": "1"
+    }
+  ],
+  "consumption": {
+    "modes": [
+      "optimizer_input"
+    ],
+    "triggers": [
+      "offline"
+    ]
+  },
+  "targets": [
+    "harness"
+  ],
+  "origin": {
+    "method": {
+      "name": "harness2_official_scripted_demo",
+      "version": "6868817518876de8fd170c6a8354daca273b6191"
+    },
+    "producer_id": "urn:kp:lab:producer:harness2-scripted-demo",
+    "project_id": "urn:kp:lab:h2-conversion",
+    "run_id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:producer-run",
+    "task_id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:task"
+  },
+  "source_refs": [
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:source"
+  ],
+  "evidence_refs": [
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:0",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:1",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:2",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:3",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:4",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:5",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:6",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:7",
+    "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:evidence:8"
+  ],
+  "policy_ref": "urn:kp:lab:policy:optimizer-only",
+  "required_extensions": [
+    "urn:kp:extension:artifact-provenance:0.1"
+  ],
+  "extensions": {
+    "urn:kp:extension:artifact-provenance:0.1": {
+      "artifact_refs": [
+        {
+          "id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:artifact:adopted-harness",
+          "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+        }
+      ],
+      "reports": [
+        {
+          "report_ref": {
+            "id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:report:local-arithmetic",
+            "version": "5097b07d7401673c6aa25b8a47ef0e3847414eece600da34fc913ab05d110886"
+          },
+          "subject": {
+            "artifact_ref": {
+              "id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:artifact:adopted-harness",
+              "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+            },
+            "kind": "artifact",
+            "output_id": "urn:kp:lab:h2:c0f95623ac5ae71694de4cadcb0671c0266797df01331a8fed3c60428634ef9d:ledger-2:output:artifact"
+          }
+        }
+      ]
+    }
+  }
+}

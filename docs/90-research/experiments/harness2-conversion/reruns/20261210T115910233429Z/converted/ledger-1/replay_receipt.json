@@ -1,0 +1,37 @@
+{
+  "artifact_count": 1,
+  "lesson_count": 1,
+  "outcome": "candidates_admitted",
+  "outputs": [
+    {
+      "admission": "candidate_only",
+      "kind": "lesson",
+      "output_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:output:lesson",
+      "revision_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:revision:1"
+    },
+    {
+      "admission": "reference_only",
+      "artifact_ref": {
+        "id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:artifact:adopted-harness",
+        "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+      },
+      "kind": "artifact",
+      "output_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:output:artifact",
+      "reported_disposition": "adopted"
+    }
+  ],
+  "payload_sha256": "fdc4caf6f7705d2af11830b0ce92fadacf0d43fb75dc9fd7877ae94de9afe8bf",
+  "policy_ref": "urn:kp:lab:policy:optimizer-only",
+  "producer_id": "urn:kp:lab:producer:harness2-scripted-demo",
+  "publisher_id": "urn:kp:lab:publisher:runner",
+  "receipt_id": "urn:uuid:2e21ab6b-523e-4326-8338-b26b607f6797",
+  "received_at": "2026-12-10T11:59:10.888941+00:00",
+  "replayed": true,
+  "submission_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:submission:1",
+  "target": {
+    "app_id": "urn:kp:lab:optimizer-reader",
+    "project_id": "urn:kp:lab:h2-conversion",
+    "workspace_id": "urn:kp:lab:workspace"
+  },
+  "workspace_id": "urn:kp:lab:workspace"
+}

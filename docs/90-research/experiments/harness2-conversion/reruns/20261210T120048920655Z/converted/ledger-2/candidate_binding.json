@@ -1,0 +1,21 @@
+{
+  "assessment_refs": [],
+  "binding_id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-2:binding:lab-only",
+  "decision": "candidate",
+  "environment": {
+    "producer": "official-scripted-demo",
+    "tool_contract": "signed-ledger-python:1",
+    "upstream_commit": "6868817518876de8fd170c6a8354daca273b6191"
+  },
+  "generation": 0,
+  "policy_ref": "urn:kp:lab:policy:optimizer-only",
+  "protocol_version": "0.1",
+  "revision_id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-2:revision:1",
+  "serving_state": "inactive",
+  "target": {
+    "app_id": "urn:kp:lab:optimizer-reader",
+    "project_id": "urn:kp:lab:h2-conversion",
+    "workspace_id": "urn:kp:lab:workspace"
+  },
+  "type": "AdoptionBinding"
+}

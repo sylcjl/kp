@@ -1,0 +1,97 @@
+{
+  "started_at": "2026-12-10T12:00:48.928098+00:00",
+  "scope": "Official scripted demo, native artifact conversion, local arithmetic assessment and bounded context delivery; no LLM calls or business efficacy claim.",
+  "upstream_commit": "6868817518876de8fd170c6a8354daca273b6191",
+  "source_files_verified": 49,
+  "executed_source_manifest": "executed_source_manifest.json",
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "dependencies": {
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0"
+  },
+  "output_directory": "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z",
+  "stages": [
+    {
+      "name": "official_demo",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "harness2.cli.demo",
+        "--output",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/raw_run",
+        "--k",
+        "1",
+        "--mode",
+        "parallel"
+      ],
+      "started_at": "2026-12-10T12:00:48.928347+00:00",
+      "returncode": 0,
+      "passed": true,
+      "finished_at": "2026-12-10T12:00:49.444282+00:00"
+    },
+    {
+      "name": "raw_evidence_audit",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/audit/raw_run_audit.py",
+        "--raw-run",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/raw_run",
+        "--out",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/raw_audit.json"
+      ],
+      "started_at": "2026-12-10T12:00:49.444463+00:00",
+      "returncode": 0,
+      "passed": true,
+      "finished_at": "2026-12-10T12:00:49.486059+00:00"
+    },
+    {
+      "name": "klip_conversion",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/bridge/run_conversion.py",
+        "--raw-run",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/raw_run",
+        "--out",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/converted"
+      ],
+      "started_at": "2026-12-10T12:00:49.486267+00:00",
+      "returncode": 0,
+      "passed": true,
+      "finished_at": "2026-12-10T12:00:49.802935+00:00"
+    },
+    {
+      "name": "conversion_boundaries",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/bridge/test_conversion.py",
+        "--raw-run",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/raw_run",
+        "--out",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/conversion_tests.json"
+      ],
+      "started_at": "2026-12-10T12:00:49.803135+00:00",
+      "returncode": 0,
+      "passed": true,
+      "finished_at": "2026-12-10T12:00:50.531844+00:00"
+    },
+    {
+      "name": "independent_bridge_audit",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/audit/bridge_reaudit.py",
+        "--raw-run",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/raw_run",
+        "--converted",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/converted",
+        "--out",
+        "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T120048920655Z/bridge_review.json"
+      ],
+      "started_at": "2026-12-10T12:00:50.532055+00:00",
+      "returncode": 0,
+      "passed": true,
+      "finished_at": "2026-12-10T12:00:50.823136+00:00"
+    }
+  ],
+  "passed": true,
+  "finished_at": "2026-12-10T12:00:50.823392+00:00"
+}

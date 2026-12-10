@@ -37,6 +37,8 @@
 
 本次包含實際文件、程式、結果與歷史反例；原生來源接入、模型效益及多程序 runtime 協調仍未驗證。
 
+- [Harness² 原生 Lessons：實跑轉換與可重跑證據](docs/90-research/experiments/harness2-conversion/README.md)
+
 ## Documentation
 
 | Volume | Topic |

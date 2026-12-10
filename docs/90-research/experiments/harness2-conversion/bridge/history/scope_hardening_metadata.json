@@ -1,0 +1,14 @@
+{
+  "before_source_captured_before_edit": false,
+  "before_reconstructed_from": "Exact inverse of known edits in tool-call history; not a pre-edit on-disk capture.",
+  "before_source_sha256": "c32785d9924d8c4276a659116079f932ed7683a2d55b35fd4b7fa7572245c894",
+  "after_source_sha256": "c69ea93259bd3bb561f200fddd54010a2d2dde7f10bdbce25a9ffebe884096c4",
+  "patch_sha256": "1b219bbaea55d37f078406643597162e6209c70061dc1da261b59c626b7681a9",
+  "original_observed_counterexamples": "../../audit/bridge_pre_fix_reproductions.json",
+  "changes": [
+    "Complete native component sets and unchanged non-script content",
+    "Summary/selection/mode/baseline identity consistency",
+    "Parse and check native edit candidate attribution",
+    "Preserve credits-and-debits cue using inspected mixed-sign boolean"
+  ]
+}

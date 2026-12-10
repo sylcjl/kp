@@ -87,3 +87,12 @@ AWS 將不可變版本與具名端點分離；DEFAULT 自動跟隨最新版本�
 - [Proposed ADR](../91-architecture-decisions/pages/adr-lessons-context-consumption.md)
 
 本地工程驗證與真實任務效益分開記錄；G16 原生 source identity／raw snapshot binding 仍僅部分完成。此同步不改既定 release 或 Accepted ADR。
+
+
+### Harness² 原生 Lessons 轉換實驗（2026-12-10）
+
+- [實跑報告、欄位映射與重跑入口](experiments/harness2-conversion/README.md)
+- [實際轉換結果](experiments/harness2-conversion/results/converted/conversion_summary.json)
+- [最終五階段重跑紀錄](experiments/harness2-conversion/reruns/20261210T120048920655Z/run_summary.json)
+
+官方 scripted demo 執行真實 Python，產生原生 experience 後轉為 2 條候選、2 份 artifact 與 2 份 optimizer context。模型呼叫為 0；固定原生格式的來源快照進展、lab 採用與真實 Agent 效益分開記錄，G16 仍未全面完成。

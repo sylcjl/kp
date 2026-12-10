@@ -1,0 +1,56 @@
+{
+  "artifact_kind": "harness",
+  "artifact_ref": {
+    "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:artifact:adopted-harness",
+    "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+  },
+  "evidence_refs": [
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:0",
+      "version": "fa432e02c69bb6fca2d1a9ee4f10278f1f05f41c230f07df853c891a19dd01e6"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:1",
+      "version": "38cd95603358d84705797d67839b174d38b1e1abad196480a9015e31c445000e"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:2",
+      "version": "c5c294c7e0f8cbf28d9178c6b8da55917264eb0d0a4e2466b455efc3d5a30ea7"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:3",
+      "version": "d82f8ed9d55d9de92a36e0dc150ed396fda95acb5049b5668c8aac1575637b90"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:4",
+      "version": "408eca52fc978cdfde2cd49f0dc398962d927a8e7df221f7002c74bb6b38d13c"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:5",
+      "version": "d82f8ed9d55d9de92a36e0dc150ed396fda95acb5049b5668c8aac1575637b90"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:6",
+      "version": "408eca52fc978cdfde2cd49f0dc398962d927a8e7df221f7002c74bb6b38d13c"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:7",
+      "version": "d82f8ed9d55d9de92a36e0dc150ed396fda95acb5049b5668c8aac1575637b90"
+    },
+    {
+      "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:evidence:8",
+      "version": "408eca52fc978cdfde2cd49f0dc398962d927a8e7df221f7002c74bb6b38d13c"
+    }
+  ],
+  "native_tree_prefix": "library/k1/agg/accounting/harnesses/ledger-1/harness/",
+  "source_refs": [
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-1:source"
+  ],
+  "tree_files": {
+    "LongTermMEMORY.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guardrails.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/summarize.py": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6",
+    "systemprompt.md": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c",
+    "tool_descriptions/tool_guidance.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

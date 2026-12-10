@@ -1,0 +1,57 @@
+{
+  "evidence_refs": [
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:0",
+      "version": "fa432e02c69bb6fca2d1a9ee4f10278f1f05f41c230f07df853c891a19dd01e6"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:1",
+      "version": "38cd95603358d84705797d67839b174d38b1e1abad196480a9015e31c445000e"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:2",
+      "version": "c5c294c7e0f8cbf28d9178c6b8da55917264eb0d0a4e2466b455efc3d5a30ea7"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:3",
+      "version": "d82f8ed9d55d9de92a36e0dc150ed396fda95acb5049b5668c8aac1575637b90"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:4",
+      "version": "408eca52fc978cdfde2cd49f0dc398962d927a8e7df221f7002c74bb6b38d13c"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:5",
+      "version": "d82f8ed9d55d9de92a36e0dc150ed396fda95acb5049b5668c8aac1575637b90"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:6",
+      "version": "408eca52fc978cdfde2cd49f0dc398962d927a8e7df221f7002c74bb6b38d13c"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:7",
+      "version": "d82f8ed9d55d9de92a36e0dc150ed396fda95acb5049b5668c8aac1575637b90"
+    },
+    {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:evidence:8",
+      "version": "408eca52fc978cdfde2cd49f0dc398962d927a8e7df221f7002c74bb6b38d13c"
+    }
+  ],
+  "report_ref": {
+    "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:report:local-arithmetic",
+    "version": "3e5998d0b14e862b824b6c518ec480087ae6ee2f13b87a047892634e89116d76"
+  },
+  "reporter": {
+    "id": "urn:kp:lab:signed-arithmetic-verifier",
+    "version": "1"
+  },
+  "status": "pass",
+  "subject": {
+    "artifact_ref": {
+      "id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:artifact:adopted-harness",
+      "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+    },
+    "kind": "artifact",
+    "output_id": "urn:kp:lab:h2:93544fe6f9e3add0ea970f22024d41bc819fee8b3972f3eb66f6334cc8ed5e1b:ledger-1:output:artifact"
+  }
+}

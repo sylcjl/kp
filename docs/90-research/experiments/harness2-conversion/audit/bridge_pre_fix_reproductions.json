@@ -1,0 +1,18 @@
+[
+  {
+    "case": "missing_native_library_systemprompt",
+    "unexpected_accept": true,
+    "artifact_files": [
+      "LongTermMEMORY.md",
+      "guardrails.md",
+      "scripts/summarize.py",
+      "tool_descriptions/tool_guidance.md"
+    ],
+    "selected_systemprompt_still_exists": true
+  },
+  {
+    "case": "wrong_summary_task_id",
+    "unexpected_accept": true,
+    "published_task": "ledger-1"
+  }
+]

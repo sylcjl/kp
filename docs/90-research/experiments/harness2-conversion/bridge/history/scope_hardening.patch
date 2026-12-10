@@ -1,0 +1,137 @@
+--- reconstructed_before_scope_hardening/run_conversion.py
++++ bridge/run_conversion.py
+@@ -30,6 +30,11 @@
+ COMMIT = "6868817518876de8fd170c6a8354daca273b6191"
+ PROFILE = "urn:kp:context-profile:ledger-signed-sum:1"
+ CAPABILITY = "urn:kp:capability:edit-local-harness-script:1"
++# Native OpencodeSurface scaffolding at the pinned commit is excluded by its
++# read_tree(). All original bytes, including these stubs, remain in our catalog.
++SURFACE_STUBS = {"skills/README.md", "sub_agents/README.md", "scripts/README.md", "plugin/README.md"}
++DEMO_COMPONENTS = {"systemprompt.md", "guardrails.md", "LongTermMEMORY.md",
++                   "tool_descriptions/tool_guidance.md", "scripts/summarize.py"}
+ ADAPTER = {"id": "urn:kp:lab:h2-native-demo-adapter", "version": "1"}
+ METHOD = {"name": "harness2_official_scripted_demo", "version": COMMIT}
+ VERIFIER = {"id": "urn:kp:lab:signed-arithmetic-verifier", "version": "1"}
+@@ -105,6 +110,21 @@
+     return json.loads(snapshot_bytes(out, registration, relative))
+ 
+ 
++def native_edit(exp, labels):
++    fields = {}
++    for line in exp.get("edits", "").splitlines():
++        key, separator, value = line.partition(":")
++        need(bool(separator) and key not in fields, "Malformed or duplicate native edit field")
++        fields[key] = value.strip()
++    need(set(fields) == {"component", "candidates", "change", "observed", "verdict"}, "Unsupported native edit structure")
++    candidates = [value.strip() for value in fields["candidates"].split(",")]
++    need(candidates and len(candidates) == len(set(candidates)) and set(candidates).issubset(labels),
++         "Native edit names an unknown or duplicate candidate")
++    need(fields["component"] == "scripts/summarize.py" and fields["verdict"] == "helped",
++         "Native edit requires a separately reviewed mapping")
++    return {**fields, "candidate_labels": candidates}
++
++
+ def prepare_task(out, registration, task):
+     """Known native demo profile, not a general-purpose semantic cue compiler."""
+     need(task in {"ledger-1", "ledger-2"}, "Unsupported native demo task/profile")
+@@ -118,6 +138,20 @@
+          "Native experience has no supported entry")
+     need(summary["domain"] == "accounting" and selection["mode"] == "agg" and selection["k"] == 1,
+          "Unsupported native run profile")
++    mode = summary["modes"]["agg"]
++    need(summary["task_id"] == task and summary["k"] == 1 and summary["status"] == "ok"
++         and mode["task_id"] == task and mode["mode"] == "agg" and mode["k"] == 1
++         and mode["ledger"]["task_id"] == task and mode["ledger"]["mode"] == "agg"
++         and mode["ledger"]["k"] == 1
++         and summary["selections"]["agg"]["task_id"] == task,
++         "Native summary/task/mode identity mismatch")
++    need(all(summary["selections"]["agg"].get(key) == value for key, value in selection.items()),
++         "Native selection and summary records disagree")
++    for base_run in summary["base"]:
++        expected_id = f"{namespace}/{task}/{base_run['label']}"
++        need(base_run["label"] == "base1" and base_run["run_id"] == expected_id
++             and base_run["run_dir"].replace("\\", "/").endswith("/executions/" + expected_id),
++             "Native baseline rollout identity mismatch")
+     need(selection["ok"] and not selection["fallback"] and selection["task_id"] == task,
+          "Native selection was not successful")
+     need(summary["selections"]["agg"]["experience"] == exp, "Selection/summary experience mismatch")
+@@ -125,6 +159,7 @@
+     labels = summary["modes"]["agg"]["ledger"]["rollouts"]
+     need(set(labels) == {"base1", "inv1", "dom1", "agg1"} and selected in labels,
+          "Missing or unsupported rollout identity")
++    edit = native_edit(exp, labels)
+     need(selection["chosen_run_id"] == f"{namespace}/{task}/{selected}", "Chosen run identity mismatch")
+     need(selection["chosen_run_dir"].replace("\\", "/").endswith("/executions/" + selection["chosen_run_id"]),
+          "Chosen run path does not identify the selected run")
+@@ -133,7 +168,8 @@
+          "New semantic lesson requires a separately reviewed profile mapping")
+     csv_path = f"sources/{task}/ledger.csv"
+     amounts = [Decimal(row["amount"]) for row in csv.DictReader(io.StringIO(snapshot_bytes(out, registration, csv_path).decode()))]
+-    need(any(x < 0 for x in amounts) and any(x > 0 for x in amounts), "Native cue does not match source ledger")
++    has_mixed_signs = any(x < 0 for x in amounts) and any(x > 0 for x in amounts)
++    need(has_mixed_signs, "Native cue does not match source ledger")
+     expected = sum(amounts, Decimal(0))
+     positive = sum((x for x in amounts if x > 0), Decimal(0))
+     observed, evidence_paths = {}, [csv_path]
+@@ -146,13 +182,22 @@
+         evidence_paths.extend([run_prefix + "/answer.txt", run_prefix + "/trajectory.md"])
+     need(observed["base1"] == f"Total: {positive:.2f}", "Base output does not match the observed filter")
+     need(observed[selected] == f"Total: {expected:.2f}", "Chosen artifact fails independent signed-sum check")
++    need(all(observed[label] == f"Total: {expected:.2f}" for label in edit["candidate_labels"]),
++         "Native edit attribution conflicts with the named execution evidence")
+     library = f"library/k1/agg/accounting/harnesses/{task}"
+     tree_prefix = library + "/harness/"
+     tree_files = {path[len(tree_prefix):]: entry["sha256"] for path, entry in registration["files"].items() if path.startswith(tree_prefix)}
+-    need("scripts/summarize.py" in tree_files, "Selected harness script is missing")
++    selected_prefix = base_path + f"/harnesses/{selected}/"
++    selected_files = {path[len(selected_prefix):] for path in registration["files"] if path.startswith(selected_prefix)}
++    base_files = {path[len("base/"):] for path in registration["files"] if path.startswith("base/")}
++    need(set(tree_files) == selected_files - SURFACE_STUBS == base_files == DEMO_COMPONENTS,
++         "Incomplete or unsupported native harness component set")
+     for relative in tree_files:
+         need(snapshot_bytes(out, registration, tree_prefix + relative) == snapshot_bytes(out, registration, base_path + f"/harnesses/{selected}/" + relative),
+              "Library artifact differs from selected harness")
++        if relative != "scripts/summarize.py":
++            need(snapshot_bytes(out, registration, tree_prefix + relative) == snapshot_bytes(out, registration, "base/" + relative),
++                 "Unexpected additional component change in single-edit demo")
+     native_markdown = snapshot_bytes(out, registration, library + "/EXPERIENCE.md").decode()
+     need(exp["lesson"] in native_markdown and exp["cue"] in native_markdown,
+          "Native Markdown and structured experience disagree")
+@@ -171,8 +216,11 @@
+     artifact_output = prefix + ":output:artifact"
+     arithmetic = {"scope": "independent arithmetic checks on this native run only", "task": task,
+                   "expected_signed_sum": f"{expected:.2f}", "base_positive_only_sum": f"{positive:.2f}",
++                  "observed_has_mixed_signs": has_mixed_signs,
+                   "observed_outputs": observed, "selected_label": selected,
+-                  "native_edit_candidate_claim": "inv1", "native_selection_trivial": selection.get("trivial", False),
++                  "native_edit_candidate_claim": edit["candidates"], "native_edit_candidate_labels": edit["candidate_labels"],
++                  "native_edit_component": edit["component"], "native_edit_verdict": edit["verdict"],
++                  "native_selection_trivial": selection.get("trivial", False),
+                   "verifier": VERIFIER, "passed": True, "evidence_paths": evidence_paths,
+                   "no_llm_calls": True, "no_causal_transfer_or_maintenance_claim": True}
+     report_ref = {"id": prefix + ":report:local-arithmetic", "version": sha256(encoded(arithmetic)).hexdigest()}
+@@ -196,6 +244,7 @@
+               "applicability": {"profile": PROFILE, "requires": [
+                   {"field": "task.family", "op": "eq", "value": "ledger_reconciliation"},
+                   {"field": "ledger.amount_semantics", "op": "eq", "value": "signed_all"},
++                  {"field": "ledger.has_mixed_signs", "op": "eq", "value": True},
+                   {"field": "harness.component", "op": "eq", "value": "scripts/summarize.py"}],
+                   "excludes": [], "required_capabilities": [CAPABILITY]},
+               "dependencies": [{"id": "urn:kp:lab:contract:signed-ledger", "version": "1", "purpose": "validity"}],
+@@ -263,6 +312,7 @@
+     bindings = BindingStore(); bindings.create(binding)
+     context = {"profile": PROFILE, "target": TARGET, "environment": ENVIRONMENT,
+                "attributes": {"task.family": "ledger_reconciliation", "ledger.amount_semantics": "signed_all",
++                              "ledger.has_mixed_signs": prepared["arithmetic"]["observed_has_mixed_signs"],
+                               "harness.component": "scripts/summarize.py"},
+                "capabilities": [CAPABILITY], "capabilities_complete": True}
+     handler = make_provenance_handler(fetch_artifact=lambda i,v: manifest.artifact_snapshots.get((i,v)),
+@@ -295,6 +345,8 @@
+                 "executor_mode_not_served": len(make_packet(consumer_mode="executor_guidance")["items"]) == 0,
+                 "unknown_profile_not_served": len(make_packet({**context, "profile": "urn:unknown:profile"})["items"]) == 0,
+                 "wrong_amount_semantics_not_served": len(make_packet({**context, "attributes": {**context["attributes"], "ledger.amount_semantics": "positive_only"}})["items"]) == 0,
++                "unmixed_ledger_not_served": len(make_packet({**context, "attributes": {**context["attributes"], "ledger.has_mixed_signs": False}})["items"]) == 0,
++                "unknown_sign_mix_not_served": len(make_packet({**context, "attributes": {k:v for k,v in context["attributes"].items() if k != "ledger.has_mixed_signs"}})["items"]) == 0,
+                 "cross_target_not_served": len(make_packet({**context, "target": {**TARGET, "app_id": "urn:kp:lab:other-app"}})["items"]) == 0}
+     need(controls["optimizer_packet_item_count"] == 1 and all(v is True for k,v in controls.items() if k != "optimizer_packet_item_count"), "Delivery gate control failed")
+     return {"assessment": assessment, "candidate_binding": binding, "active_lab_binding": active, "context": context,

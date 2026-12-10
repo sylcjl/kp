@@ -1,0 +1,162 @@
+{
+  "agent_application_observed": false,
+  "artifacts": 2,
+  "automatic_merge": false,
+  "context_packets": 2,
+  "lab_authority_only": true,
+  "lessons": 2,
+  "limits": [
+    "Original official demo is deterministic and ignores lessons in its edit rule.",
+    "Only known native signed-ledger demo semantics are mapped; no general LLM cue compiler.",
+    "Source authority, policy and adoption are configured local lab fixtures, not enterprise integrations.",
+    "Reference inbox and bindings remain in-memory; production durability is untested.",
+    "Composer uses a whitespace counter, not a model tokenizer.",
+    "No causal learning, real-agent performance, production readiness or maintenance benefit measured."
+  ],
+  "llm_calls": 0,
+  "native_files_pinned": 546,
+  "official_execution_count": 8,
+  "official_scripted_editor_calls": 8,
+  "original_minimal_service_changed": false,
+  "source_bundle_sha256": "95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda",
+  "status": "passed",
+  "tasks": [
+    {
+      "arithmetic": {
+        "base_positive_only_sum": "105.25",
+        "evidence_paths": [
+          "sources/ledger-1/ledger.csv",
+          "executions/demo-oc-agg1/ledger-1/base1/answer.txt",
+          "executions/demo-oc-agg1/ledger-1/base1/trajectory.md",
+          "executions/demo-oc-agg1/ledger-1/inv1/answer.txt",
+          "executions/demo-oc-agg1/ledger-1/inv1/trajectory.md",
+          "executions/demo-oc-agg1/ledger-1/dom1/answer.txt",
+          "executions/demo-oc-agg1/ledger-1/dom1/trajectory.md",
+          "executions/demo-oc-agg1/ledger-1/agg1/answer.txt",
+          "executions/demo-oc-agg1/ledger-1/agg1/trajectory.md"
+        ],
+        "expected_signed_sum": "85.15",
+        "native_edit_candidate_claim": "inv1",
+        "native_edit_candidate_labels": [
+          "inv1"
+        ],
+        "native_edit_component": "scripts/summarize.py",
+        "native_edit_verdict": "helped",
+        "native_selection_trivial": true,
+        "no_causal_transfer_or_maintenance_claim": true,
+        "no_llm_calls": true,
+        "observed_outputs": {
+          "agg1": "Total: 85.15",
+          "base1": "Total: 105.25",
+          "dom1": "Total: 85.15",
+          "inv1": "Total: 85.15"
+        },
+        "passed": true,
+        "scope": "independent arithmetic checks on this native run only",
+        "selected_label": "agg1",
+        "task": "ledger-1",
+        "verifier": {
+          "id": "urn:kp:lab:signed-arithmetic-verifier",
+          "version": "1"
+        }
+      },
+      "artifact_count": 1,
+      "business_adoption": false,
+      "candidate_admitted": true,
+      "context_delivery_only": true,
+      "controls": {
+        "candidate_not_served": true,
+        "cross_target_not_served": true,
+        "executor_mode_not_served": true,
+        "missing_provenance_handler_not_served": true,
+        "optimizer_packet_item_count": 1,
+        "revoked_permission_not_served": true,
+        "unknown_profile_not_served": true,
+        "unknown_sign_mix_not_served": true,
+        "unmixed_ledger_not_served": true,
+        "wrong_amount_semantics_not_served": true
+      },
+      "evidence_reference_count": 9,
+      "lesson_count": 1,
+      "original_experience": {
+        "confidence": "high for this observed arithmetic contrast",
+        "cue": "When a ledger includes credits and debits",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "lesson": "Include both signs when summing in scripts/summarize.py."
+      },
+      "original_selection_reason": "trivial pool: single final at k=1; delivered without a selector session",
+      "replay_deduplicated": true,
+      "task": "ledger-1"
+    },
+    {
+      "arithmetic": {
+        "base_positive_only_sum": "35.50",
+        "evidence_paths": [
+          "sources/ledger-2/ledger.csv",
+          "executions/demo-oc-agg1/ledger-2/base1/answer.txt",
+          "executions/demo-oc-agg1/ledger-2/base1/trajectory.md",
+          "executions/demo-oc-agg1/ledger-2/inv1/answer.txt",
+          "executions/demo-oc-agg1/ledger-2/inv1/trajectory.md",
+          "executions/demo-oc-agg1/ledger-2/dom1/answer.txt",
+          "executions/demo-oc-agg1/ledger-2/dom1/trajectory.md",
+          "executions/demo-oc-agg1/ledger-2/agg1/answer.txt",
+          "executions/demo-oc-agg1/ledger-2/agg1/trajectory.md"
+        ],
+        "expected_signed_sum": "20.25",
+        "native_edit_candidate_claim": "inv1",
+        "native_edit_candidate_labels": [
+          "inv1"
+        ],
+        "native_edit_component": "scripts/summarize.py",
+        "native_edit_verdict": "helped",
+        "native_selection_trivial": true,
+        "no_causal_transfer_or_maintenance_claim": true,
+        "no_llm_calls": true,
+        "observed_outputs": {
+          "agg1": "Total: 20.25",
+          "base1": "Total: 35.50",
+          "dom1": "Total: 20.25",
+          "inv1": "Total: 20.25"
+        },
+        "passed": true,
+        "scope": "independent arithmetic checks on this native run only",
+        "selected_label": "agg1",
+        "task": "ledger-2",
+        "verifier": {
+          "id": "urn:kp:lab:signed-arithmetic-verifier",
+          "version": "1"
+        }
+      },
+      "artifact_count": 1,
+      "business_adoption": false,
+      "candidate_admitted": true,
+      "context_delivery_only": true,
+      "controls": {
+        "candidate_not_served": true,
+        "cross_target_not_served": true,
+        "executor_mode_not_served": true,
+        "missing_provenance_handler_not_served": true,
+        "optimizer_packet_item_count": 1,
+        "revoked_permission_not_served": true,
+        "unknown_profile_not_served": true,
+        "unknown_sign_mix_not_served": true,
+        "unmixed_ledger_not_served": true,
+        "wrong_amount_semantics_not_served": true
+      },
+      "evidence_reference_count": 9,
+      "lesson_count": 1,
+      "original_experience": {
+        "confidence": "high for this observed arithmetic contrast",
+        "cue": "When a ledger includes credits and debits",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "lesson": "Include both signs when summing in scripts/summarize.py."
+      },
+      "original_selection_reason": "trivial pool: single final at k=1; delivered without a selector session",
+      "replay_deduplicated": true,
+      "task": "ledger-2"
+    }
+  ],
+  "unique_recommendations": 1
+}

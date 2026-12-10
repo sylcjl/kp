@@ -1,0 +1,446 @@
+{
+  "type": "object",
+  "properties": {
+    "submission_version": {
+      "const": "0.1"
+    },
+    "type": {
+      "const": "ProducerSubmission"
+    },
+    "submission_id": {
+      "type": "string",
+      "format": "uri"
+    },
+    "adapter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "version"
+      ],
+      "additionalProperties": false
+    },
+    "producer_run": {
+      "type": "object",
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "attempt_id": {
+          "type": "string",
+          "format": "uri"
+        },
+        "method": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "name",
+            "version"
+          ],
+          "additionalProperties": false
+        },
+        "input_manifest_ref": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "format": "uri"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "version"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "run_id",
+        "attempt_id",
+        "method",
+        "input_manifest_ref"
+      ],
+      "additionalProperties": false
+    },
+    "batch_sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "final": {
+      "type": "boolean"
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "output_id": {
+                "type": "string",
+                "format": "uri"
+              },
+              "kind": {
+                "const": "lesson"
+              },
+              "intent": {
+                "enum": [
+                  "create",
+                  "revise"
+                ]
+              },
+              "base_revision_id": {
+                "type": "string",
+                "format": "uri"
+              },
+              "record": {
+                "$ref": "urn:kp:klip:schema:0.1#/$defs/LessonRevision"
+              },
+              "artifact_refs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "version": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "version"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 0
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "version": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "version"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "output_id",
+              "kind",
+              "intent",
+              "record",
+              "artifact_refs",
+              "evidence_refs"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "intent": {
+                      "const": "revise"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "base_revision_id"
+                  ]
+                },
+                "else": {
+                  "not": {
+                    "required": [
+                      "base_revision_id"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "output_id": {
+                "type": "string",
+                "format": "uri"
+              },
+              "kind": {
+                "const": "artifact"
+              },
+              "artifact_ref": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "version": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "id",
+                  "version"
+                ],
+                "additionalProperties": false
+              },
+              "artifact_kind": {
+                "enum": [
+                  "skill",
+                  "harness",
+                  "prompt",
+                  "tool",
+                  "knowledge",
+                  "model",
+                  "evaluator"
+                ]
+              },
+              "reported_disposition": {
+                "enum": [
+                  "proposed",
+                  "adopted",
+                  "rejected",
+                  "unknown"
+                ]
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "version": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "version"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "output_id",
+              "kind",
+              "artifact_ref",
+              "artifact_kind",
+              "reported_disposition",
+              "evidence_refs"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minItems": 0
+    },
+    "reported_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "report_ref": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "format": "uri"
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "version"
+            ],
+            "additionalProperties": false
+          },
+          "subject": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "const": "lesson"
+                  },
+                  "output_id": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "revision_id": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "output_id",
+                  "revision_id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "const": "artifact"
+                  },
+                  "output_id": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "artifact_ref": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "version": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "version"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "kind",
+                  "output_id",
+                  "artifact_ref"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "pass",
+              "fail",
+              "inconclusive"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "version": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "id",
+                "version"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "reporter": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "format": "uri"
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "version"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "report_ref",
+          "subject",
+          "status",
+          "evidence_refs",
+          "reporter"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "submission_version",
+    "type",
+    "submission_id",
+    "adapter",
+    "producer_run",
+    "batch_sequence",
+    "final",
+    "outputs",
+    "reported_results"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kp:klip:producer-submission-schema:0.1",
+  "title": "ProducerSubmission ingress command; not a durable KLIP knowledge record"
+}

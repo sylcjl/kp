@@ -46,3 +46,12 @@
 - 既有本地驗證：完整reference 95/95、共同情境38/38、獨立audit 19/19、adapter suite 6/6。這些是不同測試單位，不合併宣稱商業效益。
 - G16 原生來源證據綁定、真實 SDK／LLM 效益、多程序 runtime ownership 及長期維護成本仍未驗證。
 - 保留兩份套件內容及 checksum；Notion 圖片／HTML 附件在主鏡像改成 repository 內 SVG／檔案連結。更新 README、研究索引及 Notion page-ID 對照，未刪除原檔。
+
+
+## 2026-12-10 增量同步｜Harness² 原生 demo Lessons 轉換
+
+- 同步 Notion 研究提案第22節與完整可重跑套件；保留第21節後續研究增量。狀態仍 Proposed，既有 release／Accepted ADR 未更動。
+- 保留官方固定 commit、Apache-2.0 license、原始執行檔、轉換前後 JSON、local lab 限定評估／binding、context packet、真實反例與修復紀錄。
+- 2 task／8 Python execution／0 LLM call；58項raw audit、15項boundary test、39項independent audit分別通過。最終五階段一鍵重跑及當時程式快照已保存。
+- 第21節的既有互動HTML附件下載工具暫時不可用；GitHub保留該Notion附件入口及同節完整Mermaid原始碼。本次轉換套件與證據檔均完整同步。
+- 原來源及runtime採用只涵蓋受控本地demo，未宣稱遠端producer認證、企業PDP、真實Agent注入、模型效益或生產可用。

@@ -1,0 +1,234 @@
+{
+  "scope": "Independent source/evidence/artifact binding readback and two previously observed import failures.",
+  "bridge_sha256": "c69ea93259bd3bb561f200fddd54010a2d2dde7f10bdbce25a9ffebe884096c4",
+  "profile_runtime_sha256": "bb5b6ea0c9785146f8dceba82df3d244b866936730d518a024e4a46a2791691d",
+  "passed": true,
+  "checks_passed": 39,
+  "checks_total": 39,
+  "checks": [
+    {
+      "name": "every_registered_raw_and_archived_file_matches",
+      "pass": true,
+      "detail": {
+        "files_checked": 546,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "summary_does_not_claim_agent_application",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "zero_model_calls",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "two_lineages_one_recommendation_no_merge",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:recommendation_is_native",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:all_native_experience_fields_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:confidence_not_promoted",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:evidence_versions_bind_real_files",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:lesson_evidence_closure",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:complete_artifact_matches_native_tree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:report_subject_is_exact_artifact",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:assessment_is_local_observation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:native_and_derived_reports_distinguished",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:cue_not_broadened_to_unknown_signs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:genuine_ledger_profile",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:optimizer_only",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:admission_is_candidate_only",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:no_exposure_event_committed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:local_context_contains_native_lesson",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-1:recorded_delivery_controls",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:recommendation_is_native",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:all_native_experience_fields_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:confidence_not_promoted",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:evidence_versions_bind_real_files",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:lesson_evidence_closure",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:complete_artifact_matches_native_tree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:report_subject_is_exact_artifact",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:assessment_is_local_observation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:native_and_derived_reports_distinguished",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:cue_not_broadened_to_unknown_signs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:genuine_ledger_profile",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:optimizer_only",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:admission_is_candidate_only",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:no_exposure_event_committed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:local_context_contains_native_lesson",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ledger-2:recorded_delivery_controls",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "fixed_counterexample:missing_native_library_systemprompt",
+      "pass": true,
+      "detail": {
+        "case": "missing_native_library_systemprompt",
+        "rejected": true,
+        "error": "Incomplete or unsupported native harness component set"
+      }
+    },
+    {
+      "name": "fixed_counterexample:wrong_summary_task_id",
+      "pass": true,
+      "detail": {
+        "case": "wrong_summary_task_id",
+        "rejected": true,
+        "error": "Native summary/task/mode identity mismatch"
+      }
+    },
+    {
+      "name": "reviewed_bridge_source_did_not_change_during_audit",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "counterexamples": [
+    {
+      "case": "missing_native_library_systemprompt",
+      "rejected": true,
+      "error": "Incomplete or unsupported native harness component set"
+    },
+    {
+      "case": "wrong_summary_task_id",
+      "rejected": true,
+      "error": "Native summary/task/mode identity mismatch"
+    }
+  ],
+  "limits": [
+    "Raw source authority is the configured local lab runner; hashes do not independently authenticate a remote producer.",
+    "Local deterministic arithmetic supports only the two observed fixtures and their fixed contract.",
+    "Lab assessment/reviewer/permission roles are configured fixtures, not human review or enterprise authorization integration.",
+    "Returned optimizer context is not observed agent injection, application, or model benefit."
+  ]
+}

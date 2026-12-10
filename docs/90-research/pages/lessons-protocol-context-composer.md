@@ -1125,6 +1125,71 @@ KP 已規劃讓人與 Agent 使用企業知識；Lessons 再把執行過程中�
 
 依據：第19節精簡方案驗證、完整驗證報告與16個gate分項結果。主管版為既有Proposed研究的衍生摘要，沒有新增release承諾。
 
+## 21. 2026-12-10 研究增量｜Evidence-aware Context Pack（Proposed）
+
+原結論：第19節的固定 profile、4 lessons / 8,192 UTF-8 bytes 是本地上限，非真實 tokenizer 或 relevance ranking；G16 native identity/raw snapshot 仍未完成。維持四核心紀錄、中央模組及一個真實來源＋一個 runtime hook 的先行試點。
+
+新證據：[Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://app.notion.com/p/4312cf37e09d8122a389fbb7c84fa989) 的 coding trace 中，BM25 top30 漏失19–33%答案，exchange framing 增加15–30 pp found@8；工具針對該集調校。[HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://app.notion.com/p/4312cf37e09d81a685f7c49d7e1a847f) 顯示反覆輸入的工具／context 成本不可忽略。[Introducing LangSmith Managed Agents](https://app.notion.com/p/4312cf37e09d81ba9690e5abcd810c31) 將 Deep Agents、Agent Server、Context Hub、memory、auth、tracing 與改善候選產品化；仍屬官方主張。這些證據補強 Composer 需分離檢索單位、實際消費單位及成本觀測，不新增協議欄位或產品 Feature。
+
+### Proposed Design & Visual Research Assets
+
+
+[互動 HTML 附件（保留於 Notion；同節 Mermaid 原始碼見下方）](https://app.notion.com/p/4312cf37e09d81af91c1da3663ac955a?pvs=204)
+
+
+Mermaid Source
+
+```mermaid
+flowchart TD
+ S["Native snapshot: source ID/version/digest"] --> A["A: single-message BM25"]
+ S --> B["B: hybrid typed block"]
+ S --> C["C: hybrid + exchange expansion"]
+ A --> G["Per-block ACL/version/scope; same payload token budget"]
+ B --> G
+ C --> G
+ G -->|authorized| D["Composer / real dispatch + per-call cost receipt"]
+ G -->|denied or unresolved| X["Exclude expansion / recheck"]
+ D --> E["Independent recall, citation, task utility, full cost, ACL regression"]
+```
+
+PoC：固定同一 lesson revision、source corpus、模型、topK 與 payload token budget，避免把 evidence recall 改善算成 lesson utility。比較 A single-message BM25、B hybrid typed block、C B+exchange expansion；每個展開 block 重新執行來源 ACL／版本核對，無權不展開，不丟掉必要適用條件與例外。量測 pre-rerank Recall@30、found@8、MRR、payload tokens、citation accuracy、Pass@1、全成本/成功、scope mismatch、過期誤用與 ACL regression。相同 token budget 不代表相同候選數；記錄截斷及拒絕原因。先驗證 native evidence binding、dispatch hook、真實 tokenizer，再決定是否需要 typed block retrieval 或 exchange expansion。此實驗不在現階段增加服務或 schema。
+
+外部產品責任：Managed Agents 的 dreaming 或 Engine PR 是來源／改善候選，不能直接當成已採用 lesson；需要確認目標專案、evidence identity、實際 dispatch 及採用治理。持續追蹤 runtime 的 durable state、隔離、撤權、成本，尚未接入，不假設 Temporal 等價。首輪實驗範圍不變。
+
+## 22. Harness² 原生 demo → KLIP：實跑轉換與反例修復
+
+日期：2026-12-10（Asia/Taipei）。狀態：研究實驗／Proposed。完整程式、原始輸出與重跑入口：[Harness² 原生 Lessons 轉換實驗](https://github.com/sylcjl/kp/tree/main/docs/90-research/experiments/harness2-conversion)。
+
+本次實際執行官方固定 commit `6868817518876de8fd170c6a8354daca273b6191` 的 credential-free demo，使用 `--k 1 --mode parallel`。42 份上游檔案逐一核對 Git blob SHA，未修改原碼。2 個預設帳本任務、8 次真實 Python 執行、8 次 scripted editor／reflection calls、0 次模型呼叫；兩筆 signed sum 分別由 base 的 105.25、35.50 修正為 85.15、20.25。
+
+產出並轉換 2 份原生 experience，保存 2 條候選 LessonRevision、2 份完整 harness artifact、2 份 optimizer context packet。兩條候選有不同來源 lineage，但只有 1 種 recommendation；未自動合併或累加可信度。
+
+### 22.1 實際要轉換的內容
+
+| Harness² 欄位／產物 | 本次轉換 |
+| --- | --- |
+| cue | 保留原文；新增受限 ledger profile，對應 task.family、signed_all 語義、has_mixed_signs=true 與指定 component。混合正負號條件由 CSV 計算，false／unknown 不供應。 |
+| lesson | 原文成為 recommendation，cue＋lesson 成為 statement；kind=optimization_insight、用途 optimizer_input/offline。 |
+| evidence | 原文視為 producer 陳述；每 task 另固定 9 個 evidence refs：1 份 CSV、4 份實際答案、4 份 trajectory，對應 4 次執行。 |
+| confidence | 原始自評字串留 source snapshot，未轉成平台信任或採用資格。 |
+| edits、why、候選／run 身分 | 解析並驗證原生改動所指候選 inv1，與採用的 agg1 分別保存。k=1 是單一 final 的直接採用，沒有 selector 比較。 |
+| harness tree | 每份保存完整 5 個原生 component 的固定 artifact；使用既有 provenance extension 保存 report／artifact 關聯。 |
+| 採用與消費狀態 | admission 為 candidate_only；另外執行本地算術 verifier，採用限定 lab target。consume 只回傳 context 與未提交 exposure event template，event_committed=false。 |
+
+### 22.2 已執行的驗證與修復
+
+原始資料稽核 58/58、轉換邊界測試 15/15、獨立 bridge 稽核 39/39 通過。三者是不同檢查範圍，不合併成效益分數。最終 bridge SHA256 為 `c69ea93259bd3bb561f200fddd54010a2d2dde7f10bdbce25a9ffebe884096c4`。
+
+實際反例曾發現：library 少了 systemprompt.md 仍被當成完整 artifact，以及 summary/task 身分錯配仍被接受。已補上完整 component 集合及 task／mode／rollout 身分核對，兩個原反例重跑後均拒絕；另補上原生 cue 的混合正負號條件。保留真實修正前反例紀錄；修正前 source 是依工具修改紀錄反向重建，明示不是事前保存的快照。
+
+[一鍵重跑最終紀錄](https://github.com/sylcjl/kp/blob/main/docs/90-research/experiments/harness2-conversion/reruns/20261210T120048920655Z/run_summary.json)完成官方 demo、raw audit、轉換、15 項邊界測試及 39 項獨立 bridge audit 五階段，保存執行時程式副本、hash 與 logs。
+
+### 22.3 判定與限制
+
+原 full reference 的 resolver 只支援 structured-query；本次在獨立實驗副本加入 ledger profile，保留既有 profile，核心 schema、producer 與 composer 未改寫。既有精簡服務沒有新增 optimizer／artifact 支援。
+
+本次完成的是「官方原生 demo 產物的固定、轉換與受限 context 返回」。來源權威、reviewer 與授權為受控本地 lab 配置，尚未驗證遠端 producer 身分或企業 PDP。官方 DemoProposer 使用預設改動與反思文字，且不依 lesson 內容改變編輯策略；第二個任務成功不能歸因於經驗學習。一般模型產生的 cue／lesson、其他 Harness² mode／版本、真實 Agent 注入與應用、業務效益仍待驗證。G16 僅取得此固定原生格式的實驗進展，沒有升格為全面完成。
+
 ## 規格與驗證附件
 
 
@@ -1153,4 +1218,4 @@ KP 已規劃讓人與 Agent 使用企業知識；Lessons 再把執行過程中�
 
 ## 待決架構紀錄
 
-[ADR（草案）｜Lesson Interchange Protocol 與 Context Composer 消費契約](../../91-architecture-decisions/pages/adr-lessons-context-consumption.md)。狀態 Proposed；本研究頁維護完整規格，ADR 維護採納理由與決策狀態。
+[ADR（草案）｜Lesson Interchange Protocol 與 Context Composer 消費契約](https://app.notion.com/p/4312cf37e09d81d6a8d5c4827e2a0e0a)。狀態 Proposed；本研究頁維護完整規格，ADR 維護採納理由與決策狀態。

@@ -1,0 +1,12 @@
+{
+  "candidate_not_served": true,
+  "cross_target_not_served": true,
+  "executor_mode_not_served": true,
+  "missing_provenance_handler_not_served": true,
+  "optimizer_packet_item_count": 1,
+  "revoked_permission_not_served": true,
+  "unknown_profile_not_served": true,
+  "unknown_sign_mix_not_served": true,
+  "unmixed_ledger_not_served": true,
+  "wrong_amount_semantics_not_served": true
+}

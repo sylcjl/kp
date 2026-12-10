@@ -1,0 +1,16 @@
+{
+  "audit/raw_run_audit.py": "4f1a888d2bf53f895fd567f0a867210cfe99e8524ff1a854a49b1910e236e926",
+  "bridge/run_conversion.py": "8d416a13f1993664306ae5b2ce4cc914d9844a08a4223b2ba6aae3361db5405d",
+  "bridge/test_conversion.py": "f8e92427d110ba1c0f50334f7d4da7b01a4878716754c1d3a9b260901f688927",
+  "reference_runtime/SOURCE_MANIFEST.json": "1b7ff60c835357da353c14d30120b648f394dcc633f9107af304e2ee2722cbdb",
+  "reference_runtime/ledger-profile.patch": "6c397353b98f2fc269a454b519951e5cb810dabb731421f1ca56745d90b151fc",
+  "reference_runtime/reference/composer.py": "af94a10494a6f4f9c65bc0207b9d479ffd9c5ddf0645f23684e657c197a2a5e9",
+  "reference_runtime/reference/klip.py": "bb5b6ea0c9785146f8dceba82df3d244b866936730d518a024e4a46a2791691d",
+  "reference_runtime/reference/producer.py": "f919d8e5088abc75db81d11586a0f272a0d33b0e28ae9926381ad7eca2d5aa79",
+  "reference_runtime/schema/context-packet.schema.json": "530f4bff7651f6bb2506a23a56611775a71865952d75f34dbb9998f679817777",
+  "reference_runtime/schema/klip.schema.json": "44760939f091185163753486281582766bd2b33207d2a76f67a803ddc7c92151",
+  "reference_runtime/schema/producer-provenance.schema.json": "0d7ea1ec9ac5a858877701cb4f8cf5ac48d7ec475eca87201b1e7ee5f6e95b36",
+  "reference_runtime/schema/producer-submission.schema.json": "d764a357b0ffd6120be5c9cae953d1d088bf6f7a61d7f6ce437aa38df00b49e6",
+  "run_trial.py": "f20e77c7a5c932be4696e67f9f678154cdbf57a391e8d0ce68d7b1c96cd0a50a",
+  "upstream_manifest.json": "3d63a86513560178a697b37433fb9fcf75520161e92b94d7184032c450e3ac23"
+}

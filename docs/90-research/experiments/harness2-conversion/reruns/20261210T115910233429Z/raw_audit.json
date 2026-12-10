@@ -1,0 +1,498 @@
+{
+  "scope": "Independent read-only arithmetic, identity and snapshot audit; no LLM calls or rerun of optimizer.",
+  "passed": true,
+  "checks_passed": 58,
+  "checks_total": 58,
+  "tasks": [
+    {
+      "task": "ledger-1",
+      "amounts": [
+        "100.25",
+        "-20.10",
+        "5.00"
+      ],
+      "expected_signed_sum": "85.15",
+      "observed": {
+        "base1": "Total: 105.25",
+        "inv1": "Total: 85.15",
+        "dom1": "Total: 85.15",
+        "agg1": "Total: 85.15"
+      },
+      "chosen_label": "agg1",
+      "chosen_run_id": "demo-oc-agg1/ledger-1/agg1",
+      "selection_was_trivial_single_final": true,
+      "native_experience": {
+        "cue": "When a ledger includes credits and debits",
+        "lesson": "Include both signs when summing in scripts/summarize.py.",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "confidence": "high for this observed arithmetic contrast",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped"
+      },
+      "source_sha256": "fa432e02c69bb6fca2d1a9ee4f10278f1f05f41c230f07df853c891a19dd01e6",
+      "selection_sha256": "091271a94787779feba50af227e395de0683ef87570824122cf032636d349afc",
+      "library_experience_sha256": "232a17419e02005ff740d7f0786f0975c6d158196f078423a54869ae2f588a90",
+      "library_harness_files": {
+        "LongTermMEMORY.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "guardrails.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "scripts/summarize.py": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6",
+        "systemprompt.md": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c",
+        "tool_descriptions/tool_guidance.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "script_diff": "--- base\n+++ adopted\n@@ -4,5 +4,5 @@\n \n with open(sys.argv[1]) as source:\n     amounts = [Decimal(row['amount']) for row in csv.DictReader(source)]\n-total = sum((amount for amount in amounts if amount > 0), Decimal(0))\n+total = sum((amount for amount in amounts), Decimal(0))\n print(f'Total: {total:.2f}')\n"
+    },
+    {
+      "task": "ledger-2",
+      "amounts": [
+        "35.50",
+        "-10.25",
+        "-5.00"
+      ],
+      "expected_signed_sum": "20.25",
+      "observed": {
+        "base1": "Total: 35.50",
+        "inv1": "Total: 20.25",
+        "dom1": "Total: 20.25",
+        "agg1": "Total: 20.25"
+      },
+      "chosen_label": "agg1",
+      "chosen_run_id": "demo-oc-agg1/ledger-2/agg1",
+      "selection_was_trivial_single_final": true,
+      "native_experience": {
+        "cue": "When a ledger includes credits and debits",
+        "lesson": "Include both signs when summing in scripts/summarize.py.",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "confidence": "high for this observed arithmetic contrast",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped"
+      },
+      "source_sha256": "32a86bc7ee2786670280becc15a6a03c42d13fd8144a3800873aa0648db71c42",
+      "selection_sha256": "d4a4ece03f5ddc6e8cf7b70a5e1eb23dbab32c9f66528b6d25a59bcecb852e75",
+      "library_experience_sha256": "6cf46d1509e0f6930e19b91900b821b5605d70d9bed5708c4fa33afc9c7f7555",
+      "library_harness_files": {
+        "LongTermMEMORY.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "guardrails.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "scripts/summarize.py": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6",
+        "systemprompt.md": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c",
+        "tool_descriptions/tool_guidance.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "script_diff": "--- base\n+++ adopted\n@@ -4,5 +4,5 @@\n \n with open(sys.argv[1]) as source:\n     amounts = [Decimal(row['amount']) for row in csv.DictReader(source)]\n-total = sum((amount for amount in amounts if amount > 0), Decimal(0))\n+total = sum((amount for amount in amounts), Decimal(0))\n print(f'Total: {total:.2f}')\n"
+    }
+  ],
+  "checks": [
+    {
+      "name": "official_tasks_completed",
+      "pass": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "official_tasks_failed",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "official_execution_count",
+      "pass": true,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "name": "official_editor_calls",
+      "pass": true,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "name": "library_entries_before_tasks",
+      "pass": true,
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ledger-1:answer:base1",
+      "pass": true,
+      "actual": "Total: 105.25",
+      "expected": "Total: 105.25"
+    },
+    {
+      "name": "ledger-1:trajectory:base1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:answer:inv1",
+      "pass": true,
+      "actual": "Total: 85.15",
+      "expected": "Total: 85.15"
+    },
+    {
+      "name": "ledger-1:trajectory:inv1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:answer:dom1",
+      "pass": true,
+      "actual": "Total: 85.15",
+      "expected": "Total: 85.15"
+    },
+    {
+      "name": "ledger-1:trajectory:dom1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:answer:agg1",
+      "pass": true,
+      "actual": "Total: 85.15",
+      "expected": "Total: 85.15"
+    },
+    {
+      "name": "ledger-1:trajectory:agg1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:chosen_label",
+      "pass": true,
+      "actual": "agg1",
+      "expected": "agg1"
+    },
+    {
+      "name": "ledger-1:chosen_run_id",
+      "pass": true,
+      "actual": "demo-oc-agg1/ledger-1/agg1",
+      "expected": "demo-oc-agg1/ledger-1/agg1"
+    },
+    {
+      "name": "ledger-1:chosen_run_path",
+      "pass": true,
+      "actual": "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T115910233429Z/raw_run/executions/demo-oc-agg1/ledger-1/agg1",
+      "expected": "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T115910233429Z/raw_run/executions/demo-oc-agg1/ledger-1/agg1"
+    },
+    {
+      "name": "ledger-1:trivial_selection",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:single_final",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "ledger-1:selection_experience_matches_summary",
+      "pass": true,
+      "actual": {
+        "cue": "When a ledger includes credits and debits",
+        "lesson": "Include both signs when summing in scripts/summarize.py.",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "confidence": "high for this observed arithmetic contrast",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped"
+      },
+      "expected": {
+        "cue": "When a ledger includes credits and debits",
+        "lesson": "Include both signs when summing in scripts/summarize.py.",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "confidence": "high for this observed arithmetic contrast",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped"
+      }
+    },
+    {
+      "name": "ledger-1:native_cue_lesson_evidence_present",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:native_experience_matches_library",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:library_adoption_run_matches",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-1:library_retains_complete_base_file_set",
+      "pass": true,
+      "actual": [
+        "LongTermMEMORY.md",
+        "guardrails.md",
+        "scripts/summarize.py",
+        "systemprompt.md",
+        "tool_descriptions/tool_guidance.md"
+      ],
+      "expected": [
+        "LongTermMEMORY.md",
+        "guardrails.md",
+        "scripts/summarize.py",
+        "systemprompt.md",
+        "tool_descriptions/tool_guidance.md"
+      ]
+    },
+    {
+      "name": "ledger-1:library_matches_adopted_tree:guardrails.md",
+      "pass": true,
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ledger-1:library_matches_adopted_tree:LongTermMEMORY.md",
+      "pass": true,
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ledger-1:library_matches_adopted_tree:systemprompt.md",
+      "pass": true,
+      "actual": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c",
+      "expected": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c"
+    },
+    {
+      "name": "ledger-1:library_matches_adopted_tree:scripts/summarize.py",
+      "pass": true,
+      "actual": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6",
+      "expected": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6"
+    },
+    {
+      "name": "ledger-1:library_matches_adopted_tree:tool_descriptions/tool_guidance.md",
+      "pass": true,
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ledger-1:changed_components",
+      "pass": true,
+      "actual": [
+        "scripts/summarize.py"
+      ],
+      "expected": [
+        "scripts/summarize.py"
+      ]
+    },
+    {
+      "name": "ledger-1:exact_script_change",
+      "pass": true,
+      "actual": "import csv\nimport sys\nfrom decimal import Decimal\n\nwith open(sys.argv[1]) as source:\n    amounts = [Decimal(row['amount']) for row in csv.DictReader(source)]\ntotal = sum((amount for amount in amounts), Decimal(0))\nprint(f'Total: {total:.2f}')\n",
+      "expected": "import csv\nimport sys\nfrom decimal import Decimal\n\nwith open(sys.argv[1]) as source:\n    amounts = [Decimal(row['amount']) for row in csv.DictReader(source)]\ntotal = sum((amount for amount in amounts), Decimal(0))\nprint(f'Total: {total:.2f}')\n"
+    },
+    {
+      "name": "ledger-2:answer:base1",
+      "pass": true,
+      "actual": "Total: 35.50",
+      "expected": "Total: 35.50"
+    },
+    {
+      "name": "ledger-2:trajectory:base1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:answer:inv1",
+      "pass": true,
+      "actual": "Total: 20.25",
+      "expected": "Total: 20.25"
+    },
+    {
+      "name": "ledger-2:trajectory:inv1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:answer:dom1",
+      "pass": true,
+      "actual": "Total: 20.25",
+      "expected": "Total: 20.25"
+    },
+    {
+      "name": "ledger-2:trajectory:dom1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:answer:agg1",
+      "pass": true,
+      "actual": "Total: 20.25",
+      "expected": "Total: 20.25"
+    },
+    {
+      "name": "ledger-2:trajectory:agg1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:chosen_label",
+      "pass": true,
+      "actual": "agg1",
+      "expected": "agg1"
+    },
+    {
+      "name": "ledger-2:chosen_run_id",
+      "pass": true,
+      "actual": "demo-oc-agg1/ledger-2/agg1",
+      "expected": "demo-oc-agg1/ledger-2/agg1"
+    },
+    {
+      "name": "ledger-2:chosen_run_path",
+      "pass": true,
+      "actual": "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T115910233429Z/raw_run/executions/demo-oc-agg1/ledger-2/agg1",
+      "expected": "/workspace/scratch/55285a9a04a8/harness2_conversion_trial/reruns/20261210T115910233429Z/raw_run/executions/demo-oc-agg1/ledger-2/agg1"
+    },
+    {
+      "name": "ledger-2:trivial_selection",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:single_final",
+      "pass": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "ledger-2:selection_experience_matches_summary",
+      "pass": true,
+      "actual": {
+        "cue": "When a ledger includes credits and debits",
+        "lesson": "Include both signs when summing in scripts/summarize.py.",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "confidence": "high for this observed arithmetic contrast",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped"
+      },
+      "expected": {
+        "cue": "When a ledger includes credits and debits",
+        "lesson": "Include both signs when summing in scripts/summarize.py.",
+        "evidence": "The scripts/summarize.py row -- removing the positive-only filter changed the probe total to include the credits omitted by the base trajectory.",
+        "confidence": "high for this observed arithmetic contrast",
+        "edits": "component: scripts/summarize.py\ncandidates: inv1\nchange: dropped the positive-only filter from the amount sum\nobserved: the probe total included the credits the base run omitted\nverdict: helped"
+      }
+    },
+    {
+      "name": "ledger-2:native_cue_lesson_evidence_present",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:native_experience_matches_library",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:library_adoption_run_matches",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "ledger-2:library_retains_complete_base_file_set",
+      "pass": true,
+      "actual": [
+        "LongTermMEMORY.md",
+        "guardrails.md",
+        "scripts/summarize.py",
+        "systemprompt.md",
+        "tool_descriptions/tool_guidance.md"
+      ],
+      "expected": [
+        "LongTermMEMORY.md",
+        "guardrails.md",
+        "scripts/summarize.py",
+        "systemprompt.md",
+        "tool_descriptions/tool_guidance.md"
+      ]
+    },
+    {
+      "name": "ledger-2:library_matches_adopted_tree:guardrails.md",
+      "pass": true,
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ledger-2:library_matches_adopted_tree:LongTermMEMORY.md",
+      "pass": true,
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ledger-2:library_matches_adopted_tree:systemprompt.md",
+      "pass": true,
+      "actual": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c",
+      "expected": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c"
+    },
+    {
+      "name": "ledger-2:library_matches_adopted_tree:scripts/summarize.py",
+      "pass": true,
+      "actual": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6",
+      "expected": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6"
+    },
+    {
+      "name": "ledger-2:library_matches_adopted_tree:tool_descriptions/tool_guidance.md",
+      "pass": true,
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ledger-2:changed_components",
+      "pass": true,
+      "actual": [
+        "scripts/summarize.py"
+      ],
+      "expected": [
+        "scripts/summarize.py"
+      ]
+    },
+    {
+      "name": "ledger-2:exact_script_change",
+      "pass": true,
+      "actual": "import csv\nimport sys\nfrom decimal import Decimal\n\nwith open(sys.argv[1]) as source:\n    amounts = [Decimal(row['amount']) for row in csv.DictReader(source)]\ntotal = sum((amount for amount in amounts), Decimal(0))\nprint(f'Total: {total:.2f}')\n",
+      "expected": "import csv\nimport sys\nfrom decimal import Decimal\n\nwith open(sys.argv[1]) as source:\n    amounts = [Decimal(row['amount']) for row in csv.DictReader(source)]\ntotal = sum((amount for amount in amounts), Decimal(0))\nprint(f'Total: {total:.2f}')\n"
+    },
+    {
+      "name": "ledger-2:prior_lesson_exposed:inv1",
+      "pass": true,
+      "actual": "232a17419e02005ff740d7f0786f0975c6d158196f078423a54869ae2f588a90",
+      "expected": "232a17419e02005ff740d7f0786f0975c6d158196f078423a54869ae2f588a90"
+    },
+    {
+      "name": "ledger-2:prior_lesson_exposed:dom1",
+      "pass": true,
+      "actual": "232a17419e02005ff740d7f0786f0975c6d158196f078423a54869ae2f588a90",
+      "expected": "232a17419e02005ff740d7f0786f0975c6d158196f078423a54869ae2f588a90"
+    },
+    {
+      "name": "ledger-2:prior_lesson_exposed:agg1",
+      "pass": true,
+      "actual": "232a17419e02005ff740d7f0786f0975c6d158196f078423a54869ae2f588a90",
+      "expected": "232a17419e02005ff740d7f0786f0975c6d158196f078423a54869ae2f588a90"
+    }
+  ],
+  "limitations": [
+    "Official DemoProposer uses scripted edits and reflection, not model inference.",
+    "k=1 selection accepts a single final; adoption was not a comparative winner decision.",
+    "Prior lesson exposure is confirmed on disk; DemoProposer ignores it for its fixed edit policy.",
+    "The two tasks are predefined synthetic arithmetic fixtures, not business effectiveness evidence."
+  ]
+}

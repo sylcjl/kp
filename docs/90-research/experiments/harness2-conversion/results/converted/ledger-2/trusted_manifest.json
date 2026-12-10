@@ -1,0 +1,186 @@
+{
+  "allowed_adapters": [
+    [
+      "urn:kp:lab:h2-native-demo-adapter",
+      "1"
+    ]
+  ],
+  "artifact_snapshots": [
+    {
+      "artifact_kind": "harness",
+      "artifact_ref": {
+        "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:artifact:adopted-harness",
+        "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+      },
+      "evidence_refs": [
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:0",
+          "version": "32a86bc7ee2786670280becc15a6a03c42d13fd8144a3800873aa0648db71c42"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:1",
+          "version": "8704c79ffa479a854f949770833750f8515c62418c18a914209c418c34976241"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:2",
+          "version": "974ac5ca015412ac76cea2c62920939019207b7efb6194bf07be8978a3a1e068"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:3",
+          "version": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:4",
+          "version": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:5",
+          "version": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:6",
+          "version": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:7",
+          "version": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:8",
+          "version": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8"
+        }
+      ],
+      "native_tree_prefix": "library/k1/agg/accounting/harnesses/ledger-2/harness/",
+      "source_refs": [
+        "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:source"
+      ],
+      "tree_files": {
+        "LongTermMEMORY.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "guardrails.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "scripts/summarize.py": "2f0ac38c6f03816dcdc4c7e8032d481e81255ca7b473d11c9139e5ad1e4a44d6",
+        "systemprompt.md": "39e559309193590664ec119d678917df0b53854e6dbad13eb7184c95cd2fdd7c",
+        "tool_descriptions/tool_guidance.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "attempt_id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:attempt:1",
+  "authority": "configured local lab runner; not enterprise identity",
+  "can_submit": true,
+  "evidence_closure": [
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:0",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:1",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:2",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:3",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:4",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:5",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:6",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:7",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:8"
+  ],
+  "evidence_versions": {
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:0": "32a86bc7ee2786670280becc15a6a03c42d13fd8144a3800873aa0648db71c42",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:1": "8704c79ffa479a854f949770833750f8515c62418c18a914209c418c34976241",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:2": "974ac5ca015412ac76cea2c62920939019207b7efb6194bf07be8978a3a1e068",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:3": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:4": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:5": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:6": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:7": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20",
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:8": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8"
+  },
+  "input_manifest_ref": {
+    "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:source",
+    "version": "01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115"
+  },
+  "method": {
+    "name": "harness2_official_scripted_demo",
+    "version": "6868817518876de8fd170c6a8354daca273b6191"
+  },
+  "namespaces": {
+    "lesson": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:lesson",
+    "output": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:output",
+    "revision": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:revision",
+    "submission": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:submission"
+  },
+  "origin": {
+    "method": {
+      "name": "harness2_official_scripted_demo",
+      "version": "6868817518876de8fd170c6a8354daca273b6191"
+    },
+    "producer_id": "urn:kp:lab:producer:harness2-scripted-demo",
+    "project_id": "urn:kp:lab:h2-conversion",
+    "run_id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:producer-run",
+    "task_id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:task"
+  },
+  "policy_ref": "urn:kp:lab:policy:optimizer-only",
+  "producer_id": "urn:kp:lab:producer:harness2-scripted-demo",
+  "publisher_id": "urn:kp:lab:publisher:runner",
+  "report_snapshots": [
+    {
+      "evidence_refs": [
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:0",
+          "version": "32a86bc7ee2786670280becc15a6a03c42d13fd8144a3800873aa0648db71c42"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:1",
+          "version": "8704c79ffa479a854f949770833750f8515c62418c18a914209c418c34976241"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:2",
+          "version": "974ac5ca015412ac76cea2c62920939019207b7efb6194bf07be8978a3a1e068"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:3",
+          "version": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:4",
+          "version": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:5",
+          "version": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:6",
+          "version": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:7",
+          "version": "afba91349563545512a5c630b367ea8e1cb3debeae85c0e2959efaeff23c6b20"
+        },
+        {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:evidence:8",
+          "version": "45e564fb332e21d0deecfa83d97425676cdf3c6357f8ceed746a2c38ef93e1a8"
+        }
+      ],
+      "report_ref": {
+        "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:report:local-arithmetic",
+        "version": "364cfdb9ed155cadf399cb4c309257fc913b9640005b5a40c2119c7ad8f20888"
+      },
+      "reporter": {
+        "id": "urn:kp:lab:signed-arithmetic-verifier",
+        "version": "1"
+      },
+      "status": "pass",
+      "subject": {
+        "artifact_ref": {
+          "id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:artifact:adopted-harness",
+          "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+        },
+        "kind": "artifact",
+        "output_id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:output:artifact"
+      }
+    }
+  ],
+  "run_id": "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:producer-run",
+  "source_closure": [
+    "urn:kp:lab:h2:01eb2cfdb68ceafee0c1266a4644f2e8616235ccedc9f27efc5c60ecac106115:ledger-2:source"
+  ],
+  "target": {
+    "app_id": "urn:kp:lab:optimizer-reader",
+    "project_id": "urn:kp:lab:h2-conversion",
+    "workspace_id": "urn:kp:lab:workspace"
+  }
+}

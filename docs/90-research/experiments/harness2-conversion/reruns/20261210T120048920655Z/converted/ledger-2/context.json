@@ -1,0 +1,23 @@
+{
+  "attributes": {
+    "harness.component": "scripts/summarize.py",
+    "ledger.amount_semantics": "signed_all",
+    "ledger.has_mixed_signs": true,
+    "task.family": "ledger_reconciliation"
+  },
+  "capabilities": [
+    "urn:kp:capability:edit-local-harness-script:1"
+  ],
+  "capabilities_complete": true,
+  "environment": {
+    "producer": "official-scripted-demo",
+    "tool_contract": "signed-ledger-python:1",
+    "upstream_commit": "6868817518876de8fd170c6a8354daca273b6191"
+  },
+  "profile": "urn:kp:context-profile:ledger-signed-sum:1",
+  "target": {
+    "app_id": "urn:kp:lab:optimizer-reader",
+    "project_id": "urn:kp:lab:h2-conversion",
+    "workspace_id": "urn:kp:lab:workspace"
+  }
+}

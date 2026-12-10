@@ -1,0 +1,122 @@
+{
+  "applicability": {
+    "excludes": [],
+    "profile": "urn:kp:context-profile:ledger-signed-sum:1",
+    "required_capabilities": [
+      "urn:kp:capability:edit-local-harness-script:1"
+    ],
+    "requires": [
+      {
+        "field": "task.family",
+        "op": "eq",
+        "value": "ledger_reconciliation"
+      },
+      {
+        "field": "ledger.amount_semantics",
+        "op": "eq",
+        "value": "signed_all"
+      },
+      {
+        "field": "ledger.has_mixed_signs",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "field": "harness.component",
+        "op": "eq",
+        "value": "scripts/summarize.py"
+      }
+    ]
+  },
+  "consumption": {
+    "modes": [
+      "optimizer_input"
+    ],
+    "triggers": [
+      "offline"
+    ]
+  },
+  "content_language": "en",
+  "created_at": "2026-12-10T11:59:10.478290+00:00",
+  "dependencies": [
+    {
+      "id": "urn:kp:lab:contract:signed-ledger",
+      "purpose": "validity",
+      "version": "1"
+    }
+  ],
+  "evidence_refs": [
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:0",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:1",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:2",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:3",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:4",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:5",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:6",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:7",
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:evidence:8"
+  ],
+  "extensions": {
+    "urn:kp:extension:artifact-provenance:0.1": {
+      "artifact_refs": [
+        {
+          "id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:artifact:adopted-harness",
+          "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+        }
+      ],
+      "reports": [
+        {
+          "report_ref": {
+            "id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:report:local-arithmetic",
+            "version": "9fb14f23ccff0a4327077531fabcebe0023910b9bd8cbce1fb2692ac03aa162b"
+          },
+          "subject": {
+            "artifact_ref": {
+              "id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:artifact:adopted-harness",
+              "version": "49b658685853bab748ca9e852d11c1c43843b8aa6504ae543c54864de1688602"
+            },
+            "kind": "artifact",
+            "output_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:output:artifact"
+          }
+        }
+      ]
+    }
+  },
+  "kind": "optimization_insight",
+  "lesson_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:lesson",
+  "limitations": [
+    "Official scripted demo reflection, not an LLM-discovered lesson.",
+    "Arithmetic evidence applies to this native run and fixed signed-ledger contract only.",
+    "At k=1 the sole final was adopted without a competitive selector session.",
+    "Native confidence is a producer statement retained in the source snapshot.",
+    "The official DemoProposer ignores library contents when choosing its edit.",
+    "No cross-project, real-agent, business-benefit or maintenance claim."
+  ],
+  "origin": {
+    "method": {
+      "name": "harness2_official_scripted_demo",
+      "version": "6868817518876de8fd170c6a8354daca273b6191"
+    },
+    "producer_id": "urn:kp:lab:producer:harness2-scripted-demo",
+    "project_id": "urn:kp:lab:h2-conversion",
+    "run_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:producer-run",
+    "task_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:task"
+  },
+  "policy_ref": "urn:kp:lab:policy:optimizer-only",
+  "protocol_version": "0.1",
+  "rationale": "trivial pool: single final at k=1; delivered without a selector session",
+  "recommendation": "Include both signs when summing in scripts/summarize.py.",
+  "required_extensions": [
+    "urn:kp:extension:artifact-provenance:0.1"
+  ],
+  "revision_id": "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:revision:1",
+  "source_refs": [
+    "urn:kp:lab:h2:95819121532a8dba6f44e79fc628cd9a4910821092fb4db2f061626262454bda:ledger-1:source"
+  ],
+  "statement": "When a ledger includes credits and debits: Include both signs when summing in scripts/summarize.py.",
+  "targets": [
+    "harness"
+  ],
+  "title": "Include signed ledger amounts in the summarizer",
+  "type": "LessonRevision"
+}

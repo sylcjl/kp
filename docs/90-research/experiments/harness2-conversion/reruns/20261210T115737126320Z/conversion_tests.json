@@ -1,0 +1,8 @@
+{
+  "errors": [],
+  "failures": [],
+  "llm_calls": 0,
+  "passed": true,
+  "scope": "Native-run conversion and bounded delivery boundary tests",
+  "tests_run": 14
+}

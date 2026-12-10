@@ -1,0 +1,1 @@
+{"status": "passed", "lessons": 2, "artifacts": 2, "context_packets": 2, "llm_calls": 0, "agent_application_observed": false}

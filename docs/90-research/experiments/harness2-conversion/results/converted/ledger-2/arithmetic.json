@@ -1,0 +1,39 @@
+{
+  "base_positive_only_sum": "35.50",
+  "evidence_paths": [
+    "sources/ledger-2/ledger.csv",
+    "executions/demo-oc-agg1/ledger-2/base1/answer.txt",
+    "executions/demo-oc-agg1/ledger-2/base1/trajectory.md",
+    "executions/demo-oc-agg1/ledger-2/inv1/answer.txt",
+    "executions/demo-oc-agg1/ledger-2/inv1/trajectory.md",
+    "executions/demo-oc-agg1/ledger-2/dom1/answer.txt",
+    "executions/demo-oc-agg1/ledger-2/dom1/trajectory.md",
+    "executions/demo-oc-agg1/ledger-2/agg1/answer.txt",
+    "executions/demo-oc-agg1/ledger-2/agg1/trajectory.md"
+  ],
+  "expected_signed_sum": "20.25",
+  "native_edit_candidate_claim": "inv1",
+  "native_edit_candidate_labels": [
+    "inv1"
+  ],
+  "native_edit_component": "scripts/summarize.py",
+  "native_edit_verdict": "helped",
+  "native_selection_trivial": true,
+  "no_causal_transfer_or_maintenance_claim": true,
+  "no_llm_calls": true,
+  "observed_has_mixed_signs": true,
+  "observed_outputs": {
+    "agg1": "Total: 20.25",
+    "base1": "Total: 35.50",
+    "dom1": "Total: 20.25",
+    "inv1": "Total: 20.25"
+  },
+  "passed": true,
+  "scope": "independent arithmetic checks on this native run only",
+  "selected_label": "agg1",
+  "task": "ledger-2",
+  "verifier": {
+    "id": "urn:kp:lab:signed-arithmetic-verifier",
+    "version": "1"
+  }
+}

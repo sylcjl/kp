@@ -1,0 +1,47 @@
+--- klip-reference/reference/klip.py
++++ trial/reference_runtime/reference/klip.py
+@@ -53,6 +53,14 @@
+ VALIDATOR = Draft202012Validator(SCHEMA, format_checker=CHECKER)
+ PROFILE = "urn:kp:context-profile:structured-query:1"
+ PROFILE_FIELDS = {"task.family", "schema.contract_status", "schema.contract_mode", "task.tags"}
++# Trial addition: an explicitly registered native signed-ledger context profile.
++# It does not change the existing structured-query profile or the core schema.
++PROFILE_FIELDS_BY_ID = {
++    PROFILE: PROFILE_FIELDS,
++    "urn:kp:context-profile:ledger-signed-sum:1": {
++        "task.family", "ledger.amount_semantics", "ledger.has_mixed_signs", "harness.component"
++    },
++}
+ MATCH, NO_MATCH, UNKNOWN = "match", "no_match", "unknown"
+ 
+ 
+@@ -144,9 +152,9 @@
+     return type(a) is type(b)
+ 
+ 
+-def predicate_result(predicate, attributes):
++def predicate_result(predicate, attributes, allowed_fields=None):
+     field, op, expected = predicate["field"], predicate["op"], predicate["value"]
+-    if field not in PROFILE_FIELDS or field not in attributes:
++    if field not in (PROFILE_FIELDS if allowed_fields is None else allowed_fields) or field not in attributes:
+         return UNKNOWN
+     actual = attributes[field]
+     if op == "eq":
+@@ -168,13 +176,14 @@
+ 
+ def applicability_result(lesson, context):
+     rule = lesson["applicability"]
+-    if rule["profile"] != PROFILE or context.get("profile") != PROFILE:
++    fields = PROFILE_FIELDS_BY_ID.get(rule["profile"])
++    if fields is None or context.get("profile") != rule["profile"]:
+         return UNKNOWN
+     attrs = context.get("attributes", {})
+     if not isinstance(attrs, dict):
+         return UNKNOWN
+-    requires = [predicate_result(p, attrs) for p in rule["requires"]]
+-    excludes = [predicate_result(p, attrs) for p in rule["excludes"]]
++    requires = [predicate_result(p, attrs, fields) for p in rule["requires"]]
++    excludes = [predicate_result(p, attrs, fields) for p in rule["excludes"]]
+     inventory = context.get("capabilities")
+     if not isinstance(inventory, list) or not all(isinstance(x, str) for x in inventory):
+         requires.append(UNKNOWN)

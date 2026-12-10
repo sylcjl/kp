@@ -1,0 +1,20 @@
+test_actual_native_mapping_preserves_instruction_and_subjects (__main__.BoundaryTests.test_actual_native_mapping_preserves_instruction_and_subjects) ... ok
+test_candidate_permission_target_profile_and_consumer_gates (__main__.BoundaryTests.test_candidate_permission_target_profile_and_consumer_gates) ... ok
+test_changed_archived_object_blocks_import (__main__.BoundaryTests.test_changed_archived_object_blocks_import) ... ok
+test_changed_native_answer_blocks_import (__main__.BoundaryTests.test_changed_native_answer_blocks_import) ... ok
+test_changed_report_subject_cannot_be_attached_to_other_artifact (__main__.BoundaryTests.test_changed_report_subject_cannot_be_attached_to_other_artifact) ... ok
+test_exact_replay_is_deduplicated_without_extra_lesson (__main__.BoundaryTests.test_exact_replay_is_deduplicated_without_extra_lesson) ... ok
+test_mismatched_native_baseline_run_identity_is_rejected (__main__.BoundaryTests.test_mismatched_native_baseline_run_identity_is_rejected) ... ok
+test_mismatched_native_summary_task_is_rejected (__main__.BoundaryTests.test_mismatched_native_summary_task_is_rejected) ... ok
+test_missing_native_trajectory_blocks_import (__main__.BoundaryTests.test_missing_native_trajectory_blocks_import) ... ok
+test_missing_non_script_component_cannot_be_registered_as_full_harness (__main__.BoundaryTests.test_missing_non_script_component_cannot_be_registered_as_full_harness) ... ok
+test_real_ledger_profile_and_original_profile_remain_separate (__main__.BoundaryTests.test_real_ledger_profile_and_original_profile_remain_separate) ... ok
+test_rewritten_lesson_cannot_borrow_valid_native_evidence (__main__.BoundaryTests.test_rewritten_lesson_cannot_borrow_valid_native_evidence) ... ok
+test_unknown_condition_or_missing_capability_does_not_become_general (__main__.BoundaryTests.test_unknown_condition_or_missing_capability_does_not_become_general) ... ok
+test_unknown_native_edit_candidate_is_rejected (__main__.BoundaryTests.test_unknown_native_edit_candidate_is_rejected) ... ok
+test_unregistered_evidence_is_rejected_without_partial_commit (__main__.BoundaryTests.test_unregistered_evidence_is_rejected_without_partial_commit) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.588s
+
+OK

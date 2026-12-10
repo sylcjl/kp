@@ -1,0 +1,48 @@
+[
+  {
+    "action": "preserve + bound",
+    "automatic_semantic_generalization": false,
+    "native": "cue",
+    "target": "source snapshot; explicit ledger applicability profile"
+  },
+  {
+    "action": "direct copy",
+    "native": "lesson",
+    "target": "recommendation; cue + lesson forms statement"
+  },
+  {
+    "action": "preserve claim + resolve",
+    "native": "evidence",
+    "target": "source snapshot + 9 versioned input/answer/trajectory refs per task"
+  },
+  {
+    "action": "preserve only",
+    "native": "confidence",
+    "target": "native_source.json; no top-level trust field"
+  },
+  {
+    "action": "preserve + cross-check",
+    "native": "edits",
+    "target": "native source; inv1 attribution remains distinct from selected agg1"
+  },
+  {
+    "action": "copy + identity check",
+    "native": "why / chosen label / run ID",
+    "target": "rationale, origin, trusted manifest; trivial selection remains explicit"
+  },
+  {
+    "action": "snapshot",
+    "native": "adopted harness tree",
+    "target": "artifact output + required provenance extension; no deployment"
+  },
+  {
+    "action": "independent local arithmetic check",
+    "native": "observed execution outputs",
+    "target": "our versioned report/Assessment, not native selector score"
+  },
+  {
+    "action": "configured by lab host",
+    "native": "tenant / policy / consumer mode",
+    "target": "lab-only target/policy; optimizer_input/offline"
+  }
+]
