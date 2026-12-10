@@ -1,0 +1,12 @@
+{
+  "source_commit": "fd0325023f99e1a2975722c70fdc222a4615a5bf",
+  "source_directory": "docs/90-research/experiments/harness2-conversion",
+  "files": 2626,
+  "source_bytes": 3185622,
+  "bridge_sha256": "c69ea93259bd3bb561f200fddd54010a2d2dde7f10bdbce25a9ffebe884096c4",
+  "entrypoint": "harness2_conversion_trial/run_trial.py",
+  "limits": "Official scripted demo and bounded KLIP integration, zero model calls; not production or learning-effectiveness validation.",
+  "archive_filename": "Harness2_KLIP_Conversion_2026-12-10.zip",
+  "archive_bytes": 1605865,
+  "archive_sha256": "772a40befa33a317fcb736f86677c00df1b04a385d3f2cf966967dece7a81255"
+}

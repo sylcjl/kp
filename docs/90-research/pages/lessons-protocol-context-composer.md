@@ -1190,6 +1190,48 @@ PoC：固定同一 lesson revision、source corpus、模型、topK 與 payload t
 
 本次完成的是「官方原生 demo 產物的固定、轉換與受限 context 返回」。來源權威、reviewer 與授權為受控本地 lab 配置，尚未驗證遠端 producer 身分或企業 PDP。官方 DemoProposer 使用預設改動與反思文字，且不依 lesson 內容改變編輯策略；第二個任務成功不能歸因於經驗學習。一般模型產生的 cue／lesson、其他 Harness² mode／版本、真實 Agent 注入與應用、業務效益仍待驗證。G16 僅取得此固定原生格式的實驗進展，沒有升格為全面完成。
 
+### 22.4 轉換程式、工程入口與可下載套件
+
+本節直接附上已驗證的轉換原始碼與完整 ZIP，並提供 GitHub 程式入口。[工程閱讀指南](https://github.com/sylcjl/kp/blob/main/docs/90-research/pages/harness2-conversion-code.md)列出函數責任、依賴與版本。
+
+| 程式 | 主要用途 |
+| --- | --- |
+| [run_conversion.py](https://github.com/sylcjl/kp/blob/fd0325023f99e1a2975722c70fdc222a4615a5bf/docs/90-research/experiments/harness2-conversion/bridge/run_conversion.py) | 主轉換器：固定來源快照、解析原生 experience、核對 task／run／完整 harness，產生 lesson、artifact、report，經候選接入後返回受限 optimizer context。 |
+| [test_conversion.py](https://github.com/sylcjl/kp/blob/fd0325023f99e1a2975722c70fdc222a4615a5bf/docs/90-research/experiments/harness2-conversion/bridge/test_conversion.py) | 15 項轉換邊界測試，包含來源／內容變更、重送、缺件、身分錯配與適用範圍。 |
+| [run_trial.py](https://github.com/sylcjl/kp/blob/fd0325023f99e1a2975722c70fdc222a4615a5bf/docs/90-research/experiments/harness2-conversion/run_trial.py) | 一鍵五階段重跑，保存新執行資料、程式快照、hash、logs 及結果。 |
+| [ledger-profile.patch](https://github.com/sylcjl/kp/blob/fd0325023f99e1a2975722c70fdc222a4615a5bf/docs/90-research/experiments/harness2-conversion/reference_runtime/ledger-profile.patch) | ledger context profile 的精確變更；也包含於完整 ZIP。 |
+
+**主轉換器**
+
+[run_conversion.py](../experiments/harness2-conversion/bridge/run_conversion.py)
+
+**轉換測試與一鍵重跑入口**
+
+[test_conversion.py](../experiments/harness2-conversion/bridge/test_conversion.py)
+
+[run_trial.py](../experiments/harness2-conversion/run_trial.py)
+
+**完整可重跑套件**
+
+[Harness2_KLIP_Conversion_2026-12-10.zip](../artifacts/Harness2_KLIP_Conversion_2026-12-10.zip)
+
+ZIP 包含轉換器、測試、3 個 reference 模組、4 份 schema、固定官方上游原碼與授權、原始資料、轉換前後 JSON、稽核結果及歷史。單獨下載主程式適合閱讀；執行請使用完整套件。解壓後進入 `harness2_conversion_trial`，使用 Python 3.12 或 3.13：
+
+```bash
+python -m pip install -r requirements.txt
+python run_trial.py
+```
+
+若已有本機產生的原生 demo bundle，可只跑轉換：
+
+```bash
+python bridge/run_conversion.py --raw-run raw_run --out results/new-conversion
+```
+
+版本核對：來源 commit `fd0325023f99e1a2975722c70fdc222a4615a5bf`；主轉換器 SHA-256 `c69ea93259bd3bb561f200fddd54010a2d2dde7f10bdbce25a9ffebe884096c4`，與最終五階段執行快照相同。ZIP SHA-256 `772a40befa33a317fcb736f86677c00df1b04a385d3f2cf966967dece7a81255`。本次交付未修改已驗證的轉換程式。
+
+歷史原始資料保留當時的絕對執行路徑；移到新環境時使用 `run_trial.py` 產生當地的新資料再稽核，保持歷史證據原樣。此程式只涵蓋已知 signed-ledger demo，模型呼叫為 0；尚未宣稱任意 Harness² 語義轉換、真實 Agent 應用或企業授權整合。
+
 ## 規格與驗證附件
 
 

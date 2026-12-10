@@ -55,3 +55,12 @@
 - 2 task／8 Python execution／0 LLM call；58項raw audit、15項boundary test、39項independent audit分別通過。最終五階段一鍵重跑及當時程式快照已保存。
 - 第21節的既有互動HTML附件下載工具暫時不可用；GitHub保留該Notion附件入口及同節完整Mermaid原始碼。本次轉換套件與證據檔均完整同步。
 - 原來源及runtime採用只涵蓋受控本地demo，未宣稱遠端producer認證、企業PDP、真實Agent注入、模型效益或生產可用。
+
+
+## 2026-12-10 交付補強｜Harness² 轉換程式與可下載套件
+
+- 按使用者明確要求，在 Notion 第22.4節新增4個原生附件：轉換主程式、測試、一鍵重跑入口及完整 ZIP。
+- GitHub 新增工程程式索引、同一完整 ZIP 與套件 manifest，更新研究入口與主提案鏡像。
+- 已驗證的轉換程式保持原 bytes，SHA-256 為 c69ea93259bd3bb561f200fddd54010a2d2dde7f10bdbce25a9ffebe884096c4；來源基準 commit fd0325023f99e1a2975722c70fdc222a4615a5bf。
+- Notion 不接受 .patch 作為獨立附件，該差異檔完整保留於 ZIP 與 GitHub 原碼；其他4個附件均完成上傳。
+- 本次為交付與導覽更新，沿用既有五階段實跑結果；未修改程式或重複宣稱新增模型實驗。
