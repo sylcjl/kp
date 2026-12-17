@@ -21,6 +21,15 @@
 - [02.2 — Release Roadmap](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)
 - [Serving-first ADR](https://app.notion.com/p/42a2cf37e09d81fea4dee25f7bdb225c)
 
-## 原始檔同步狀態
+## 原始簡報與預覽
 
-HTML 已重製並提交。原始 PowerPoint `KP_Executive_Overview.pptx`、總覽 `KP_Executive_Preview.png` 及 `slide-1.png` 至 `slide-4.png` 已於對話中產出，因本機二進位檔無法經現行 GitHub 連線傳遞，未提交至 repository。HTML 為替代閱覽版本，並非像素完全一致的原檔。未修改正式 Notion 規格。
+- [原始 PowerPoint（可編輯）](./KP_Executive_Overview.pptx)
+- [四頁總覽 PNG](./KP_Executive_Preview.png)
+- [Slide 1 — Product Positioning](./slide-1.png)
+- [Slide 2 — Capability Architecture](./slide-2.png)
+- [Slide 3 — Delivery Roadmap](./slide-3.png)
+- [Slide 4 — Knowledge Evolution](./slide-4.png)
+
+原始 PPTX 與五份 PNG 均已同步，Git blob SHA 與本機原檔一致。HTML 為重製閱覽版本；未修改正式 Notion 規格。
+
+![四頁簡報總覽](./KP_Executive_Preview.png)
