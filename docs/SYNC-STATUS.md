@@ -3,7 +3,7 @@
 **來源**：[Knowledge Platform on Notion](https://app.notion.com/p/4252cf37e09d8157a41ecf215e60da38)（唯一正式來源）  
 **目標**：`sylcjl/kp`，`main`（目前 Public；原則仍依文件發布授權）  
 **初次同步日期**：2026-11-29
-**增量同步日期**：2026-12-10
+**增量同步日期**：2026-12-17
 
 ## 本次已建立
 
@@ -64,3 +64,13 @@
 - 已驗證的轉換程式保持原 bytes，SHA-256 為 c69ea93259bd3bb561f200fddd54010a2d2dde7f10bdbce25a9ffebe884096c4；來源基準 commit fd0325023f99e1a2975722c70fdc222a4615a5bf。
 - Notion 不接受 .patch 作為獨立附件，該差異檔完整保留於 ZIP 與 GitHub 原碼；其他4個附件均完成上傳。
 - 本次為交付與導覽更新，沿用既有五階段實跑結果；未修改程式或重複宣稱新增模型實驗。
+
+
+## 2026-12-17 增量同步｜Agent Evolution Governed Stages 與三頁簡報
+
+- 依本輪「更新到 Notion and GitHub」及「include slide」要求，同步本次 Agent Evolution 說明與投影片。同步前確認 repo 目前為 Public，沿用既有逐次授權的限定範圍同步方式。
+- Notion 主維護位於 Agent Self-Evolution × Harness²（`42b2cf37e09d81c6a265c3573fe348a7`）的 Governed Stages 章節。GitHub 新增該章節的 [derived view](90-research/pages/agent-evolution-governed-stages.md)，並非整頁研究鏡像，因此不新增完整頁面 mapping。
+- 納入實際可編輯 PPTX、三張 PNG 及 SHA-256 manifest。補明 Human Gating 的品質與人工核准責任、Benchmark Datasets 回饋，以及 Memory 的兩個取用與兩個回寫關係。
+- 更新研究與根目錄入口，並在 Research Synthesis、Knowledge Factory 增加新版導覽，將 2026-12-02 整合框架標示為歷史版本。舊圖及研究內容保留。
+- 狀態維持 Proposed / Experimental；本次未新增模型或 Runtime 效益實驗，未修改 repository visibility、一般同步政策、正式 Feature、Release 或 ADR。其他未涉及研究增量維持原鏡像狀態。
+

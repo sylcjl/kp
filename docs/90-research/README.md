@@ -105,3 +105,13 @@ AWS 將不可變版本與具名端點分離；DEFAULT 自動跟隨最新版本�
 - [完整程式與證據套件](artifacts/Harness2_KLIP_Conversion_2026-12-10.zip)
 
 Notion 第22.4節另附主程式、測試、一鍵重跑程式及完整 ZIP；與已驗證來源版本一致。
+
+
+### Agent Evolution Governed Stages｜主管簡報（2026-12-17）
+
+- [現行流程與三頁預覽](pages/agent-evolution-governed-stages.md)
+- [Agent_Evolution_Governed_Stages.pptx](artifacts/Agent_Evolution_Governed_Stages.pptx)
+- [Day 0–2 主圖](assets/knowledge-evolution/Agent_Evolution_Governed_Stages.png)
+
+主維護位置為 [Agent Self-Evolution × Harness²](https://app.notion.com/p/42b2cf37e09d81c6a265c3573fe348a7) 的 Governed Stages 章節。本次是該章節的 derived view，包含 Improve、跨階段 Memory、Distill、Human Gating 與 Benchmark Datasets，未改變既有 KP Release 或 ADR。
+

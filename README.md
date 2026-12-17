@@ -39,6 +39,14 @@
 
 - [Harness² 原生 Lessons：實跑轉換與可重跑證據](docs/90-research/experiments/harness2-conversion/README.md)
 
+## Agent Evolution 主管簡報（Proposed）
+
+- [三個核心、Human Gating 與 Benchmark Datasets 的完整說明](docs/90-research/pages/agent-evolution-governed-stages.md)
+- [三頁可編輯 PPTX](docs/90-research/artifacts/Agent_Evolution_Governed_Stages.pptx)
+- [Day 0–2 主圖](docs/90-research/assets/knowledge-evolution/Agent_Evolution_Governed_Stages.png)
+
+本視圖來自 Agent Self-Evolution × Harness² 的指定 Notion 章節，保留 Proposed / Experimental 狀態。
+
 ## Documentation
 
 | Volume | Topic |
@@ -70,3 +78,4 @@
 - **Re-sync:** update pages by their source Notion page ID. Preserve files not explicitly managed by the mirror; never force-push.
 
 This directory is a documentation mirror, not the runnable platform implementation.
+

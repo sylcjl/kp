@@ -15,7 +15,15 @@ Knowledge Factory 不應被當作一個與 KP 完全同層的獨立 SKU，也不
 
 建議先驗證兩件事：以 v2 現有任務內 WKID 目標完成一次可重試的回饋閉環；另設不影響 Release 承諾的研究試點，檢驗 Curator 是否能把跨任務訊號產出可信的候選，通過既有品質與發布治理後改善未見過的後續任務。
 
-## 最新研究框架｜Knowledge & Agent Evolution（2026-12-02）
+## 最新外部 Agent Evolution 主管簡報
+
+2026-12-17 更新：[Agent Self-Evolution × Harness²](https://app.notion.com/p/42b2cf37e09d81c6a265c3573fe348a7) 的「Agent Evolution Governed Stages」章節維護最新流程與三頁投影片，包含可編輯 PPTX 和逐頁預覽。Day 0 Improve、Day 1 Human Gating、Day 2 任務執行與 Distill 分工明確，Memory 跨階段運作，Benchmark Datasets 回饋改善與品質驗證。狀態維持 Proposed / Experimental，不改變 KP 內知識演進的責任與 Release 承諾。
+
+[GitHub 主管說明、PPTX 與三頁預覽](agent-evolution-governed-stages.md)。
+
+以下保留 2026-12-02 的歷史整合框架；其中 Collect／Memorize 用語與排列反映當時研究版本，最新外部 Agent Evolution 敘事以上述主維護頁為準。
+
+## 歷史整合框架｜Knowledge & Agent Evolution（2026-12-02）
 
 **Executive Summary（Proposed / Open）。** 以 Harness² 的 Improve → Human Gating → Memorize → Collect 為外部 Agent Evolution lifecycle，結合 Checkpoint-guided Failure Attribution、Experience Compiler／Evidence-aware Curator、Dual-Gate 獨立驗收，以及 KP 的受治理知識資產供應。任務執行中的 WKID 回饋與跨任務 DIKW 發布分開；Knowledge、Skill、Routing、Harness、Model 可各自演進，不能將所有失敗都歸為知識缺口。此圖為 2026-12-02 討論的整合研究框架，非外部論文原圖、已上線架構或新交付承諾。
 
@@ -444,3 +452,4 @@ flowchart TD
 | C. 外部模型內化 | 外部 Playbook／模型訓練 | 獨立任務表現及完整訓練成本；僅外部研究，先隔離外部策略效果 |
 
 正式文件對照：[07.1 — 評估證據與改善候選](https://app.notion.com/p/4252cf37e09d81ea92bff31211c26a17)、[02.1 — Overall Feature Map｜產品能力地圖](https://app.notion.com/p/4252cf37e09d815a96a8d60457bf1597) 的 FB-01、SRV-01、QLT-02、GOV-02、SEC-01，以及 [02.2 — Release Roadmap｜版本與交付範圍](https://app.notion.com/p/4252cf37e09d81138f80df295808b3bc)。研究候選不擴張 v2 任務內 WKID 承諾；未指定 Feature、實作或交付版次。
+

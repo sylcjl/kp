@@ -1,0 +1,35 @@
+{
+  "artifact_set": "Agent Evolution Governed Stages",
+  "updated_on": "2026-12-17",
+  "timezone": "Asia/Taipei",
+  "status": "Proposed / Experimental",
+  "slide_count": 3,
+  "notion_source": "https://app.notion.com/p/42b2cf37e09d81c6a265c3573fe348a7",
+  "source_section": "Agent Evolution Governed Stages｜主管簡報與運作框架",
+  "files": [
+    {
+      "path": "docs/90-research/artifacts/Agent_Evolution_Governed_Stages.pptx",
+      "bytes": 58430,
+      "sha256": "7df0f8b791e00aee709e9f325a9e7e486b2acb932d6577d3f4e7c7eeb97b5d6d",
+      "git_blob_sha": "54b6b3f942011a060a6edb77cfacbb6c0a669575"
+    },
+    {
+      "path": "docs/90-research/assets/knowledge-evolution/Agent_Evolution_01_Three_Cores.png",
+      "bytes": 162798,
+      "sha256": "1cb1fc2663baa8c7848bb085dfc8e8097e8329c6e4a9430e81c01b8e24befcd4",
+      "git_blob_sha": "e54408d63556fb549bcc8e52e12d79e1da589c5c"
+    },
+    {
+      "path": "docs/90-research/assets/knowledge-evolution/Agent_Evolution_Governed_Stages.png",
+      "bytes": 200961,
+      "sha256": "c0544282aeaac87680970f3964664969980543c86ac6e3bfadee36787e96bb7e",
+      "git_blob_sha": "05ac93beb753a571e9afee0a5c5bc34a5c0dbdfc"
+    },
+    {
+      "path": "docs/90-research/assets/knowledge-evolution/Agent_Evolution_03_Example.png",
+      "bytes": 168288,
+      "sha256": "4caa5219ec77d2f88a7e97505fbe8b156d2c24a71581d2eb0069b02b40209390",
+      "git_blob_sha": "18b1f946f292c75d94c4ec1fc25ea1a676e847be"
+    }
+  ]
+}
