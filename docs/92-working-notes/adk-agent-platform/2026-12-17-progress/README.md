@@ -35,13 +35,29 @@ Profile 配置標準組合；SDK 支援替換元件、自訂邏輯及編排。�
 - 討論 Profile 與 SDK 並存的客製化介面、共用 Harness 元件。
 - 確認 Agent artifacts 契約、執行部署方式、相容性及效能驗收。
 
-## 原始簡報
+## 簡報附件與預覽
 
-以下 PNG 已生成；本次 GitHub 僅同步文字與索引，原始二進位檔尚未提交。
+附件更新：2026-12-18。可編輯 PPTX 與原始 PNG 均已納入本目錄。
 
-- `ADK_Platform_01_Progress.png`
-- `ADK_Platform_02_Harness_Building_Blocks.png`
-- `ADK_Platform_03_Integration_Direction.png`
-- `ADK_Platform_Slides_PNG.zip`
+- [ADK_Platform_Editable.pptx](./ADK_Platform_Editable.pptx)：3 頁，文字、卡片、積木與圖形均為可編輯物件。
+- [ADK_Platform_Slides_PNG.zip](./ADK_Platform_Slides_PNG.zip)：原始 3 張 PNG 打包下載。
+
+### Slide 01｜兩個月的推進與成果
+
+![兩個月的推進與成果](./ADK_Platform_01_Progress.png)
+
+[ADK_Platform_01_Progress.png](./ADK_Platform_01_Progress.png)
+
+### Slide 02｜共用積木，保留 Agent 客製化空間
+
+![共用積木，保留 Agent 客製化空間](./ADK_Platform_02_Harness_Building_Blocks.png)
+
+[ADK_Platform_02_Harness_Building_Blocks.png](./ADK_Platform_02_Harness_Building_Blocks.png)
+
+### Slide 03｜後續整合方向
+
+![後續整合方向](./ADK_Platform_03_Integration_Direction.png)
+
+[ADK_Platform_03_Integration_Direction.png](./ADK_Platform_03_Integration_Direction.png)
 
 [Notion 階段報告](https://app.notion.com/p/4392cf37e09d8102a321d4f9cbdab539)
